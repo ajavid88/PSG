@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇪🇸 ES | VLESS | @v2ray_free_conf #1", "server": "tpll.sublinkplas.ir", "port": 12190, "type": "vless", "skip-cert-verify": true, "uuid": "47921e53-9a38-4e2e-8a39-08b38512eff4", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇷🇸 RS | VLESS | @v2raych #1", "server": "client.mobileahmadreza.ir", "port": 8080, "type": "vless", "skip-cert-verify": true, "uuid": "3e8ff735-35cc-4da7-a777-26e667b49b71", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇪🇸 ES | VLESS | @v2ray_free_conf #1'
+      - '🇷🇸 RS | VLESS | @v2raych #1'
 
   - name: 🌍 Global Media
     type: select

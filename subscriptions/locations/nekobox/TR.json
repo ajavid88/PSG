@@ -78,7 +78,9 @@
         "auto",
         "direct",
         "🇹🇷 TR | SS | @free1_vpn #1",
-        "🇹🇷 TR | VLESS | @v2raytg #1"
+        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @v2raytg #1",
+        "🇹🇷 TR | VLESS | @vmesskhodam #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,7 +89,9 @@
       "interval": "10m",
       "outbounds": [
         "🇹🇷 TR | SS | @free1_vpn #1",
-        "🇹🇷 TR | VLESS | @v2raytg #1"
+        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @v2raytg #1",
+        "🇹🇷 TR | VLESS | @vmesskhodam #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -111,12 +115,42 @@
       "password": null
     },
     {
+      "tag": "🇹🇷 TR | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "trfiba.nilonshop.mobileahmadreza.ir",
+      "server_port": 8080,
+      "uuid": "3e8ff735-35cc-4da7-a777-26e667b49b71",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇹🇷 TR | VLESS | @v2raytg #1",
       "type": "vless",
       "server": "sibilgg.opik.net",
       "server_port": 8080,
       "uuid": "b0e1b204-31b5-40df-b800-169ada16fdb9",
       "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @vmesskhodam #1",
+      "type": "vless",
+      "server": "laptop.samesung.tr",
+      "server_port": 27930,
+      "uuid": "3f2a9ca3-38d8-4c1f-b21d-8ea7ed17258d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

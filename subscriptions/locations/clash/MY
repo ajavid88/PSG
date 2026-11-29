@@ -23,8 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇨🇾 CY | VLESS | @orange_vpns #1", "server": "132.243.242.244", "port": 9543, "type": "vless", "skip-cert-verify": true, "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
-  - {"name": "🇨🇾 CY | VLESS | @vpn_ioss #1", "server": "132.243.242.216", "port": 9543, "type": "vless", "skip-cert-verify": true, "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇲🇾 MY | VMESS | @v2ray_free_conf #1", "server": "47.250.135.244", "port": 10000, "type": "vmess", "skip-cert-verify": true, "uuid": "aedc66b8-99d7-4a21-8310-61870e7f870d", "alterId": 0, "cipher": "auto", "network": "raw", "tls": false}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇨🇾 CY | VLESS | @orange_vpns #1'
-      - '🇨🇾 CY | VLESS | @vpn_ioss #1'
+      - '🇲🇾 MY | VMESS | @v2ray_free_conf #1'
 
   - name: 🌍 Global Media
     type: select

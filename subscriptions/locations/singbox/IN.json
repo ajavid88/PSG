@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇳 IN | TROJAN | @vmesskhodam #1"
+        "🇮🇳 IN | VLESS | @mt_proxy #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇳 IN | TROJAN | @vmesskhodam #1"
+        "🇮🇳 IN | VLESS | @mt_proxy #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,11 +110,12 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇳 IN | TROJAN | @vmesskhodam #1",
-      "type": "trojan",
-      "server": "ipfast.kingmna.com",
+      "tag": "🇮🇳 IN | VLESS | @mt_proxy #1",
+      "type": "vless",
+      "server": "kuruish.org",
       "server_port": 443,
-      "password": "GBEqN2BggZfFExc5pTTHUA",
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "server_name": "",

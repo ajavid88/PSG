@@ -148,8 +148,22 @@
       "type": "vless",
       "server": "tpii.sublinkplas.ir",
       "server_port": 12190,
-      "uuid": "47921e53-9a38-4e2e-8a39-08b38512eff4",
-      "packet_encoding": "xudp"
+      "uuid": "a2490dfc-3950-4765-8421-8f3dddee29f6",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

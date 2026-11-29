@@ -26,10 +26,9 @@ proxies:
   - {"name": "همکاری_ملی", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "جاویدشاه", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "KingRezaPahlavi", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
-  - {"name": "🇩🇪 DE | VLESS | @NamiraConfigs #1", "server": "vip.orevix.ir", "port": 1100, "type": "vless", "skip-cert-verify": true, "uuid": "2f4320dc-8e67-41b6-863a-cef4a3330381", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇨🇭 CH | VLESS | @filtershekan_channel #1", "server": "prvtch.titun.su", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "90157e25-cee1-4217-921e-91f300bc1a24", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
   - {"name": "🇧🇬 BG | VLESS | @hope_net #1", "server": "p11real3.greewebservices.ir", "port": 1040, "type": "vless", "skip-cert-verify": true, "uuid": "1ca12389-0d86-4197-a79a-49d24539ce05", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
-  - {"name": "🇵🇱 PL | VLESS | @v2ray_free_conf #1", "server": "tpii.sublinkplas.ir", "port": 12190, "type": "vless", "skip-cert-verify": true, "uuid": "a2490dfc-3950-4765-8421-8f3dddee29f6", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇵🇱 PL | VLESS | @NamiraConfigs #1", "server": "tpii.sublinkplas.ir", "port": 12190, "type": "vless", "skip-cert-verify": true, "uuid": "235e6dcc-68d0-417e-83b3-6bd2dbbb0ba1", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "safari", "servername": "delivery.mp.microsoft.com", "reality-opts": {"public-key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM", "short-id": "8101b9ba16eb77c7"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -46,10 +45,9 @@ proxy-groups:
       - 'همکاری_ملی'
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
-      - '🇩🇪 DE | VLESS | @NamiraConfigs #1'
       - '🇨🇭 CH | VLESS | @filtershekan_channel #1'
       - '🇧🇬 BG | VLESS | @hope_net #1'
-      - '🇵🇱 PL | VLESS | @v2ray_free_conf #1'
+      - '🇵🇱 PL | VLESS | @NamiraConfigs #1'
 
   - name: 🌍 Global Media
     type: select

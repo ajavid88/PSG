@@ -79,7 +79,7 @@
         "direct",
         "🇵🇱 PL | SS | @hope_net #1",
         "🇵🇱 PL | VLESS | @red2ray #1",
-        "🇵🇱 PL | VLESS | @v2ray_free_conf #1"
+        "🇵🇱 PL | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -89,7 +89,7 @@
       "outbounds": [
         "🇵🇱 PL | SS | @hope_net #1",
         "🇵🇱 PL | VLESS | @red2ray #1",
-        "🇵🇱 PL | VLESS | @v2ray_free_conf #1"
+        "🇵🇱 PL | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -135,23 +135,23 @@
       }
     },
     {
-      "tag": "🇵🇱 PL | VLESS | @v2ray_free_conf #1",
+      "tag": "🇵🇱 PL | VLESS | @NamiraConfigs #1",
       "type": "vless",
       "server": "tpii.sublinkplas.ir",
       "server_port": 12190,
-      "uuid": "a2490dfc-3950-4765-8421-8f3dddee29f6",
+      "uuid": "235e6dcc-68d0-417e-83b3-6bd2dbbb0ba1",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "delivery.mp.microsoft.com",
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "safari"
         },
         "reality": {
-          "public_key": "",
-          "short_id": "",
+          "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+          "short_id": "8101b9ba16eb77c7",
           "enabled": true
         }
       }

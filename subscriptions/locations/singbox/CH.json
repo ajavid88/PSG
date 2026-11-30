@@ -91,7 +91,8 @@
         "auto",
         "direct",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
-        "🇨🇭 CH | TROJAN | @outlinereleasedkey #1"
+        "🇨🇭 CH | TROJAN | @outlinereleasedkey #1",
+        "🇨🇭 CH | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -100,7 +101,8 @@
       "interval": "10m",
       "outbounds": [
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
-        "🇨🇭 CH | TROJAN | @outlinereleasedkey #1"
+        "🇨🇭 CH | TROJAN | @outlinereleasedkey #1",
+        "🇨🇭 CH | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -146,6 +148,28 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇨🇭 CH | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "45.131.184.173",
+      "server_port": 8443,
+      "uuid": "5f2ed397-c31b-47c0-bc99-6301526de308",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     }

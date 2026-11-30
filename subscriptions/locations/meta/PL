@@ -24,7 +24,6 @@ dns:
 
 proxies: 
   - {"name": "🇵🇱 PL | VLESS | @red2ray #1", "server": "45.142.212.191", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "148917bd-0b37-42b8-98f4-aa94ca73e75a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
-  - {"name": "🇵🇱 PL | VLESS | @NamiraConfigs #1", "server": "tpii.sublinkplas.ir", "port": 12190, "type": "vless", "skip-cert-verify": true, "uuid": "235e6dcc-68d0-417e-83b3-6bd2dbbb0ba1", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "safari", "servername": "delivery.mp.microsoft.com", "reality-opts": {"public-key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM", "short-id": "8101b9ba16eb77c7"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -39,7 +38,6 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇵🇱 PL | VLESS | @red2ray #1'
-      - '🇵🇱 PL | VLESS | @NamiraConfigs #1'
 
   - name: 🌍 Global Media
     type: select

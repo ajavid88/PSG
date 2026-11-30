@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgTUQ=
+//profile-title: base64:UFNHIHwgSlA=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇲🇩 MD | VLESS | @v2ray_free_conf #1"
+        "🇯🇵 JP | SS | @v2raych #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇲🇩 MD | VLESS | @v2ray_free_conf #1"
+        "🇯🇵 JP | SS | @v2raych #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,26 +110,12 @@
       "type": "direct"
     },
     {
-      "tag": "🇲🇩 MD | VLESS | @v2ray_free_conf #1",
-      "type": "vless",
-      "server": "143.246.219.3",
-      "server_port": 8444,
-      "uuid": "240cb330-efc6-4d06-b5de-eb5fa8c7cc47",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
+      "tag": "🇯🇵 JP | SS | @v2raych #1",
+      "type": "shadowsocks",
+      "server": "47.74.0.207",
+      "server_port": 5555,
+      "method": "YWVzLTI1Ni1nY206MTIzNDU2",
+      "password": null
     }
   ],
   "route": {

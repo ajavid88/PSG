@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇨🇾 CY | VLESS | @NamiraConfigs #1"
+        "🇨🇾 CY | VLESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇨🇾 CY | VLESS | @NamiraConfigs #1"
+        "🇨🇾 CY | VLESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,29 +110,25 @@
       "type": "direct"
     },
     {
-      "tag": "🇨🇾 CY | VLESS | @NamiraConfigs #1",
+      "tag": "🇨🇾 CY | VLESS | @vpn_ioss #1",
       "type": "vless",
-      "server": "45.15.169.84",
-      "server_port": 777,
-      "uuid": "c086ebf9-79b8-4da8-aaf0-3d243dc945ee",
+      "server": "132.243.242.97",
+      "server_port": 9543,
+      "uuid": "920b3cd9-4f82-4669-bbd2-d4a28b9052c6",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "it.nvidia.com",
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
-          "public_key": "kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo",
-          "short_id": "06c60aeaf70291",
+          "public_key": "",
+          "short_id": "",
           "enabled": true
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": ""
       }
     }
   ],

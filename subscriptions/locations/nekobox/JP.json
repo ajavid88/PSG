@@ -77,7 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇯🇵 JP | SS | @v2raych #1"
+        "🇯🇵 JP | VLESS | @v2raych #1",
+        "🇯🇵 JP | VLESS | @v2raych #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇯🇵 JP | SS | @v2raych #1"
+        "🇯🇵 JP | VLESS | @v2raych #1",
+        "🇯🇵 JP | VLESS | @v2raych #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,12 +103,38 @@
       "type": "direct"
     },
     {
-      "tag": "🇯🇵 JP | SS | @v2raych #1",
-      "type": "shadowsocks",
-      "server": "47.74.0.207",
-      "server_port": 5555,
-      "method": "YWVzLTI1Ni1nY206MTIzNDU2",
-      "password": null
+      "tag": "🇯🇵 JP | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "23.27.11.86",
+      "server_port": 443,
+      "uuid": "e8a346c2-e14c-4f82-876f-367dc19ee541",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵 JP | VLESS | @v2raych #2",
+      "type": "vless",
+      "server": "23.27.11.86",
+      "server_port": 443,
+      "uuid": "e8a346c2-e14c-4f82-876f-367dc19ee541",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {

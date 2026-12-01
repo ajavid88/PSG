@@ -84,7 +84,7 @@
         "🇺🇸 US | VMESS | @freev2rays #2",
         "🇨🇿 CZ | VMESS | @freev2rays #1",
         "🇧🇾 BY | VMESS | @ir_netproxy #1",
-        "🇽🇽 XX | VMESS | @ir_netproxy #1",
+        "🇩🇪 DE | VMESS | @ir_netproxy #1",
         "🇽🇽 XX | VMESS | @iranvpnet #1",
         "🇮🇷 IR | VMESS | @khoneproxy #1",
         "🇽🇽 XX | VMESS | @manstervpn #1",
@@ -96,7 +96,6 @@
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
         "🇮🇷 IR | VMESS | @v2ray_youtube #1",
-        "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇺🇸 US | VMESS | @vpngate_config #1"
       ],
       "tag": "proxy",
@@ -112,7 +111,7 @@
         "🇺🇸 US | VMESS | @freev2rays #2",
         "🇨🇿 CZ | VMESS | @freev2rays #1",
         "🇧🇾 BY | VMESS | @ir_netproxy #1",
-        "🇽🇽 XX | VMESS | @ir_netproxy #1",
+        "🇩🇪 DE | VMESS | @ir_netproxy #1",
         "🇽🇽 XX | VMESS | @iranvpnet #1",
         "🇮🇷 IR | VMESS | @khoneproxy #1",
         "🇽🇽 XX | VMESS | @manstervpn #1",
@@ -124,7 +123,6 @@
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
         "🇮🇷 IR | VMESS | @v2ray_youtube #1",
-        "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇺🇸 US | VMESS | @vpngate_config #1"
       ],
       "tag": "auto",
@@ -306,7 +304,7 @@
       }
     },
     {
-      "tag": "🇽🇽 XX | VMESS | @ir_netproxy #1",
+      "tag": "🇩🇪 DE | VMESS | @ir_netproxy #1",
       "type": "vmess",
       "server": "172.67.207.114",
       "server_port": 443,
@@ -563,31 +561,6 @@
       "uuid": "aeb4a133-cd54-4266-8c80-f67dcfdec0c8",
       "security": "auto",
       "alter_id": 0
-    },
-    {
-      "tag": "🇽🇽 XX | VMESS | @vpn_ioss #1",
-      "type": "vmess",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/truth",
-        "headers": {
-          "Host": "www.windowssearchtools.com"
-        }
-      }
     },
     {
       "tag": "🇺🇸 US | VMESS | @vpngate_config #1",

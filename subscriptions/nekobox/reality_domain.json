@@ -83,12 +83,12 @@
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
         "🇧🇬 BG | VLESS | @hope_net #1",
         "🇩🇪 DE | VLESS | @orange_vpns #1",
-        "🇺🇸 US | VLESS | @outline_ir #3",
+        "🇩🇪 DE | VLESS | @outline_ir #2",
         "🇱🇹 LT | VLESS | @outlinereleasedkey #1",
-        "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
-        "🇩🇪 DE | VLESS | @v2raych #3",
         "🇹🇷 TR | VLESS | @vmesskhodam #1",
-        "🇳🇱 NL | VLESS | @vmesskhodam #1"
+        "🇳🇱 NL | VLESS | @vmesskhodam #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #2",
+        "🇫🇷 FR | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -102,12 +102,12 @@
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
         "🇧🇬 BG | VLESS | @hope_net #1",
         "🇩🇪 DE | VLESS | @orange_vpns #1",
-        "🇺🇸 US | VLESS | @outline_ir #3",
+        "🇩🇪 DE | VLESS | @outline_ir #2",
         "🇱🇹 LT | VLESS | @outlinereleasedkey #1",
-        "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
-        "🇩🇪 DE | VLESS | @v2raych #3",
         "🇹🇷 TR | VLESS | @vmesskhodam #1",
-        "🇳🇱 NL | VLESS | @vmesskhodam #1"
+        "🇳🇱 NL | VLESS | @vmesskhodam #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #2",
+        "🇫🇷 FR | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -261,7 +261,7 @@
       }
     },
     {
-      "tag": "🇺🇸 US | VLESS | @outline_ir #3",
+      "tag": "🇩🇪 DE | VLESS | @outline_ir #2",
       "type": "vless",
       "server": "edge.bookmai.com",
       "server_port": 443,
@@ -305,32 +305,6 @@
       }
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
-      "type": "vless",
-      "server": "panel.jorvexo.ir",
-      "server_port": 1152,
-      "uuid": "28aa8ec1-9423-4454-82a9-4b919826616a",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @v2raych #3",
-      "type": "vless",
-      "server": "us-tube-01.funky-monkey.app",
-      "server_port": 443,
-      "uuid": "ea759639-a58c-4c46-8e0b-4cc834bf6658",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "🇹🇷 TR | VLESS | @vmesskhodam #1",
       "type": "vless",
       "server": "laptop.samesung.tr",
@@ -370,6 +344,50 @@
         "reality": {
           "public_key": "",
           "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #2",
+      "type": "vless",
+      "server": "panel.jorvexo.ir",
+      "server_port": 1152,
+      "uuid": "b6028ced-7060-44ca-8715-07459c40e560",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "in.tradingview.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE",
+          "short_id": "ead6bdba606219a2",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇫🇷 FR | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "panel.jeprost.ir",
+      "server_port": 2083,
+      "uuid": "e72fad41-11ce-4a35-8bc0-804231c87f49",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.samsung.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8",
+          "short_id": "d5fc",
           "enabled": true
         }
       }

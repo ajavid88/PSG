@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇸🇰 SK | VLESS | @v2ray_collector #1", "server": "196.245.153.156", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇮🇪 IE | VLESS | @v2raych #1", "server": "83.141.70.167", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇸🇰 SK | VLESS | @v2ray_collector #1'
+      - '🇮🇪 IE | VLESS | @v2raych #1'
 
   - name: 🌍 Global Media
     type: select

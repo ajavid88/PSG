@@ -81,8 +81,10 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇺🇸 US | TROJAN | @free4allvpn #1",
+        "🇺🇸 US | TROJAN | @nofiltering2 #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #1",
-        "🇽🇽 XX | TROJAN | @teamvpnpro #2"
+        "🇽🇽 XX | TROJAN | @teamvpnpro #2",
+        "🇫🇷 FR | TROJAN | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -94,8 +96,10 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇺🇸 US | TROJAN | @free4allvpn #1",
+        "🇺🇸 US | TROJAN | @nofiltering2 #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #1",
-        "🇽🇽 XX | TROJAN | @teamvpnpro #2"
+        "🇽🇽 XX | TROJAN | @teamvpnpro #2",
+        "🇫🇷 FR | TROJAN | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -199,6 +203,22 @@
       }
     },
     {
+      "tag": "🇺🇸 US | TROJAN | @nofiltering2 #1",
+      "type": "trojan",
+      "server": "ipfast.kingmna.com",
+      "server_port": 443,
+      "password": "1sUm9iYpsjLCOC9THsL9cg",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇽🇽 XX | TROJAN | @teamvpnpro #1",
       "type": "trojan",
       "server": "chatbuzzteambhm.chatbuzzt7150.workers.dev",
@@ -229,6 +249,13 @@
           "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "tag": "🇫🇷 FR | TROJAN | @NamiraConfigs #1",
+      "type": "trojan",
+      "server": "panel.jeprost.ir",
+      "server_port": 2097,
+      "password": "db649992e6c646be962597d0c3ac980f"
     }
   ],
   "route": {

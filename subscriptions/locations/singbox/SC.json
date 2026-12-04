@@ -91,7 +91,9 @@
         "auto",
         "direct",
         "🇸🇨 SC | VLESS | @ai_duet #1",
-        "🇸🇨 SC | VLESS | @v2ray_free_conf #1",
+        "🇸🇨 SC | VLESS | @orange_vpns #1",
+        "🇸🇨 SC | VLESS | @v2raych #1",
+        "🇸🇨 SC | VLESS | @v2raych #2",
         "🇸🇨 SC | VLESS | @v2rayopen #1",
         "🇸🇨 SC | VLESS | @vpn_ioss #1"
       ],
@@ -102,7 +104,9 @@
       "interval": "10m",
       "outbounds": [
         "🇸🇨 SC | VLESS | @ai_duet #1",
-        "🇸🇨 SC | VLESS | @v2ray_free_conf #1",
+        "🇸🇨 SC | VLESS | @orange_vpns #1",
+        "🇸🇨 SC | VLESS | @v2raych #1",
+        "🇸🇨 SC | VLESS | @v2raych #2",
         "🇸🇨 SC | VLESS | @v2rayopen #1",
         "🇸🇨 SC | VLESS | @vpn_ioss #1"
       ],
@@ -133,11 +137,11 @@
       }
     },
     {
-      "tag": "🇸🇨 SC | VLESS | @v2ray_free_conf #1",
+      "tag": "🇸🇨 SC | VLESS | @orange_vpns #1",
       "type": "vless",
-      "server": "196.242.3.9",
-      "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "server": "196.240.125.226",
+      "server_port": 8443,
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -146,11 +150,40 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇸🇨 SC | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "leviko-ru0432.shopingggg.ir",
+      "server_port": 8443,
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇨 SC | VLESS | @v2raych #2",
+      "type": "vless",
+      "server": "leviko-ru0432.shopingggg.ir",
+      "server_port": 8443,
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },

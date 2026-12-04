@@ -23,8 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇪🇸 ES | VLESS | @v2raych #1", "server": "194.87.45.118", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
-  - {"name": "🇪🇸 ES | VLESS | @v2raych #2", "server": "194.87.45.118", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇱🇻 LV | VLESS | @v2raych #1", "server": "45.38.143.210", "port": 30584, "type": "vless", "skip-cert-verify": true, "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇪🇸 ES | VLESS | @v2raych #1'
-      - '🇪🇸 ES | VLESS | @v2raych #2'
+      - '🇱🇻 LV | VLESS | @v2raych #1'
 
   - name: 🌍 Global Media
     type: select

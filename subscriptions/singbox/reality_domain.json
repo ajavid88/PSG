@@ -96,9 +96,10 @@
         "🇩🇪 DE | VLESS | @bored_vpn #1",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
         "🇧🇬 BG | VLESS | @hope_net #1",
-        "🇷🇺 RU | VLESS | @mehrosaboran #1",
-        "🇷🇺 RU | VLESS | @outline_ir #1",
-        "🇩🇪 DE | VLESS | @v2ray_free_conf #2",
+        "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
+        "🇮🇷 IR | VLESS | @v2raych #1",
+        "🇺🇸 US | VLESS | @v2raych #1",
+        "🇸🇪 SE | VLESS | @v2raych #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
         "🇳🇱 NL | VLESS | @v2rayopen #1",
         "🇩🇪 DE | VLESS | @NamiraConfigs #1"
@@ -115,9 +116,10 @@
         "🇩🇪 DE | VLESS | @bored_vpn #1",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
         "🇧🇬 BG | VLESS | @hope_net #1",
-        "🇷🇺 RU | VLESS | @mehrosaboran #1",
-        "🇷🇺 RU | VLESS | @outline_ir #1",
-        "🇩🇪 DE | VLESS | @v2ray_free_conf #2",
+        "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
+        "🇮🇷 IR | VLESS | @v2raych #1",
+        "🇺🇸 US | VLESS | @v2raych #1",
+        "🇸🇪 SE | VLESS | @v2raych #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
         "🇳🇱 NL | VLESS | @v2rayopen #1",
         "🇩🇪 DE | VLESS | @NamiraConfigs #1"
@@ -270,11 +272,27 @@
       }
     },
     {
-      "tag": "🇷🇺 RU | VLESS | @mehrosaboran #1",
+      "tag": "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "a58n97qm.newdomain.pro",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4545,
+      "uuid": "b5fa8497-0473-44e0-b85c-30e3151ba72a",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4545,
+      "uuid": "169f777d-1918-4104-ab8c-7ab9a868515d",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇺🇸 US | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "xray2-direct-mci1-fs-ce.freesocks.work",
       "server_port": 443,
-      "uuid": "b432a23a-acff-425c-bf69-70480cd6ed09",
+      "uuid": "e3a0ba9c-65a9-48eb-bc57-0a39f5e7494a",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -292,33 +310,11 @@
       }
     },
     {
-      "tag": "🇷🇺 RU | VLESS | @outline_ir #1",
+      "tag": "🇸🇪 SE | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "edge.bookmai.com",
-      "server_port": 443,
-      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @v2ray_free_conf #2",
-      "type": "vless",
-      "server": "rial-ge5.torshikhoone.ir",
-      "server_port": 443,
-      "uuid": "6af58713-a88c-4cfc-83e3-dfc66849b6cf",
+      "server": "trz.2drive.sbs",
+      "server_port": 8880,
+      "uuid": "31e34c54-4980-49ac-bc5d-c765fe8d5d68",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -382,22 +378,22 @@
     {
       "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "de-pirs1.maxtelemost.com",
-      "server_port": 443,
-      "uuid": "dfca7e82-0e41-44df-9983-35003c17612d",
+      "server": "grq2.sublinkplas.ir",
+      "server_port": 64361,
+      "uuid": "2156c84b-049e-448d-8391-9d7c51f22aa6",
       "packet_encoding": "xudp",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "de-pirs1.maxtelemost.com",
+        "server_name": "play.google.com",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
-          "public_key": "CJcLmxzLM37buvS-jXkorKK0ofX8pc09pLeCOPmM2UI",
-          "short_id": "",
+          "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+          "short_id": "8101b9ba16eb77c7",
           "enabled": true
         }
       }

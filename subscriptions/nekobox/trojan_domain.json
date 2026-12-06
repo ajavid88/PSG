@@ -80,14 +80,14 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇺🇸 US | TROJAN | @NamiraConfigs #1",
         "🇺🇸 US | TROJAN | @free4allvpn #1",
         "🇺🇸 US | TROJAN | @mtproxy22_v2ray #1",
         "🇺🇸 US | TROJAN | @nofiltering2 #1",
         "🇩🇪 DE | TROJAN | @outlinereleasedkey #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #2",
-        "🇷🇺 RU | TROJAN | @v2ray_collector #1",
-        "🇹🇼 TW | TROJAN | @v2raych #1"
+        "🇷🇺 RU | TROJAN | @v2ray_collector #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,14 +98,14 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇺🇸 US | TROJAN | @NamiraConfigs #1",
         "🇺🇸 US | TROJAN | @free4allvpn #1",
         "🇺🇸 US | TROJAN | @mtproxy22_v2ray #1",
         "🇺🇸 US | TROJAN | @nofiltering2 #1",
         "🇩🇪 DE | TROJAN | @outlinereleasedkey #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #2",
-        "🇷🇺 RU | TROJAN | @v2ray_collector #1",
-        "🇹🇼 TW | TROJAN | @v2raych #1"
+        "🇷🇺 RU | TROJAN | @v2ray_collector #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -189,6 +189,22 @@
         "path": "",
         "headers": {
           "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 US | TROJAN | @NamiraConfigs #1",
+      "type": "trojan",
+      "server": "kind-patience-production.up.railway.app",
+      "server_port": 443,
+      "password": "_syXteQ4HGulJdG62jKfCy99",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -285,22 +301,6 @@
       "server": "msl-fl-100.marshonet.store",
       "server_port": 8228,
       "password": "gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB"
-    },
-    {
-      "tag": "🇹🇼 TW | TROJAN | @v2raych #1",
-      "type": "trojan",
-      "server": "zhilegelian444.bpca2026.top",
-      "server_port": 443,
-      "password": "918cca0d-641f-4160-b3d2-1e48c15d1dd0",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
     }
   ],
   "route": {

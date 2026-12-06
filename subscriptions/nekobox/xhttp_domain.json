@@ -83,11 +83,11 @@
         "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇺🇸 US | VLESS | @kafing_2 #1",
+        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
-        "🇮🇷 IR | VLESS | @v2raych #1",
+        "🇦🇪 AE | VLESS | @v2raych #1",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #2"
+        "🇦🇪 AE | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -101,11 +101,11 @@
         "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇺🇸 US | VLESS | @kafing_2 #1",
+        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
-        "🇮🇷 IR | VLESS | @v2raych #1",
+        "🇦🇪 AE | VLESS | @v2raych #1",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #2"
+        "🇦🇪 AE | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -235,6 +235,14 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
+      "type": "vless",
+      "server": "op.morafest.com",
+      "server_port": 2087,
+      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇽🇽 XX | VLESS | @proxy_confiingir #2",
       "type": "vless",
       "server": "securitytrails.com",
@@ -252,20 +260,21 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
+      "tag": "🇦🇪 AE | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4545,
-      "uuid": "b5fa8497-0473-44e0-b85c-30e3151ba72a",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4545,
-      "uuid": "169f777d-1918-4104-ab8c-7ab9a868515d",
-      "packet_encoding": "xudp"
+      "server": "n4.fernstatic.com",
+      "server_port": 443,
+      "uuid": "ad295072-0049-4981-a9aa-6314c43e87e5",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
@@ -285,19 +294,24 @@
       }
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #2",
+      "tag": "🇦🇪 AE | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "gcore.best-cloud.ir",
+      "server": "n4.fernstatic.com",
       "server_port": 443,
-      "uuid": "e1740157-09df-4999-872c-a12aa99b1ad5",
+      "uuid": "ad295072-0049-4981-a9aa-6314c43e87e5",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "portal.gcore.com",
+        "server_name": "n4.fernstatic.com",
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "public_key": "0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo",
+          "short_id": "3b1a6acf74e481e7",
+          "enabled": true
         }
       }
     }

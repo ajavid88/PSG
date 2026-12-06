@@ -90,7 +90,6 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇺🇸 US | VLESS | @NamiraConfigs #1",
         "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇺🇸 US | VLESS | @bored_vpn #2",
         "🇺🇸 US | VLESS | @buffalo_vpn #1",
@@ -126,6 +125,7 @@
         "🇺🇸 US | VLESS | @msv2raynp #2",
         "🇺🇸 US | SS | @mtproxy22_v2ray #1",
         "🇺🇸 US | SS | @mtproxy22_v2ray #2",
+        "🇺🇸 US | TROJAN | @mtproxy22_v2ray #1",
         "🇺🇸 US | VLESS | @netmellianti #1",
         "🇺🇸 US | VLESS | @netmellianti #2",
         "🇺🇸 US | TROJAN | @nofiltering2 #1",
@@ -144,9 +144,8 @@
         "🇺🇸 US | VLESS | @turboo_server #3",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
-        "🇺🇸 US | VLESS | @v2ray_free_conf #1",
         "🇺🇸 US | VLESS | @v2ray_youtube #1",
-        "🇺🇸 US | VLESS | @v2raych #1",
+        "🇺🇸 US | SS | @v2raych #1",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #2",
@@ -168,7 +167,6 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇺🇸 US | VLESS | @NamiraConfigs #1",
         "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇺🇸 US | VLESS | @bored_vpn #2",
         "🇺🇸 US | VLESS | @buffalo_vpn #1",
@@ -204,6 +202,7 @@
         "🇺🇸 US | VLESS | @msv2raynp #2",
         "🇺🇸 US | SS | @mtproxy22_v2ray #1",
         "🇺🇸 US | SS | @mtproxy22_v2ray #2",
+        "🇺🇸 US | TROJAN | @mtproxy22_v2ray #1",
         "🇺🇸 US | VLESS | @netmellianti #1",
         "🇺🇸 US | VLESS | @netmellianti #2",
         "🇺🇸 US | TROJAN | @nofiltering2 #1",
@@ -222,9 +221,8 @@
         "🇺🇸 US | VLESS | @turboo_server #3",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
-        "🇺🇸 US | VLESS | @v2ray_free_conf #1",
         "🇺🇸 US | VLESS | @v2ray_youtube #1",
-        "🇺🇸 US | VLESS | @v2raych #1",
+        "🇺🇸 US | SS | @v2raych #1",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #2",
@@ -248,14 +246,6 @@
     {
       "tag": "direct",
       "type": "direct"
-    },
-    {
-      "tag": "🇺🇸 US | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "201.10.72.67",
-      "server_port": 8443,
-      "uuid": "7df34350-ff59-41a2-a5b4-cb6d335f7c0d",
-      "packet_encoding": "xudp"
     },
     {
       "tag": "🇺🇸 US | VLESS | @bored_vpn #1",
@@ -774,6 +764,22 @@
       "password": null
     },
     {
+      "tag": "🇺🇸 US | TROJAN | @mtproxy22_v2ray #1",
+      "type": "trojan",
+      "server": "sclass-c2.catcat321.com",
+      "server_port": 20003,
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇺🇸 US | VLESS | @netmellianti #1",
       "type": "vless",
       "server": "23.235.33.98",
@@ -1076,23 +1082,6 @@
       }
     },
     {
-      "tag": "🇺🇸 US | VLESS | @v2ray_free_conf #1",
-      "type": "vless",
-      "server": "wwww.qarvian.ir",
-      "server_port": 443,
-      "uuid": "97e0ea78-67ae-4984-8a14-a7d1a51e58de",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "🇺🇸 US | VLESS | @v2ray_youtube #1",
       "type": "vless",
       "server": "146.75.59.186",
@@ -1110,26 +1099,12 @@
       }
     },
     {
-      "tag": "🇺🇸 US | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "xray2-direct-mci1-fs-ce.freesocks.work",
-      "server_port": 443,
-      "uuid": "e3a0ba9c-65a9-48eb-bc57-0a39f5e7494a",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
+      "tag": "🇺🇸 US | SS | @v2raych #1",
+      "type": "shadowsocks",
+      "server": "103.214.109.42",
+      "server_port": 11735,
+      "method": "YWVzLTEyOC1nY206MDQyZmNhYjExMDhjMmY4YzVjMDhlZmJlZDRhMTZjZmE=",
+      "password": null
     },
     {
       "tag": "🇺🇸 US | VLESS | @v2rayngconfiig #1",

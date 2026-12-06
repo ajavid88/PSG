@@ -77,6 +77,9 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇹🇷 TR | VLESS | @free1_vpn #1",
+        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
         "🇹🇷 TR | VLESS | @v2raytg #1"
       ],
       "tag": "proxy",
@@ -85,6 +88,9 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇹🇷 TR | VLESS | @free1_vpn #1",
+        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
         "🇹🇷 TR | VLESS | @v2raytg #1"
       ],
       "tag": "auto",
@@ -99,6 +105,30 @@
     {
       "tag": "bypass",
       "type": "direct"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @free1_vpn #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "game.celvixo.ir",
+      "server_port": 2087,
+      "uuid": "cd8f9d48-c73a-4920-d6f3-68033387c0c7",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "411ea31f-a1ba-4a70-9cfc-c59b00a6932d",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇹🇷 TR | VLESS | @v2raytg #1",

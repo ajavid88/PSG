@@ -77,8 +77,10 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇷🇺 RU | VLESS | @mehrosaboran #1",
         "🇷🇺 RU | VLESS | @selinc #1",
         "🇷🇺 RU | TROJAN | @v2ray_collector #1",
+        "🇷🇺 RU | VLESS | @v2ray_youtube #1",
         "🇷🇺 RU | VLESS | @v2rayopen #1"
       ],
       "tag": "proxy",
@@ -87,8 +89,10 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇷🇺 RU | VLESS | @mehrosaboran #1",
         "🇷🇺 RU | VLESS | @selinc #1",
         "🇷🇺 RU | TROJAN | @v2ray_collector #1",
+        "🇷🇺 RU | VLESS | @v2ray_youtube #1",
         "🇷🇺 RU | VLESS | @v2rayopen #1"
       ],
       "tag": "auto",
@@ -103,6 +107,28 @@
     {
       "tag": "bypass",
       "type": "direct"
+    },
+    {
+      "tag": "🇷🇺 RU | VLESS | @mehrosaboran #1",
+      "type": "vless",
+      "server": "a58n97qm.newdomain.pro",
+      "server_port": 443,
+      "uuid": "b432a23a-acff-425c-bf69-70480cd6ed09",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇷🇺 RU | VLESS | @selinc #1",
@@ -127,6 +153,28 @@
       "server": "msl-fl-100.marshonet.store",
       "server_port": 8228,
       "password": "gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB"
+    },
+    {
+      "tag": "🇷🇺 RU | VLESS | @v2ray_youtube #1",
+      "type": "vless",
+      "server": "157.22.185.60",
+      "server_port": 2058,
+      "uuid": "4ad9f982-b56a-444a-9684-35ce51307a36",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇷🇺 RU | VLESS | @v2rayopen #1",

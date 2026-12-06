@@ -97,11 +97,9 @@
         "🇸🇪 SE | VLESS | @v2logy #1",
         "🇸🇪 SE | VLESS | @v2logy #2",
         "🇸🇪 SE | VLESS | @v2logy #3",
-        "🇸🇪 SE | VLESS | @v2ray_collector #1",
         "🇸🇪 SE | VLESS | @v2rayprotocol #1",
         "🇸🇪 SE | TUIC | @vipv2rey #1",
-        "🇸🇪 SE | TUIC | @vipv2rey #2",
-        "🇸🇪 SE | VLESS | @NamiraConfigs #1"
+        "🇸🇪 SE | TUIC | @vipv2rey #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -129,11 +127,9 @@
         "🇸🇪 SE | VLESS | @v2logy #1",
         "🇸🇪 SE | VLESS | @v2logy #2",
         "🇸🇪 SE | VLESS | @v2logy #3",
-        "🇸🇪 SE | VLESS | @v2ray_collector #1",
         "🇸🇪 SE | VLESS | @v2rayprotocol #1",
         "🇸🇪 SE | TUIC | @vipv2rey #1",
-        "🇸🇪 SE | TUIC | @vipv2rey #2",
-        "🇸🇪 SE | VLESS | @NamiraConfigs #1"
+        "🇸🇪 SE | TUIC | @vipv2rey #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -372,14 +368,6 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇸🇪 SE | VLESS | @v2ray_collector #1",
-      "type": "vless",
-      "server": "31.207.7.181",
-      "server_port": 8443,
-      "uuid": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
-      "packet_encoding": "xudp"
-    },
-    {
       "tag": "🇸🇪 SE | VLESS | @v2rayprotocol #1",
       "type": "vless",
       "server": "lodizu.hagrid-connected.com",
@@ -426,30 +414,6 @@
         "server_name": "",
         "insecure": false,
         "alpn": null
-      }
-    },
-    {
-      "tag": "🇸🇪 SE | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "89.22.224.146",
-      "server_port": 43788,
-      "uuid": "49a6eeaf-7dbf-4aa5-ba21-b36cd47e724e",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "",
-        "headers": {
-          "Host": "kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev"
-        }
       }
     }
   ],

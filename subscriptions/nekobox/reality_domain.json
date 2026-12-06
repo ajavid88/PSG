@@ -80,17 +80,16 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
-        "🇬🇧 GB | VLESS | @NamiraConfigs #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #2",
         "🇩🇪 DE | VLESS | @bored_vpn #1",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
         "🇧🇬 BG | VLESS | @hope_net #1",
         "🇷🇺 RU | VLESS | @mehrosaboran #1",
         "🇷🇺 RU | VLESS | @prrofile_purple #1",
-        "🇫🇷 FR | VLESS | @v2raych #1",
-        "🇫🇷 FR | VLESS | @v2raych #2",
+        "🇧🇬 BG | VLESS | @prrofile_purple #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
-        "🇳🇱 NL | VLESS | @v2rayopen #1"
+        "🇳🇱 NL | VLESS | @v2rayopen #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #3"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -101,17 +100,16 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
-        "🇬🇧 GB | VLESS | @NamiraConfigs #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #2",
         "🇩🇪 DE | VLESS | @bored_vpn #1",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
         "🇧🇬 BG | VLESS | @hope_net #1",
         "🇷🇺 RU | VLESS | @mehrosaboran #1",
         "🇷🇺 RU | VLESS | @prrofile_purple #1",
-        "🇫🇷 FR | VLESS | @v2raych #1",
-        "🇫🇷 FR | VLESS | @v2raych #2",
+        "🇧🇬 BG | VLESS | @prrofile_purple #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
-        "🇳🇱 NL | VLESS | @v2rayopen #1"
+        "🇳🇱 NL | VLESS | @v2rayopen #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #3"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -199,34 +197,12 @@
       }
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #2",
       "type": "vless",
       "server": "panel.jorvexo.ir",
       "server_port": 1152,
-      "uuid": "ab0aa0eb-f0a0-421f-a532-8e9f4ad10db2",
+      "uuid": "e890d3a3-7748-4ba4-a5b9-6a5a7cedc8c9",
       "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇬🇧 GB | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "3e20f9103865.xirzema.ir",
-      "server_port": 2096,
-      "uuid": "56f3c769-4498-4cf9-a931-e89433ddcd22",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
     },
     {
       "tag": "🇩🇪 DE | VLESS | @bored_vpn #1",
@@ -339,33 +315,11 @@
       }
     },
     {
-      "tag": "🇫🇷 FR | VLESS | @v2raych #1",
+      "tag": "🇧🇬 BG | VLESS | @prrofile_purple #1",
       "type": "vless",
-      "server": "toolymusic.pcsfolder.ir",
-      "server_port": 2196,
-      "uuid": "7e0d95bd-9a59-41d9-c7e7-6ed6f378a121",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇫🇷 FR | VLESS | @v2raych #2",
-      "type": "vless",
-      "server": "toolymusic.pcsfolder.ir",
-      "server_port": 2196,
-      "uuid": "7e0d95bd-9a59-41d9-c7e7-6ed6f378a121",
+      "server": "p1real4.greewebservices.ir",
+      "server_port": 1260,
+      "uuid": "56795a1d-0ffd-464f-86fb-c5eddd3ecce0",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -422,6 +376,29 @@
         "reality": {
           "public_key": "",
           "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #3",
+      "type": "vless",
+      "server": "st.netbazshop.ir",
+      "server_port": 8080,
+      "uuid": "4b1d3b5b-8396-478c-b231-c679453ec26b",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tgju.org",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "public_key": "MMlg5Ub-KGnEj6Aj9EAqPPFJHihgPvTvCevCHwoLNko",
+          "short_id": "416bf6228f312a0d",
           "enabled": true
         }
       }

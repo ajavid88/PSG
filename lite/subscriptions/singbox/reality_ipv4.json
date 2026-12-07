@@ -93,11 +93,13 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇳🇱 NL | VLESS | @NamiraConfigs #1",
         "🇩🇪 DE | VLESS | @flyv2ray #1",
         "🇳🇱 NL | VLESS | @flyv2ray #1",
         "🇩🇪 DE | VLESS | @nepo_v2ray #1",
         "🇳🇱 NL | VLESS | @nofiltering2 #1",
         "🇫🇮 FI | VLESS | @orange_vpns #1",
+        "🇳🇱 NL | VLESS | @orange_vpns #1",
         "🇩🇪 DE | VLESS | @outlinereleasedkey #1",
         "🇦🇪 AE | VLESS | @outlinereleasedkey #1",
         "🇺🇸 US | VLESS | @proxygrizzly #1",
@@ -105,8 +107,8 @@
         "🇩🇪 DE | VLESS | @red2ray #1",
         "🇩🇪 DE | VLESS | @red2ray #2",
         "🇵🇱 PL | VLESS | @v2ray_collector #1",
+        "🇨🇾 CY | VLESS | @v2ray_free_conf #1",
         "🇳🇱 NL | VLESS | @v2ray_youtube #1",
-        "🇨🇭 CH | VLESS | @v2raych #1",
         "🇸🇬 SG | VLESS | @v2rayexpress #1",
         "🇳🇱 NL | VLESS | @v2raymelliii #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
@@ -125,11 +127,13 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇳🇱 NL | VLESS | @NamiraConfigs #1",
         "🇩🇪 DE | VLESS | @flyv2ray #1",
         "🇳🇱 NL | VLESS | @flyv2ray #1",
         "🇩🇪 DE | VLESS | @nepo_v2ray #1",
         "🇳🇱 NL | VLESS | @nofiltering2 #1",
         "🇫🇮 FI | VLESS | @orange_vpns #1",
+        "🇳🇱 NL | VLESS | @orange_vpns #1",
         "🇩🇪 DE | VLESS | @outlinereleasedkey #1",
         "🇦🇪 AE | VLESS | @outlinereleasedkey #1",
         "🇺🇸 US | VLESS | @proxygrizzly #1",
@@ -137,8 +141,8 @@
         "🇩🇪 DE | VLESS | @red2ray #1",
         "🇩🇪 DE | VLESS | @red2ray #2",
         "🇵🇱 PL | VLESS | @v2ray_collector #1",
+        "🇨🇾 CY | VLESS | @v2ray_free_conf #1",
         "🇳🇱 NL | VLESS | @v2ray_youtube #1",
-        "🇨🇭 CH | VLESS | @v2raych #1",
         "🇸🇬 SG | VLESS | @v2rayexpress #1",
         "🇳🇱 NL | VLESS | @v2raymelliii #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
@@ -230,6 +234,23 @@
       }
     },
     {
+      "tag": "🇳🇱 NL | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "72.57.78.170",
+      "server_port": 443,
+      "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇩🇪 DE | VLESS | @flyv2ray #1",
       "type": "vless",
       "server": "9.247.23.209",
@@ -304,6 +325,28 @@
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 NL | VLESS | @orange_vpns #1",
+      "type": "vless",
+      "server": "31.77.9.66",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -417,9 +460,26 @@
     {
       "tag": "🇵🇱 PL | VLESS | @v2ray_collector #1",
       "type": "vless",
-      "server": "201.58.178.197",
+      "server": "201.58.178.207",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇨🇾 CY | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "45.15.179.54",
+      "server_port": 443,
+      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -438,28 +498,6 @@
       "server_port": 23576,
       "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
       "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇨🇭 CH | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "45.90.59.15",
-      "server_port": 443,
-      "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
     },
     {
       "tag": "🇸🇬 SG | VLESS | @v2rayexpress #1",

@@ -77,8 +77,6 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #2",
         "🇩🇪 DE | VLESS | @bored_vpn #1",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇩🇪 DE | VLESS | @ehsawn8 #1",
@@ -88,8 +86,6 @@
         "🇩🇪 DE | VLESS | @flyv2ray #1",
         "🇩🇪 DE | VLESS | @flyv2ray #2",
         "🇩🇪 DE | SS | @flyv2ray #1",
-        "🇩🇪 DE | VLESS | @flyv2ray #3",
-        "🇩🇪 DE | VLESS | @free1_vpn #1",
         "🇩🇪 DE | SS | @free1_vpn #1",
         "🇩🇪 DE | VMESS | @ir_netproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
@@ -115,7 +111,7 @@
         "🇩🇪 DE | VLESS | @tobevasl #1",
         "🇩🇪 DE | VLESS | @tobevasl #2",
         "🇩🇪 DE | VLESS | @tobevasl #3",
-        "🇩🇪 DE | VLESS | @v2raych #1",
+        "🇩🇪 DE | VMESS | @v2ray_collector #1",
         "🇩🇪 DE | VLESS | @v2rayngconfiig #1",
         "🇩🇪 DE | VLESS | @v2rayopen #1",
         "🇩🇪 DE | VLESS | @v2rayprotocol #1",
@@ -126,7 +122,7 @@
         "🇩🇪 DE | VLESS | @vipv2rey #1",
         "🇩🇪 DE | VLESS | @vmesskhodam #1",
         "🇩🇪 DE | VLESS | @vpn_ioss #1",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #3"
+        "🇩🇪 DE | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -134,8 +130,6 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #2",
         "🇩🇪 DE | VLESS | @bored_vpn #1",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇩🇪 DE | VLESS | @ehsawn8 #1",
@@ -145,8 +139,6 @@
         "🇩🇪 DE | VLESS | @flyv2ray #1",
         "🇩🇪 DE | VLESS | @flyv2ray #2",
         "🇩🇪 DE | SS | @flyv2ray #1",
-        "🇩🇪 DE | VLESS | @flyv2ray #3",
-        "🇩🇪 DE | VLESS | @free1_vpn #1",
         "🇩🇪 DE | SS | @free1_vpn #1",
         "🇩🇪 DE | VMESS | @ir_netproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
@@ -172,7 +164,7 @@
         "🇩🇪 DE | VLESS | @tobevasl #1",
         "🇩🇪 DE | VLESS | @tobevasl #2",
         "🇩🇪 DE | VLESS | @tobevasl #3",
-        "🇩🇪 DE | VLESS | @v2raych #1",
+        "🇩🇪 DE | VMESS | @v2ray_collector #1",
         "🇩🇪 DE | VLESS | @v2rayngconfiig #1",
         "🇩🇪 DE | VLESS | @v2rayopen #1",
         "🇩🇪 DE | VLESS | @v2rayprotocol #1",
@@ -183,7 +175,7 @@
         "🇩🇪 DE | VLESS | @vipv2rey #1",
         "🇩🇪 DE | VLESS | @vmesskhodam #1",
         "🇩🇪 DE | VLESS | @vpn_ioss #1",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #3"
+        "🇩🇪 DE | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -197,31 +189,6 @@
     {
       "tag": "bypass",
       "type": "direct"
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "5.222.59.141",
-      "server_port": 443,
-      "uuid": "6692a5a0-22b6-403f-b41a-e12eedfc50d6",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #2",
-      "type": "vless",
-      "server": "panel.jorvexo.ir",
-      "server_port": 1152,
-      "uuid": "e890d3a3-7748-4ba4-a5b9-6a5a7cedc8c9",
-      "packet_encoding": "xudp"
     },
     {
       "tag": "🇩🇪 DE | VLESS | @bored_vpn #1",
@@ -371,45 +338,6 @@
       "server_port": 443,
       "method": "MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=",
       "password": null
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @flyv2ray #3",
-      "type": "vless",
-      "server": "185.230.136.79",
-      "server_port": 49895,
-      "uuid": "b2770e22-06dd-49e0-bc94-b993de8673cf",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @free1_vpn #1",
-      "type": "vless",
-      "server": "demsn.welnax.ir",
-      "server_port": 9443,
-      "uuid": "7a46821a-fbd6-36e8-6a92-31b25d114920",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
     },
     {
       "tag": "🇩🇪 DE | SS | @free1_vpn #1",
@@ -805,15 +733,16 @@
       }
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "45.90.99.161",
-      "server_port": 443,
-      "uuid": "e5827b6d-aa77-4ab8-a670-24193cfd1ec5",
-      "packet_encoding": "xudp",
+      "tag": "🇩🇪 DE | VMESS | @v2ray_collector #1",
+      "type": "vmess",
+      "server": "193.108.119.87",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "de-modx.nodexphere.net",
+        "server_name": "xmfhlpy.com",
         "insecure": true,
         "utls": {
           "enabled": true,
@@ -994,25 +923,20 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #3",
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "st.netbazshop.ir",
-      "server_port": 8080,
-      "uuid": "4b1d3b5b-8396-478c-b231-c679453ec26b",
+      "server": "static.104.7.18.78.clients.your-server.de",
+      "server_port": 8443,
+      "uuid": "9dc04454-fa71-494d-92c5-0618332a9c77",
       "packet_encoding": "xudp",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tgju.org",
+        "server_name": "static.107.217.233.167.clients.your-server.de",
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "public_key": "MMlg5Ub-KGnEj6Aj9EAqPPFJHihgPvTvCevCHwoLNko",
-          "short_id": "416bf6228f312a0d",
-          "enabled": true
+          "fingerprint": "chrome"
         }
       }
     }

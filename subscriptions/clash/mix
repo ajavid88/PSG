@@ -23,7 +23,6 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇺🇸 US | TROJAN | @NamiraConfigs #1", "server": "sapatapanel-production.up.railway.app", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "0foUZjIeVGV7m1uezryT3qzzf3e6ehbg"}
   - {"name": "🇽🇽 XX | TROJAN | @configv2rayforfree #1", "server": "188.114.96.1", "port": 2083, "type": "trojan", "skip-cert-verify": false, "password": "nzrc4ma4087c1ukr"}
   - {"name": "🇩🇪 DE | TROJAN | @father_vpn #1", "server": "91.233.8.25", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "I1vtf6pjYsAu-nFnraWAMjKTy90AHitdAz"}
   - {"name": "🇺🇸 US | TROJAN | @free4allvpn #1", "server": "kuame.missionsec.us", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D"}
@@ -62,9 +61,10 @@ proxies:
   - {"name": "🇽🇽 XX | TROJAN | @teamvpnpro #2", "server": "chatbuzzteambhm.chatbuzzt7150.workers.dev", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "c7f9b8f0-bfdb-11ee-a15c-1239d0255272"}
   - {"name": "🇺🇸 US | VMESS | @v2ray4win #1", "server": "45.85.118.88", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "ee30d3ff-da14-4ea8-bcd2-02e8ee3667de", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/aidapp.lifevws", "headers": {"Host": "hstr1675520106270.aidapp.life"}}}
   - {"name": "🇺🇸 US | VMESS | @v2ray4win #2", "server": "cf.sudoer.net", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "c11357eb-a34e-5acb-a309-f8af8082855c", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/api05", "headers": {"Host": "scherehtzflk01.schere.net"}}}
-  - {"name": "🇧🇷 BR | VMESS | @v2ray_collector #1", "server": "103.14.27.207", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
-  - {"name": "🇫🇷 FR | VMESS | @v2ray_collector #1", "server": "46.105.222.157", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
-  - {"name": "🇺🇸 US | TROJAN | @v2ray_free_conf #1", "server": "199.232.78.159", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "jcTG9WSWMJAmR4rv10xpww"}
+  - {"name": "🇩🇪 DE | VMESS | @v2ray_collector #1", "server": "193.108.119.87", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇳🇱 NL | VMESS | @v2ray_collector #1", "server": "209.38.42.238", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇺🇸 US | TROJAN | @v2ray_collector #1", "server": "12.217.32.106", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "5DBEA857D0AAD6AF2D056DC38500E67E"}
+  - {"name": "🇺🇸 US | TROJAN | @v2ray_free_conf #1", "server": "fastly2.dunnexa.ir", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "jcTG9WSWMJAmR4rv10xpww"}
   - {"name": "🇮🇷 IR | VMESS | @v2ray_youtube #1", "server": "tungeeeeeeer.halmifo.ir", "port": 24726, "type": "vmess", "skip-cert-verify": true, "uuid": "aeb4a133-cd54-4266-8c80-f67dcfdec0c8", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
   - {"name": "🇽🇽 XX | VMESS | @vpn_ioss #1", "server": "188.114.96.2", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/truth", "headers": {"Host": "www.windowsmsidownloads.com"}}}
   - {"name": "🇽🇽 XX | TROJAN | @vpnfree85 #1", "server": "188.114.97.6", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "mitivpn"}
@@ -83,7 +83,6 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇺🇸 US | TROJAN | @NamiraConfigs #1'
       - '🇽🇽 XX | TROJAN | @configv2rayforfree #1'
       - '🇩🇪 DE | TROJAN | @father_vpn #1'
       - '🇺🇸 US | TROJAN | @free4allvpn #1'
@@ -122,8 +121,9 @@ proxy-groups:
       - '🇽🇽 XX | TROJAN | @teamvpnpro #2'
       - '🇺🇸 US | VMESS | @v2ray4win #1'
       - '🇺🇸 US | VMESS | @v2ray4win #2'
-      - '🇧🇷 BR | VMESS | @v2ray_collector #1'
-      - '🇫🇷 FR | VMESS | @v2ray_collector #1'
+      - '🇩🇪 DE | VMESS | @v2ray_collector #1'
+      - '🇳🇱 NL | VMESS | @v2ray_collector #1'
+      - '🇺🇸 US | TROJAN | @v2ray_collector #1'
       - '🇺🇸 US | TROJAN | @v2ray_free_conf #1'
       - '🇮🇷 IR | VMESS | @v2ray_youtube #1'
       - '🇽🇽 XX | VMESS | @vpn_ioss #1'

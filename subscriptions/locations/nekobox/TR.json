@@ -77,7 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+        "🇹🇷 TR | VLESS | @v2rayopen #1",
         "🇹🇷 TR | VLESS | @v2raytg #1"
       ],
       "tag": "proxy",
@@ -86,7 +87,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
+        "🇹🇷 TR | VLESS | @v2rayopen #1",
         "🇹🇷 TR | VLESS | @v2raytg #1"
       ],
       "tag": "auto",
@@ -103,26 +105,20 @@
       "type": "direct"
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+      "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
       "type": "vless",
-      "server": "206.1.103.78",
-      "server_port": 14051,
-      "uuid": "ee1ccfae-cc24-4a6a-9232-445489768dda",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "411ea31f-a1ba-4a70-9cfc-c59b00a6932d",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2rayopen #1",
+      "type": "vless",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4545,
+      "uuid": "b5fa8497-0473-44e0-b85c-30e3151ba72a",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇹🇷 TR | VLESS | @v2raytg #1",

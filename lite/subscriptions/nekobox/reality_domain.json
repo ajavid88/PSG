@@ -81,11 +81,10 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇩🇪 DE | VLESS | @NamiraConfigs #1",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #2",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
         "🇧🇬 BG | VLESS | @hope_net #1",
-        "🇪🇪 EE | VLESS | @v2ray_collector #1",
-        "🇷🇺 RU | VLESS | @v2ray_free_conf #1"
+        "🇸🇬 SG | VLESS | @v2raych #1",
+        "🇫🇮 FI | VLESS | @v2rayopen #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -97,11 +96,10 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇩🇪 DE | VLESS | @NamiraConfigs #1",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #2",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1",
         "🇧🇬 BG | VLESS | @hope_net #1",
-        "🇪🇪 EE | VLESS | @v2ray_collector #1",
-        "🇷🇺 RU | VLESS | @v2ray_free_conf #1"
+        "🇸🇬 SG | VLESS | @v2raych #1",
+        "🇫🇮 FI | VLESS | @v2rayopen #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -191,17 +189,9 @@
     {
       "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "4263735de24626gem.garluma.ir",
-      "server_port": 3393,
-      "uuid": "845f5627-0cbb-4bd1-b1ce-f50836a18ee9",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #2",
-      "type": "vless",
-      "server": "primgold.jafarghasemiturkk.ir",
-      "server_port": 8080,
-      "uuid": "08ad7d5c-1b2d-4a9e-8507-82d6df9d4a25",
+      "server": "panel.jorvexo.ir",
+      "server_port": 1152,
+      "uuid": "c3c98c36-c433-47ee-82dc-0372f7347378",
       "packet_encoding": "xudp"
     },
     {
@@ -249,28 +239,19 @@
       }
     },
     {
-      "tag": "🇪🇪 EE | VLESS | @v2ray_collector #1",
+      "tag": "🇸🇬 SG | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "fdd919g.de40.h1clayd.shop",
-      "server_port": 443,
-      "uuid": "89424034-d8de-4173-98b6-ef0a85b8c98f",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "server": "510.150333.xyz",
+      "server_port": 21002,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "packet_encoding": "xudp"
     },
     {
-      "tag": "🇷🇺 RU | VLESS | @v2ray_free_conf #1",
+      "tag": "🇫🇮 FI | VLESS | @v2rayopen #1",
       "type": "vless",
-      "server": "www.skelmoridianservice.com",
+      "server": "648bddt.fi6.hopnode.icu",
       "server_port": 443,
-      "uuid": "ba86b5dd-76c5-4155-be30-dbf0ca09e849",
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -279,6 +260,11 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     }

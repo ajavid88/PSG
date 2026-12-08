@@ -24,6 +24,7 @@ dns:
 
 proxies: 
   - {"name": "🇵🇱 PL | VLESS | @outlinereleasedkey #1", "server": "201.58.178.236", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇵🇱 PL | VLESS | @v2raych #1", "server": "db66aft.ch1.h1clayd.click", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇵🇱 PL | VLESS | @vmesc #1", "server": "81.90.17.116", "port": 777, "type": "vless", "skip-cert-verify": true, "uuid": "3716f057-f2d3-4924-8998-7a5729af7304", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
@@ -39,6 +40,7 @@ proxy-groups:
     interval: 300
     proxies: 
       - '🇵🇱 PL | VLESS | @outlinereleasedkey #1'
+      - '🇵🇱 PL | VLESS | @v2raych #1'
       - '🇵🇱 PL | VLESS | @vmesc #1'
 
   - name: 🌍 Global Media

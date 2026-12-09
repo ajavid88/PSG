@@ -90,6 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇬🇧 GB | VLESS | @NamiraConfigs #1",
         "🇬🇧 GB | VLESS | @ehsawn8 #1",
         "🇬🇧 GB | SS | @father_vpn #1",
         "🇬🇧 GB | SS | @free1_vpn #1",
@@ -100,14 +101,18 @@
         "🇬🇧 GB | SS | @free4allvpn #2",
         "🇬🇧 GB | SS | @kafing_2 #1",
         "🇬🇧 GB | SS | @mtproxy22_v2ray #1",
-        "🇬🇧 GB | SS | @nofiltering2 #1",
         "🇬🇧 GB | VLESS | @privatevpns #1",
         "🇬🇧 GB | VLESS | @privatevpns #2",
         "🇬🇧 GB | VLESS | @v2ray_collector #1",
         "🇬🇧 GB | VLESS | @v2ray_youtube #1",
         "🇬🇧 GB | VLESS | @v2raying #1",
         "🇬🇧 GB | SS | @v2rayopen #1",
+        "🇬🇧 GB | VLESS | @v2rayvpnchannel #1",
+        "🇬🇧 GB | VLESS | @v2rayvpnchannel #2",
         "🇬🇧 GB | SS | @v2rayza #1",
+        "🇬🇧 GB | VLESS | @vlessconfig #1",
+        "🇬🇧 GB | VLESS | @vlessconfig #2",
+        "🇬🇧 GB | SS | @vmesc #1",
         "🇬🇧 GB | VLESS | @vmesskhodam #1"
       ],
       "tag": "proxy",
@@ -116,6 +121,7 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇬🇧 GB | VLESS | @NamiraConfigs #1",
         "🇬🇧 GB | VLESS | @ehsawn8 #1",
         "🇬🇧 GB | SS | @father_vpn #1",
         "🇬🇧 GB | SS | @free1_vpn #1",
@@ -126,14 +132,18 @@
         "🇬🇧 GB | SS | @free4allvpn #2",
         "🇬🇧 GB | SS | @kafing_2 #1",
         "🇬🇧 GB | SS | @mtproxy22_v2ray #1",
-        "🇬🇧 GB | SS | @nofiltering2 #1",
         "🇬🇧 GB | VLESS | @privatevpns #1",
         "🇬🇧 GB | VLESS | @privatevpns #2",
         "🇬🇧 GB | VLESS | @v2ray_collector #1",
         "🇬🇧 GB | VLESS | @v2ray_youtube #1",
         "🇬🇧 GB | VLESS | @v2raying #1",
         "🇬🇧 GB | SS | @v2rayopen #1",
+        "🇬🇧 GB | VLESS | @v2rayvpnchannel #1",
+        "🇬🇧 GB | VLESS | @v2rayvpnchannel #2",
         "🇬🇧 GB | SS | @v2rayza #1",
+        "🇬🇧 GB | VLESS | @vlessconfig #1",
+        "🇬🇧 GB | VLESS | @vlessconfig #2",
+        "🇬🇧 GB | SS | @vmesc #1",
         "🇬🇧 GB | VLESS | @vmesskhodam #1"
       ],
       "tag": "auto",
@@ -144,6 +154,28 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇬🇧 GB | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "717252g.nl8.h1clayd.click",
+      "server_port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇬🇧 GB | VLESS | @ehsawn8 #1",
@@ -226,14 +258,6 @@
       "password": null
     },
     {
-      "tag": "🇬🇧 GB | SS | @nofiltering2 #1",
-      "type": "shadowsocks",
-      "server": "141.98.101.182",
-      "server_port": 443,
-      "method": "YWVzLTEyOC1nY206c2hhZG93c29ja3M=",
-      "password": null
-    },
-    {
       "tag": "🇬🇧 GB | VLESS | @privatevpns #1",
       "type": "vless",
       "server": "3.9.93.223",
@@ -282,11 +306,51 @@
       "password": null
     },
     {
+      "tag": "🇬🇧 GB | VLESS | @v2rayvpnchannel #1",
+      "type": "vless",
+      "server": "3.9.93.223",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇬🇧 GB | VLESS | @v2rayvpnchannel #2",
+      "type": "vless",
+      "server": "51.200.67.55",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇬🇧 GB | SS | @v2rayza #1",
       "type": "shadowsocks",
       "server": "141.98.101.178",
       "server_port": 443,
       "method": "YXV0bzo=",
+      "password": null
+    },
+    {
+      "tag": "🇬🇧 GB | VLESS | @vlessconfig #1",
+      "type": "vless",
+      "server": "3.9.93.223",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇬🇧 GB | VLESS | @vlessconfig #2",
+      "type": "vless",
+      "server": "51.200.67.55",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇬🇧 GB | SS | @vmesc #1",
+      "type": "shadowsocks",
+      "server": "57.129.138.142",
+      "server_port": 8080,
+      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz",
       "password": null
     },
     {

@@ -79,10 +79,7 @@
         "direct",
         "🇸🇨 SC | VLESS | @ai_duet #1",
         "🇸🇨 SC | VLESS | @orange_vpns #1",
-        "🇸🇨 SC | VLESS | @outline_ir #1",
-        "🇸🇨 SC | VLESS | @v2raych #1",
-        "🇸🇨 SC | VLESS | @v2rayopen #1",
-        "🇸🇨 SC | VLESS | @vpn_ioss #1"
+        "🇸🇨 SC | VLESS | @v2rayopen #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -92,10 +89,7 @@
       "outbounds": [
         "🇸🇨 SC | VLESS | @ai_duet #1",
         "🇸🇨 SC | VLESS | @orange_vpns #1",
-        "🇸🇨 SC | VLESS | @outline_ir #1",
-        "🇸🇨 SC | VLESS | @v2raych #1",
-        "🇸🇨 SC | VLESS | @v2rayopen #1",
-        "🇸🇨 SC | VLESS | @vpn_ioss #1"
+        "🇸🇨 SC | VLESS | @v2rayopen #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -145,62 +139,11 @@
       }
     },
     {
-      "tag": "🇸🇨 SC | VLESS | @outline_ir #1",
-      "type": "vless",
-      "server": "196.240.125.227",
-      "server_port": 8443,
-      "uuid": "fedcf544-dc4f-4160-affc-d6aa35fc7e58",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇨 SC | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "196.240.125.26",
-      "server_port": 8443,
-      "uuid": "842932c4-0abc-49b0-8110-9a0f5340f6dd",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "🇸🇨 SC | VLESS | @v2rayopen #1",
       "type": "vless",
       "server": "45.145.56.45",
       "server_port": 443,
       "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇨 SC | VLESS | @vpn_ioss #1",
-      "type": "vless",
-      "server": "196.240.125.237",
-      "server_port": 8443,
-      "uuid": "a7db48c8-f072-4dac-ac17-32eb6f04d11d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

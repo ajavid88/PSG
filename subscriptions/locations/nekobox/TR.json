@@ -78,10 +78,9 @@
         "auto",
         "direct",
         "🇹🇷 TR | VLESS | @free1_vpn #1",
-        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
-        "🇹🇷 TR | VLESS | @v2raych #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
-        "🇹🇷 TR | VLESS | @v2raytg #1"
+        "🇹🇷 TR | VLESS | @v2raytg #1",
+        "🇹🇷 TR | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -90,10 +89,9 @@
       "interval": "10m",
       "outbounds": [
         "🇹🇷 TR | VLESS | @free1_vpn #1",
-        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
-        "🇹🇷 TR | VLESS | @v2raych #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
-        "🇹🇷 TR | VLESS | @v2raytg #1"
+        "🇹🇷 TR | VLESS | @v2raytg #1",
+        "🇹🇷 TR | VLESS | @vmesc #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -117,31 +115,6 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
-      "type": "vless",
-      "server": "45.136.5.71",
-      "server_port": 8443,
-      "uuid": "534c0208-61aa-46b1-8847-e36a686f3ae5",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇹🇷 TR | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "87.120.106.147",
-      "server_port": 443,
-      "uuid": "5e0023aa-6ecd-4c29-8d65-f2c8220a9ce0",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
       "type": "vless",
       "server": "tr.subscriptionservice.ir",
@@ -155,6 +128,14 @@
       "server": "sibilgg.opik.net",
       "server_port": 8080,
       "uuid": "b0e1b204-31b5-40df-b800-169ada16fdb9",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @vmesc #1",
+      "type": "vless",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4545,
+      "uuid": "b5fa8497-0473-44e0-b85c-30e3151ba72a",
       "packet_encoding": "xudp"
     }
   ],

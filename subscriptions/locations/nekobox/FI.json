@@ -78,7 +78,8 @@
         "auto",
         "direct",
         "🇫🇮 FI | VLESS | @bored_vpn #1",
-        "🇫🇮 FI | SS | @orange_vpns #1"
+        "🇫🇮 FI | SS | @orange_vpns #1",
+        "🇫🇮 FI | VLESS | @v2ray_collector #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,7 +88,8 @@
       "interval": "10m",
       "outbounds": [
         "🇫🇮 FI | VLESS | @bored_vpn #1",
-        "🇫🇮 FI | SS | @orange_vpns #1"
+        "🇫🇮 FI | SS | @orange_vpns #1",
+        "🇫🇮 FI | VLESS | @v2ray_collector #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -131,6 +133,14 @@
       "server_port": 58413,
       "method": "MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206UWUyaldYZlRjViszV2p1RHA1NWhPUT09OmlQd2h1VW5mdmVnZTEwMHRROWMxNFE9PQ==",
       "password": null
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @v2ray_collector #1",
+      "type": "vless",
+      "server": "46.62.152.237",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "packet_encoding": "xudp"
     }
   ],
   "route": {

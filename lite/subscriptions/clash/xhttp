@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇪🇪 EE | VLESS | @NamiraConfigs #1", "server": "188.255.236.75", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "escloud.msemse.ru", "reality-opts": {"public-key": "Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg", "short-id": "1ef6fb49"}}
+  - {"name": "🇺🇸 US | TROJAN | @v2raych #1", "server": "iippp.kingmna.com", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "A4sQa31D5CAaCPUwgRl81w"}
+  - {"name": "🇺🇸 US | TROJAN | @v2raych #2", "server": "iippp.kingmna.com", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "A4sQa31D5CAaCPUwgRl81w"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇪🇪 EE | VLESS | @NamiraConfigs #1'
+      - '🇺🇸 US | TROJAN | @v2raych #1'
+      - '🇺🇸 US | TROJAN | @v2raych #2'
 
   - name: 🌍 Global Media
     type: select

@@ -77,7 +77,6 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇽🇽 XX | VLESS | @NamiraConfigs #1",
         "🇽🇽 XX | VLESS | @ai_duet #1",
         "🇽🇽 XX | VLESS | @ai_duet #2",
         "🇽🇽 XX | VLESS | @ai_duet #3",
@@ -89,7 +88,6 @@
         "🇽🇽 XX | VLESS | @artemis_vpn_free #5",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #6",
         "🇽🇽 XX | VLESS | @bored_vpn #1",
-        "🇽🇽 XX | VLESS | @bored_vpn #2",
         "🇽🇽 XX | VLESS | @buffalo_vpn #1",
         "🇽🇽 XX | TROJAN | @configv2rayforfree #1",
         "🇽🇽 XX | VLESS | @customizev2ray #1",
@@ -203,9 +201,6 @@
         "🇽🇽 XX | VLESS | @proxy_confiingir #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
         "🇽🇽 XX | TROJAN | @prrofile_purple #1",
-        "🇽🇽 XX | TROJAN | @prrofile_purple #2",
-        "🇽🇽 XX | TROJAN | @prrofile_purple #3",
-        "🇽🇽 XX | TROJAN | @prrofile_purple #4",
         "🇽🇽 XX | VLESS | @selinc #1",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1",
         "🇽🇽 XX | TROJAN | @spikevpn #1",
@@ -228,7 +223,6 @@
         "🇽🇽 XX | VLESS | @v2ra_ng_iran #5",
         "🇽🇽 XX | VLESS | @v2ra_ng_iran #6",
         "🇽🇽 XX | VLESS | @v2ray4win #1",
-        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇽🇽 XX | VLESS | @v2raybe #1",
         "🇽🇽 XX | VLESS | @v2raybe #2",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
@@ -267,7 +261,6 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇽🇽 XX | VLESS | @NamiraConfigs #1",
         "🇽🇽 XX | VLESS | @ai_duet #1",
         "🇽🇽 XX | VLESS | @ai_duet #2",
         "🇽🇽 XX | VLESS | @ai_duet #3",
@@ -279,7 +272,6 @@
         "🇽🇽 XX | VLESS | @artemis_vpn_free #5",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #6",
         "🇽🇽 XX | VLESS | @bored_vpn #1",
-        "🇽🇽 XX | VLESS | @bored_vpn #2",
         "🇽🇽 XX | VLESS | @buffalo_vpn #1",
         "🇽🇽 XX | TROJAN | @configv2rayforfree #1",
         "🇽🇽 XX | VLESS | @customizev2ray #1",
@@ -393,9 +385,6 @@
         "🇽🇽 XX | VLESS | @proxy_confiingir #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
         "🇽🇽 XX | TROJAN | @prrofile_purple #1",
-        "🇽🇽 XX | TROJAN | @prrofile_purple #2",
-        "🇽🇽 XX | TROJAN | @prrofile_purple #3",
-        "🇽🇽 XX | TROJAN | @prrofile_purple #4",
         "🇽🇽 XX | VLESS | @selinc #1",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1",
         "🇽🇽 XX | TROJAN | @spikevpn #1",
@@ -418,7 +407,6 @@
         "🇽🇽 XX | VLESS | @v2ra_ng_iran #5",
         "🇽🇽 XX | VLESS | @v2ra_ng_iran #6",
         "🇽🇽 XX | VLESS | @v2ray4win #1",
-        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇽🇽 XX | VLESS | @v2raybe #1",
         "🇽🇽 XX | VLESS | @v2raybe #2",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
@@ -463,23 +451,6 @@
     {
       "tag": "bypass",
       "type": "direct"
-    },
-    {
-      "tag": "🇽🇽 XX | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "188.114.97.3",
-      "server_port": 443,
-      "uuid": "0aab9927-a293-4e3c-83cc-84d468121a8f",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
     },
     {
       "tag": "🇽🇽 XX | VLESS | @ai_duet #1",
@@ -563,14 +534,6 @@
     },
     {
       "tag": "🇽🇽 XX | VLESS | @bored_vpn #1",
-      "type": "vless",
-      "server": "dev.rivenbrook.com",
-      "server_port": 22,
-      "uuid": "696811aa-dd70-00ff-83e8-fd1215cc62c0",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇽🇽 XX | VLESS | @bored_vpn #2",
       "type": "vless",
       "server": "hozix.ge.takrah.xyz",
       "server_port": 22,
@@ -2002,55 +1965,7 @@
     {
       "tag": "🇽🇽 XX | TROJAN | @prrofile_purple #1",
       "type": "trojan",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "password": "humanity",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇽🇽 XX | TROJAN | @prrofile_purple #2",
-      "type": "trojan",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "password": "humanity",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇽🇽 XX | TROJAN | @prrofile_purple #3",
-      "type": "trojan",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "password": "humanity",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇽🇽 XX | TROJAN | @prrofile_purple #4",
-      "type": "trojan",
-      "server": "104.18.35.86",
+      "server": "www.speedtest.net",
       "server_port": 443,
       "password": "humanity",
       "tls": {
@@ -2322,31 +2237,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
-      "type": "vmess",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/truth",
-        "headers": {
-          "Host": "www.windowssearchtools.com"
         }
       }
     },

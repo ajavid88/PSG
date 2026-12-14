@@ -23,7 +23,11 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇫🇮 FI | VLESS | @outline_ir #1", "server": "109.122.195.183", "port": 25565, "type": "vless", "skip-cert-verify": true, "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇮 FI | VLESS | @v2ray_collector #1", "server": "77.83.247.149", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇫🇮 FI | VLESS | @v2raych #1", "server": "65.109.182.74", "port": 8585, "type": "vless", "skip-cert-verify": true, "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇮 FI | VLESS | @vmesskhodam #1", "server": "144.31.150.19", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "06285b43-b428-4512-9e49-715154406d4a", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇫🇮 FI | VLESS | @NamiraConfigs #1", "server": "static.153.159.62.46.clients.your-server.de", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "c478597d-4491-4b9a-b781-0df32bdf1a67", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "static.107.217.233.167.clients.your-server.de"}
+  - {"name": "🇫🇮 FI | VLESS | @NamiraConfigs #2", "server": "static.148.214.217.95.clients.your-server.de", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "c478597d-4491-4b9a-b781-0df32bdf1a67", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "static.134.109.167.89.clients.your-server.de"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +41,11 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇫🇮 FI | VLESS | @outline_ir #1'
+      - '🇫🇮 FI | VLESS | @v2ray_collector #1'
+      - '🇫🇮 FI | VLESS | @v2raych #1'
+      - '🇫🇮 FI | VLESS | @vmesskhodam #1'
+      - '🇫🇮 FI | VLESS | @NamiraConfigs #1'
+      - '🇫🇮 FI | VLESS | @NamiraConfigs #2'
 
   - name: 🌍 Global Media
     type: select

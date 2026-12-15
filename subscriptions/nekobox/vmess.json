@@ -96,7 +96,6 @@
         "🇺🇸 US | VMESS | @serverv2ray00 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
-        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇮🇷 IR | VMESS | @v2ray_youtube #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #2",
@@ -104,10 +103,8 @@
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇩🇪 DE | VMESS | @khoneproxy #3",
-        "🇩🇪 DE | VMESS | @mtproxy22_v2ray #1",
         "🇹🇷 TR | VMESS | @orange_vpns #1",
-        "🇽🇽 XX | VMESS | @proxy48 #1",
-        "🇬🇧 GB | VMESS | @v2ray_collector #1"
+        "🇽🇽 XX | VMESS | @proxy48 #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -134,7 +131,6 @@
         "🇺🇸 US | VMESS | @serverv2ray00 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
-        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇮🇷 IR | VMESS | @v2ray_youtube #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #2",
@@ -142,10 +138,8 @@
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇩🇪 DE | VMESS | @khoneproxy #3",
-        "🇩🇪 DE | VMESS | @mtproxy22_v2ray #1",
         "🇹🇷 TR | VMESS | @orange_vpns #1",
-        "🇽🇽 XX | VMESS | @proxy48 #1",
-        "🇬🇧 GB | VMESS | @v2ray_collector #1"
+        "🇽🇽 XX | VMESS | @proxy48 #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -601,31 +595,6 @@
       }
     },
     {
-      "tag": "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
-      "type": "vmess",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/truth",
-        "headers": {
-          "Host": "www.windowssearchtools.com"
-        }
-      }
-    },
-    {
       "tag": "🇮🇷 IR | VMESS | @v2ray_youtube #1",
       "type": "vmess",
       "server": "tungeeeeeeer.halmifo.ir",
@@ -636,31 +605,6 @@
     },
     {
       "tag": "🇽🇽 XX | VMESS | @vpn_ioss #1",
-      "type": "vmess",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/truth",
-        "headers": {
-          "Host": "www.windowssearchtools.com"
-        }
-      }
-    },
-    {
-      "tag": "🇽🇽 XX | VMESS | @vpn_ioss #2",
       "type": "vmess",
       "server": "104.21.3.99",
       "server_port": 443,
@@ -681,6 +625,31 @@
         "path": "/truth",
         "headers": {
           "Host": "www.windowsmsidownloads.com"
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | VMESS | @vpn_ioss #2",
+      "type": "vmess",
+      "server": "www.windowssearchtools.com",
+      "server_port": 443,
+      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "www.windowssearchtools.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/truth",
+        "headers": {
+          "Host": "www.windowssearchtools.com"
         }
       }
     },
@@ -762,15 +731,6 @@
       }
     },
     {
-      "tag": "🇩🇪 DE | VMESS | @mtproxy22_v2ray #1",
-      "type": "vmess",
-      "server": "62.60.217.179",
-      "server_port": 8888,
-      "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
       "tag": "🇹🇷 TR | VMESS | @orange_vpns #1",
       "type": "vmess",
       "server": "155.103.70.195",
@@ -799,24 +759,6 @@
       "transport": {
         "type": "grpc",
         "service_name": "WgCmp8p80KDzo64uHE"
-      }
-    },
-    {
-      "tag": "🇬🇧 GB | VMESS | @v2ray_collector #1",
-      "type": "vmess",
-      "server": "149.7.16.228",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
       }
     }
   ],

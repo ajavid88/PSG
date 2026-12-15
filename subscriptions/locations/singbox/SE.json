@@ -101,6 +101,7 @@
         "🇸🇪 SE | VLESS | @kurd_v2ray #2",
         "🇸🇪 SE | VLESS | @kurd_v2ray #3",
         "🇸🇪 SE | VLESS | @minovpnch #1",
+        "🇸🇪 SE | VLESS | @outline_ir #1",
         "🇸🇪 SE | VLESS | @realvpnmaster #1",
         "🇸🇪 SE | VLESS | @realvpnmaster #2",
         "🇸🇪 SE | VLESS | @realvpnmaster #3",
@@ -110,10 +111,9 @@
         "🇸🇪 SE | VLESS | @v2logy #1",
         "🇸🇪 SE | VLESS | @v2logy #2",
         "🇸🇪 SE | VLESS | @v2logy #3",
-        "🇸🇪 SE | VLESS | @v2ray_collector #1",
         "🇸🇪 SE | TUIC | @vipv2rey #1",
-        "🇸🇪 SE | VLESS | @vmesskhodam #1",
-        "🇸🇪 SE | VLESS | @NamiraConfigs #1"
+        "🇸🇪 SE | VLESS | @vmesc #1",
+        "🇸🇪 SE | VLESS | @vmesskhodam #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -132,6 +132,7 @@
         "🇸🇪 SE | VLESS | @kurd_v2ray #2",
         "🇸🇪 SE | VLESS | @kurd_v2ray #3",
         "🇸🇪 SE | VLESS | @minovpnch #1",
+        "🇸🇪 SE | VLESS | @outline_ir #1",
         "🇸🇪 SE | VLESS | @realvpnmaster #1",
         "🇸🇪 SE | VLESS | @realvpnmaster #2",
         "🇸🇪 SE | VLESS | @realvpnmaster #3",
@@ -141,10 +142,9 @@
         "🇸🇪 SE | VLESS | @v2logy #1",
         "🇸🇪 SE | VLESS | @v2logy #2",
         "🇸🇪 SE | VLESS | @v2logy #3",
-        "🇸🇪 SE | VLESS | @v2ray_collector #1",
         "🇸🇪 SE | TUIC | @vipv2rey #1",
-        "🇸🇪 SE | VLESS | @vmesskhodam #1",
-        "🇸🇪 SE | VLESS | @NamiraConfigs #1"
+        "🇸🇪 SE | VLESS | @vmesc #1",
+        "🇸🇪 SE | VLESS | @vmesskhodam #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -307,6 +307,28 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇸🇪 SE | VLESS | @outline_ir #1",
+      "type": "vless",
+      "server": "fngpya-se.happy-cozy.com",
+      "server_port": 443,
+      "uuid": "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
       "tag": "🇸🇪 SE | VLESS | @realvpnmaster #1",
       "type": "vless",
       "server": "185.146.173.185",
@@ -379,11 +401,27 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇸🇪 SE | VLESS | @v2ray_collector #1",
+      "tag": "🇸🇪 SE | TUIC | @vipv2rey #1",
+      "type": "tuic",
+      "server": "70.34.197.98",
+      "server_port": 443,
+      "uuid": "87bc1693-8860-41d7-acf4-e6edf49abbbb",
+      "password": "87bc1693-8860-41d7-acf4-e6edf49abbbb",
+      "congestion_control": "bbr",
+      "udp_relay_mode": "native",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": false,
+        "alpn": null
+      }
+    },
+    {
+      "tag": "🇸🇪 SE | VLESS | @vmesc #1",
       "type": "vless",
-      "server": "62.93.166.168",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "server": "se2.h1cloud.net",
+      "server_port": 25197,
+      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -401,22 +439,6 @@
       }
     },
     {
-      "tag": "🇸🇪 SE | TUIC | @vipv2rey #1",
-      "type": "tuic",
-      "server": "70.34.197.98",
-      "server_port": 443,
-      "uuid": "87bc1693-8860-41d7-acf4-e6edf49abbbb",
-      "password": "87bc1693-8860-41d7-acf4-e6edf49abbbb",
-      "congestion_control": "bbr",
-      "udp_relay_mode": "native",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": false,
-        "alpn": null
-      }
-    },
-    {
       "tag": "🇸🇪 SE | VLESS | @vmesskhodam #1",
       "type": "vless",
       "server": "51.21.127.61",
@@ -430,29 +452,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇪 SE | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "seq2.sublinkplas.ir",
-      "server_port": 64361,
-      "uuid": "d4a2cd69-f8e1-4f93-8af3-f57746ebe468",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
-          "short_id": "8101b9ba16eb77c7",
-          "enabled": true
         }
       }
     }

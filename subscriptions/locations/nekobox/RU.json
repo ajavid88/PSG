@@ -80,8 +80,7 @@
         "🇷🇺 RU | VLESS | @prrofile_purple #1",
         "🇷🇺 RU | VLESS | @selinc #1",
         "🇷🇺 RU | VLESS | @v2ray_youtube #1",
-        "🇷🇺 RU | VLESS | @vmesc #1",
-        "🇷🇺 RU | VLESS | @vmesc #2"
+        "🇷🇺 RU | VLESS | @v2raych #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -92,8 +91,7 @@
         "🇷🇺 RU | VLESS | @prrofile_purple #1",
         "🇷🇺 RU | VLESS | @selinc #1",
         "🇷🇺 RU | VLESS | @v2ray_youtube #1",
-        "🇷🇺 RU | VLESS | @vmesc #1",
-        "🇷🇺 RU | VLESS | @vmesc #2"
+        "🇷🇺 RU | VLESS | @v2raych #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -170,11 +168,11 @@
       }
     },
     {
-      "tag": "🇷🇺 RU | VLESS | @vmesc #1",
+      "tag": "🇷🇺 RU | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "journal14.pocketfern.top",
+      "server": "80.66.79.158",
       "server_port": 443,
-      "uuid": "7f7246a7-10f6-443e-8d2b-91a84403d257",
+      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -183,28 +181,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇷🇺 RU | VLESS | @vmesc #2",
-      "type": "vless",
-      "server": "5.182.4.113",
-      "server_port": 2119,
-      "uuid": "5d6d00c7-04b0-44f4-9393-15ccf1b1eb21",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     }

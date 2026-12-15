@@ -109,7 +109,6 @@
         "🇺🇸 US | VMESS | @serverv2ray00 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
-        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇮🇷 IR | VMESS | @v2ray_youtube #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #2",
@@ -140,7 +139,6 @@
         "🇺🇸 US | VMESS | @serverv2ray00 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
-        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇮🇷 IR | VMESS | @v2ray_youtube #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #2",
@@ -596,31 +594,6 @@
       }
     },
     {
-      "tag": "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
-      "type": "vmess",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/truth",
-        "headers": {
-          "Host": "www.windowssearchtools.com"
-        }
-      }
-    },
-    {
       "tag": "🇮🇷 IR | VMESS | @v2ray_youtube #1",
       "type": "vmess",
       "server": "tungeeeeeeer.halmifo.ir",
@@ -631,31 +604,6 @@
     },
     {
       "tag": "🇽🇽 XX | VMESS | @vpn_ioss #1",
-      "type": "vmess",
-      "server": "www.windowssearchtools.com",
-      "server_port": 443,
-      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "www.windowssearchtools.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/truth",
-        "headers": {
-          "Host": "www.windowssearchtools.com"
-        }
-      }
-    },
-    {
-      "tag": "🇽🇽 XX | VMESS | @vpn_ioss #2",
       "type": "vmess",
       "server": "104.21.3.99",
       "server_port": 443,
@@ -676,6 +624,31 @@
         "path": "/truth",
         "headers": {
           "Host": "www.windowsmsidownloads.com"
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | VMESS | @vpn_ioss #2",
+      "type": "vmess",
+      "server": "www.windowssearchtools.com",
+      "server_port": 443,
+      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "www.windowssearchtools.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/truth",
+        "headers": {
+          "Host": "www.windowssearchtools.com"
         }
       }
     },

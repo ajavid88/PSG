@@ -77,12 +77,13 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇹🇷 TR | VLESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @NamiraConfigs #1",
+        "🇹🇷 TR | VLESS | @bored_vpn #1",
         "🇹🇷 TR | VMESS | @orange_vpns #1",
-        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
-        "🇹🇷 TR | VLESS | @v2ray_free_conf #2",
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
-        "🇹🇷 TR | VLESS | @v2raytg #1"
+        "🇹🇷 TR | VLESS | @v2raytg #1",
+        "🇹🇷 TR | VLESS | @NamiraConfigs #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -90,12 +91,13 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇹🇷 TR | VLESS | @orange_vpns #1",
+        "🇹🇷 TR | VLESS | @NamiraConfigs #1",
+        "🇹🇷 TR | VLESS | @bored_vpn #1",
         "🇹🇷 TR | VMESS | @orange_vpns #1",
-        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
-        "🇹🇷 TR | VLESS | @v2ray_free_conf #2",
+        "🇹🇷 TR | VLESS | @orange_vpns #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
-        "🇹🇷 TR | VLESS | @v2raytg #1"
+        "🇹🇷 TR | VLESS | @v2raytg #1",
+        "🇹🇷 TR | VLESS | @NamiraConfigs #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -111,11 +113,19 @@
       "type": "direct"
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1",
+      "tag": "🇹🇷 TR | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 8443,
-      "uuid": "2806c236-e19f-44f3-b60f-83e0a2f50211",
+      "server": "tr.parsclad.ir",
+      "server_port": 34562,
+      "uuid": "0a593f81-cfd1-4882-88e9-376f9f13ee57",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @bored_vpn #1",
+      "type": "vless",
+      "server": "pl9.h1cloud.net",
+      "server_port": 25945,
+      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
       "packet_encoding": "xudp"
     },
     {
@@ -128,7 +138,7 @@
       "alter_id": 0
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+      "tag": "🇹🇷 TR | VLESS | @orange_vpns #1",
       "type": "vless",
       "server": "188.132.174.106",
       "server_port": 443,
@@ -150,14 +160,6 @@
       }
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @v2ray_free_conf #2",
-      "type": "vless",
-      "server": "pl9.h1cloud.net",
-      "server_port": 25945,
-      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
-      "packet_encoding": "xudp"
-    },
-    {
       "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
       "type": "vless",
       "server": "tr.subscriptionservice.ir",
@@ -172,6 +174,29 @@
       "server_port": 8080,
       "uuid": "b0e1b204-31b5-40df-b800-169ada16fdb9",
       "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @NamiraConfigs #2",
+      "type": "vless",
+      "server": "opdhly.salamatradio.net",
+      "server_port": 443,
+      "uuid": "523ce961-f689-401b-b00f-3527dbd296a0",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "addons.mozilla.org",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "7-zzxpMNgtLd8Q1pO2nNlncfEi3SZssv5Co1geCu_x0",
+          "short_id": "b9efe110be803f58",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

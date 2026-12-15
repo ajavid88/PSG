@@ -86,13 +86,12 @@
         "🇽🇽 XX | TROJAN | @prrofile_purple #2",
         "🇽🇽 XX | TROJAN | @spikevpn #1",
         "🇽🇽 XX | TROJAN | @spikevpn #2",
+        "🇫🇮 FI | TROJAN | @v2ray_collector #1",
         "🇽🇽 XX | TROJAN | @vpnfree85 #1",
         "🇽🇽 XX | TROJAN | @vpnowl #1",
         "🇺🇸 US | TROJAN | @free4allvpn #1",
-        "🇺🇸 US | TROJAN | @outlinereleasedkey #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #1",
-        "🇽🇽 XX | TROJAN | @teamvpnpro #2",
-        "🇫🇷 FR | TROJAN | @NamiraConfigs #1"
+        "🇽🇽 XX | TROJAN | @teamvpnpro #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -109,13 +108,12 @@
         "🇽🇽 XX | TROJAN | @prrofile_purple #2",
         "🇽🇽 XX | TROJAN | @spikevpn #1",
         "🇽🇽 XX | TROJAN | @spikevpn #2",
+        "🇫🇮 FI | TROJAN | @v2ray_collector #1",
         "🇽🇽 XX | TROJAN | @vpnfree85 #1",
         "🇽🇽 XX | TROJAN | @vpnowl #1",
         "🇺🇸 US | TROJAN | @free4allvpn #1",
-        "🇺🇸 US | TROJAN | @outlinereleasedkey #1",
         "🇽🇽 XX | TROJAN | @teamvpnpro #1",
-        "🇽🇽 XX | TROJAN | @teamvpnpro #2",
-        "🇫🇷 FR | TROJAN | @NamiraConfigs #1"
+        "🇽🇽 XX | TROJAN | @teamvpnpro #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -290,6 +288,22 @@
       }
     },
     {
+      "tag": "🇫🇮 FI | TROJAN | @v2ray_collector #1",
+      "type": "trojan",
+      "server": "132.243.223.7",
+      "server_port": 443,
+      "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇽🇽 XX | TROJAN | @vpnfree85 #1",
       "type": "trojan",
       "server": "188.114.97.6",
@@ -338,13 +352,6 @@
       }
     },
     {
-      "tag": "🇺🇸 US | TROJAN | @outlinereleasedkey #1",
-      "type": "trojan",
-      "server": "sclass-c2.catcat321.com",
-      "server_port": 20003,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-    },
-    {
       "tag": "🇽🇽 XX | TROJAN | @teamvpnpro #1",
       "type": "trojan",
       "server": "chatbuzzteambhm.chatbuzzt7150.workers.dev",
@@ -375,13 +382,6 @@
           "fingerprint": "chrome"
         }
       }
-    },
-    {
-      "tag": "🇫🇷 FR | TROJAN | @NamiraConfigs #1",
-      "type": "trojan",
-      "server": "panel.jeprost.ir",
-      "server_port": 2097,
-      "password": "e8f37ff3b31d4a43af46425e440a122b"
     }
   ],
   "route": {

@@ -79,9 +79,10 @@
         "direct",
         "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
         "🇫🇮 FI | VLESS | @orange_vpns #1",
+        "🇫🇮 FI | VLESS | @orange_vpns #2",
         "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-        "🇫🇮 FI | VLESS | @vmesc #1",
-        "🇫🇮 FI | VLESS | @vmesskhodam #1"
+        "🇫🇮 FI | VMESS | @v2ray_free_conf #1",
+        "🇫🇮 FI | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -91,9 +92,10 @@
       "outbounds": [
         "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
         "🇫🇮 FI | VLESS | @orange_vpns #1",
+        "🇫🇮 FI | VLESS | @orange_vpns #2",
         "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
-        "🇫🇮 FI | VLESS | @vmesc #1",
-        "🇫🇮 FI | VLESS | @vmesskhodam #1"
+        "🇫🇮 FI | VMESS | @v2ray_free_conf #1",
+        "🇫🇮 FI | VLESS | @vmesc #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -125,6 +127,14 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇫🇮 FI | VLESS | @orange_vpns #2",
+      "type": "vless",
+      "server": "65.109.182.74",
+      "server_port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
       "type": "vless",
       "server": "31.76.30.253",
@@ -133,33 +143,20 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇫🇮 FI | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "185.212.149.7",
+      "server_port": 52080,
+      "uuid": "ec3c8b97-f308-4fee-aa16-95e2c7595acd",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
       "tag": "🇫🇮 FI | VLESS | @vmesc #1",
       "type": "vless",
       "server": "45.144.53.235",
       "server_port": 443,
       "uuid": "3a308c69-233d-4f01-95cb-e9a3e394ee5f",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇫🇮 FI | VLESS | @vmesskhodam #1",
-      "type": "vless",
-      "server": "144.31.150.19",
-      "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

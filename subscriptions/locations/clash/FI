@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇷🇸 RS | VLESS | @v2ray_collector #1", "server": "static-7wpa.sagereef.org", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337", "network": "grpc", "tls": false, "udp": true, "client-fingerprint": "chrome", "grpc-opts": {"grpc-service-name": ""}}
+  - {"name": "🇫🇮 FI | VMESS | @v2ray_free_conf #1", "server": "185.212.149.7", "port": 52080, "type": "vmess", "skip-cert-verify": true, "uuid": "ec3c8b97-f308-4fee-aa16-95e2c7595acd", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": false}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇷🇸 RS | VLESS | @v2ray_collector #1'
+      - '🇫🇮 FI | VMESS | @v2ray_free_conf #1'
 
   - name: 🌍 Global Media
     type: select

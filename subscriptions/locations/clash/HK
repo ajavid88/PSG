@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇱🇻 LV | VLESS | @v2ray_collector #1", "server": "91.108.189.10", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81", "network": "grpc", "tls": false, "udp": true, "client-fingerprint": "chrome", "grpc-opts": {"grpc-service-name": ""}}
+  - {"name": "🇭🇰 HK | TROJAN | @v2ray_collector #1", "server": "still-goose.otter826.click", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "UX82473651"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇱🇻 LV | VLESS | @v2ray_collector #1'
+      - '🇭🇰 HK | TROJAN | @v2ray_collector #1'
 
   - name: 🌍 Global Media
     type: select

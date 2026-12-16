@@ -77,7 +77,10 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇵🇱 PL | SS | @hope_net #1"
+        "همکاری_ملی",
+        "جاویدشاه",
+        "KingRezaPahlavi",
+        "🇹🇷 TR | SS | @free1_vpn #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +88,10 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇵🇱 PL | SS | @hope_net #1"
+        "همکاری_ملی",
+        "جاویدشاه",
+        "KingRezaPahlavi",
+        "🇹🇷 TR | SS | @free1_vpn #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,11 +107,83 @@
       "type": "direct"
     },
     {
-      "tag": "🇵🇱 PL | SS | @hope_net #1",
+      "tag": "همکاری_ملی",
+      "type": "vless",
+      "server": "127.0.0.1",
+      "server_port": 443,
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "جاویدشاه",
+      "type": "vless",
+      "server": "127.0.0.1",
+      "server_port": 443,
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "KingRezaPahlavi",
+      "type": "vless",
+      "server": "127.0.0.1",
+      "server_port": 443,
+      "uuid": "00000000-0000-0000-0000-000000000000",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 TR | SS | @free1_vpn #1",
       "type": "shadowsocks",
-      "server": "217.30.10.44",
-      "server_port": 9095,
-      "method": "YWVzLTI1Ni1jZmI6TjdqM3BkVFlrS21zeThDUg==",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA==",
       "password": null
     }
   ],

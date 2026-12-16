@@ -90,10 +90,11 @@
         "🇺🇸 US | VMESS | @mi_pn_official #2",
         "🇺🇸 US | VMESS | @proxy48 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
-        "🇮🇷 IR | VMESS | @v2ray_youtube #1",
+        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
-        "🇩🇪 DE | VMESS | @khoneproxy #2"
+        "🇩🇪 DE | VMESS | @khoneproxy #2",
+        "🇹🇷 TR | VMESS | @orange_vpns #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -114,10 +115,11 @@
         "🇺🇸 US | VMESS | @mi_pn_official #2",
         "🇺🇸 US | VMESS | @proxy48 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
-        "🇮🇷 IR | VMESS | @v2ray_youtube #1",
+        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
-        "🇩🇪 DE | VMESS | @khoneproxy #2"
+        "🇩🇪 DE | VMESS | @khoneproxy #2",
+        "🇹🇷 TR | VMESS | @orange_vpns #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -439,13 +441,29 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VMESS | @v2ray_youtube #1",
+      "tag": "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
       "type": "vmess",
-      "server": "tungeeeeeeer.halmifo.ir",
-      "server_port": 24726,
-      "uuid": "aeb4a133-cd54-4266-8c80-f67dcfdec0c8",
+      "server": "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev",
+      "server_port": 443,
+      "uuid": "2aef2302-fc3f-4e92-81c4-0edea047d6ff",
       "security": "auto",
-      "alter_id": 0
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v1/stream/main/m/2aef2302-fc3f-4e92-81c4-0edea047d6ff",
+        "headers": {
+          "Host": "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev"
+        }
+      }
     },
     {
       "tag": "🇺🇸 US | VMESS | @vpngate_config #1",
@@ -505,6 +523,15 @@
           "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "tag": "🇹🇷 TR | VMESS | @orange_vpns #1",
+      "type": "vmess",
+      "server": "155.103.70.195",
+      "server_port": 26779,
+      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
+      "security": "auto",
+      "alter_id": 0
     }
   ],
   "route": {

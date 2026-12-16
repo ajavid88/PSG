@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇸🇨 SC | TROJAN | @outline_ir #1", "server": "t21.emnode.top", "port": 8773, "type": "trojan", "skip-cert-verify": false, "password": "afb659e0-ffab-471e-b682-696f8c5b3c47"}
+  - {"name": "🇭🇷 HR | VLESS | @v2ray_collector #1", "server": "45.95.169.44", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇸🇨 SC | TROJAN | @outline_ir #1'
+      - '🇭🇷 HR | VLESS | @v2ray_collector #1'
 
   - name: 🌍 Global Media
     type: select

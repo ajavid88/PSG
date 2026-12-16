@@ -93,13 +93,13 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇮🇷 IR | VLESS | @NamiraConfigs #1",
-        "🇹🇷 TR | VLESS | @bored_vpn #1",
-        "🇺🇸 US | VLESS | @bored_vpn #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
+        "🇵🇱 PL | VLESS | @NamiraConfigs #1",
+        "🇩🇪 DE | VLESS | @bored_vpn #1",
+        "🇮🇷 IR | VLESS | @bored_vpn #1",
         "🇧🇬 BG | VLESS | @mehrosaboran #1",
         "🇷🇺 RU | VLESS | @prrofile_purple #1",
-        "🇫🇮 FI | VLESS | @v2raych #1",
-        "🇳🇱 NL | VLESS | @v2rayprotocol #1"
+        "🇩🇪 DE | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -110,13 +110,13 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇮🇷 IR | VLESS | @NamiraConfigs #1",
-        "🇹🇷 TR | VLESS | @bored_vpn #1",
-        "🇺🇸 US | VLESS | @bored_vpn #1",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
+        "🇵🇱 PL | VLESS | @NamiraConfigs #1",
+        "🇩🇪 DE | VLESS | @bored_vpn #1",
+        "🇮🇷 IR | VLESS | @bored_vpn #1",
         "🇧🇬 BG | VLESS | @mehrosaboran #1",
         "🇷🇺 RU | VLESS | @prrofile_purple #1",
-        "🇫🇮 FI | VLESS | @v2raych #1",
-        "🇳🇱 NL | VLESS | @v2rayprotocol #1"
+        "🇩🇪 DE | VLESS | @vmesc #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -200,11 +200,11 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @NamiraConfigs #1",
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "isiai-1-1-----1------1----1-1--2-3-2------2------2.kafsh-topakin.ir",
-      "server_port": 443,
-      "uuid": "a04e5114-689e-4666-a2e0-4ae2e494932e",
+      "server": "port.zorfel.ir",
+      "server_port": 2028,
+      "uuid": "d9a4b599-d3d1-4b93-b092-fee5b294e3f8",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -213,27 +213,50 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": ""
       }
     },
     {
-      "tag": "🇹🇷 TR | VLESS | @bored_vpn #1",
+      "tag": "🇵🇱 PL | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "pl9.h1cloud.net",
-      "server_port": 25945,
-      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
+      "server": "31.77.75.78.sslip.io",
+      "server_port": 2053,
+      "uuid": "55eb34d8-5d1a-4417-9ef8-93d7afdbf721",
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇺🇸 US | VLESS | @bored_vpn #1",
+      "tag": "🇩🇪 DE | VLESS | @bored_vpn #1",
       "type": "vless",
       "server": "cloud-de04.dynv6.net",
       "server_port": 8443,
       "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @bored_vpn #1",
+      "type": "vless",
+      "server": "front.arazmta.ir",
+      "server_port": 34467,
+      "uuid": "5cac8a52-b194-4068-9c2a-3fa3c08e418d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -295,33 +318,11 @@
       }
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @v2raych #1",
+      "tag": "🇩🇪 DE | VLESS | @vmesc #1",
       "type": "vless",
-      "server": "gmb.khinikadze.com",
-      "server_port": 443,
-      "uuid": "3a308c69-233d-4f01-95cb-e9a3e394ee5f",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 NL | VLESS | @v2rayprotocol #1",
-      "type": "vless",
-      "server": "foriran.captain-na.com",
-      "server_port": 49448,
-      "uuid": "0aee6f21-b9cc-47e4-a447-c83d0976d57c",
+      "server": "xn-free.onlinernet.ir",
+      "server_port": 9053,
+      "uuid": "16079c57-b94d-4e4a-b974-538acdb8f23a",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

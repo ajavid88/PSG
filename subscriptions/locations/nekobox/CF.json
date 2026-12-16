@@ -171,7 +171,6 @@
         "🇽🇽 XX | VLESS | @nepo_v2ray #3",
         "🇽🇽 XX | VLESS | @nepo_v2ray #4",
         "🇽🇽 XX | VLESS | @nepo_v2ray #5",
-        "🇽🇽 XX | VLESS | @netfreedom0 #1",
         "🇽🇽 XX | VLESS | @new_proxy_channel #1",
         "🇽🇽 XX | VLESS | @new_proxy_channel #2",
         "🇽🇽 XX | VLESS | @new_proxy_channel #3",
@@ -220,7 +219,6 @@
         "🇽🇽 XX | VLESS | @v2ra_ng_iran #5",
         "🇽🇽 XX | VLESS | @v2ra_ng_iran #6",
         "🇽🇽 XX | VLESS | @v2ray4win #1",
-        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇽🇽 XX | VLESS | @v2raybe #1",
         "🇽🇽 XX | VLESS | @v2raybe #2",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
@@ -248,10 +246,12 @@
         "🇽🇽 XX | VLESS | @vip_vpn_2022 #2",
         "🇽🇽 XX | VLESS | @vip_vpn_2022 #3",
         "🇽🇽 XX | VMESS | @vpn_ioss #1",
+        "🇽🇽 XX | VMESS | @vpn_ioss #2",
         "🇽🇽 XX | VLESS | @vpn_ocean #1",
         "🇽🇽 XX | TROJAN | @vpnfree85 #1",
         "🇽🇽 XX | TROJAN | @vpnowl #1",
-        "🇽🇽 XX | VLESS | @wbrovers #1"
+        "🇽🇽 XX | VLESS | @wbrovers #1",
+        "🇽🇽 XX | TROJAN | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -353,7 +353,6 @@
         "🇽🇽 XX | VLESS | @nepo_v2ray #3",
         "🇽🇽 XX | VLESS | @nepo_v2ray #4",
         "🇽🇽 XX | VLESS | @nepo_v2ray #5",
-        "🇽🇽 XX | VLESS | @netfreedom0 #1",
         "🇽🇽 XX | VLESS | @new_proxy_channel #1",
         "🇽🇽 XX | VLESS | @new_proxy_channel #2",
         "🇽🇽 XX | VLESS | @new_proxy_channel #3",
@@ -402,7 +401,6 @@
         "🇽🇽 XX | VLESS | @v2ra_ng_iran #5",
         "🇽🇽 XX | VLESS | @v2ra_ng_iran #6",
         "🇽🇽 XX | VLESS | @v2ray4win #1",
-        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇽🇽 XX | VLESS | @v2raybe #1",
         "🇽🇽 XX | VLESS | @v2raybe #2",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
@@ -430,10 +428,12 @@
         "🇽🇽 XX | VLESS | @vip_vpn_2022 #2",
         "🇽🇽 XX | VLESS | @vip_vpn_2022 #3",
         "🇽🇽 XX | VMESS | @vpn_ioss #1",
+        "🇽🇽 XX | VMESS | @vpn_ioss #2",
         "🇽🇽 XX | VLESS | @vpn_ocean #1",
         "🇽🇽 XX | TROJAN | @vpnfree85 #1",
         "🇽🇽 XX | TROJAN | @vpnowl #1",
-        "🇽🇽 XX | VLESS | @wbrovers #1"
+        "🇽🇽 XX | VLESS | @wbrovers #1",
+        "🇽🇽 XX | TROJAN | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -1567,30 +1567,6 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇽🇽 XX | VLESS | @netfreedom0 #1",
-      "type": "vless",
-      "server": "104.19.230.21",
-      "server_port": 443,
-      "uuid": "a25e0e1d-a6ee-41a7-89d6-5dda0e9a6c49",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": ""
-        }
-      }
-    },
-    {
       "tag": "🇽🇽 XX | VLESS | @new_proxy_channel #1",
       "type": "vless",
       "server": "188.114.99.99",
@@ -2188,31 +2164,6 @@
       }
     },
     {
-      "tag": "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
-      "type": "vmess",
-      "server": "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev",
-      "server_port": 443,
-      "uuid": "2aef2302-fc3f-4e92-81c4-0edea047d6ff",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v1/stream/main/m/2aef2302-fc3f-4e92-81c4-0edea047d6ff",
-        "headers": {
-          "Host": "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev"
-        }
-      }
-    },
-    {
       "tag": "🇽🇽 XX | VLESS | @v2raybe #1",
       "type": "vless",
       "server": "berovps.masoodbiranvand-230.workers.dev",
@@ -2522,6 +2473,31 @@
     {
       "tag": "🇽🇽 XX | VMESS | @vpn_ioss #1",
       "type": "vmess",
+      "server": "www.windowssearchtools.com",
+      "server_port": 443,
+      "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "www.windowssearchtools.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/truth",
+        "headers": {
+          "Host": "www.windowssearchtools.com"
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | VMESS | @vpn_ioss #2",
+      "type": "vmess",
       "server": "104.21.3.99",
       "server_port": 443,
       "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
@@ -2603,6 +2579,22 @@
       "tls": {
         "enabled": true,
         "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | TROJAN | @NamiraConfigs #1",
+      "type": "trojan",
+      "server": "172.67.71.122",
+      "server_port": 443,
+      "password": "bpb-trojan",
+      "tls": {
+        "enabled": true,
+        "server_name": "kargar001.pages.dev",
         "insecure": true,
         "utls": {
           "enabled": true,

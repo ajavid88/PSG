@@ -77,10 +77,12 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇫🇮 FI | VLESS | @kafing_2 #1",
+        "🇫🇮 FI | VLESS | @bored_vpn #1",
         "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
         "🇫🇮 FI | VLESS | @orange_vpns #1",
         "🇫🇮 FI | VLESS | @orange_vpns #2",
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
+        "🇫🇮 FI | VLESS | @v2raych #1",
         "🇫🇮 FI | VLESS | @v2rayngvpn_1 #1",
         "🇫🇮 FI | VLESS | @vmesc #1"
       ],
@@ -90,10 +92,12 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇫🇮 FI | VLESS | @kafing_2 #1",
+        "🇫🇮 FI | VLESS | @bored_vpn #1",
         "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
         "🇫🇮 FI | VLESS | @orange_vpns #1",
         "🇫🇮 FI | VLESS | @orange_vpns #2",
+        "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
+        "🇫🇮 FI | VLESS | @v2raych #1",
         "🇫🇮 FI | VLESS | @v2rayngvpn_1 #1",
         "🇫🇮 FI | VLESS | @vmesc #1"
       ],
@@ -111,21 +115,12 @@
       "type": "direct"
     },
     {
-      "tag": "🇫🇮 FI | VLESS | @kafing_2 #1",
+      "tag": "🇫🇮 FI | VLESS | @bored_vpn #1",
       "type": "vless",
-      "server": "www.tgju.org",
-      "server_port": 443,
-      "uuid": "f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "server": "img.tworiverssoftware.com",
+      "server_port": 3320,
+      "uuid": "T%40ELEGRAM-ID-conf0088",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇫🇮 FI | VLESS | @mtproxy22_v2ray #1",
@@ -149,6 +144,22 @@
       "server": "65.109.182.74",
       "server_port": 8585,
       "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1",
+      "type": "vless",
+      "server": "31.76.30.224",
+      "server_port": 8010,
+      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇫🇮 FI | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "31.76.30.224",
+      "server_port": 8010,
+      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
       "packet_encoding": "xudp"
     },
     {

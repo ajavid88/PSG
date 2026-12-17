@@ -107,7 +107,8 @@
         "🇺🇸 US | VMESS | @serverv2ray00 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
-        "🇮🇷 IR | VMESS | @v2raych #1",
+        "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
+        "🇩🇪 DE | VMESS | @v2ray_free_conf #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
@@ -116,8 +117,6 @@
         "🇹🇷 TR | VMESS | @orange_vpns #1",
         "🇦🇹 AT | VMESS | @orange_vpns #1",
         "🇽🇽 XX | VMESS | @proxy48 #1",
-        "🇫🇮 FI | VMESS | @v2ray_free_conf #1",
-        "🇺🇸 US | VMESS | @v2raych #1",
         "🇺🇸 US | VMESS | @v2rayopen #1"
       ],
       "tag": "proxy",
@@ -143,7 +142,8 @@
         "🇺🇸 US | VMESS | @serverv2ray00 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
-        "🇮🇷 IR | VMESS | @v2raych #1",
+        "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
+        "🇩🇪 DE | VMESS | @v2ray_free_conf #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
@@ -152,8 +152,6 @@
         "🇹🇷 TR | VMESS | @orange_vpns #1",
         "🇦🇹 AT | VMESS | @orange_vpns #1",
         "🇽🇽 XX | VMESS | @proxy48 #1",
-        "🇫🇮 FI | VMESS | @v2ray_free_conf #1",
-        "🇺🇸 US | VMESS | @v2raych #1",
         "🇺🇸 US | VMESS | @v2rayopen #1"
       ],
       "tag": "auto",
@@ -556,11 +554,20 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VMESS | @v2raych #1",
+      "tag": "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
       "type": "vmess",
       "server": "dashboard.nixonthost.top",
       "server_port": 41042,
-      "uuid": "d11d427d-8d10-4ef9-b45e-444f884cd06b",
+      "uuid": "ab388638-8e56-48ac-961e-bd66fa952785",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "tag": "🇩🇪 DE | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "novin.pelnaro.ir",
+      "server_port": 8080,
+      "uuid": "dca503fb-8b4d-4388-ac46-cd2cf1f7e26c",
       "security": "auto",
       "alter_id": 0
     },
@@ -713,33 +720,6 @@
       "transport": {
         "type": "grpc",
         "service_name": "WgCmp8p80KDzo64uHE"
-      }
-    },
-    {
-      "tag": "🇫🇮 FI | VMESS | @v2ray_free_conf #1",
-      "type": "vmess",
-      "server": "185.212.149.7",
-      "server_port": 52080,
-      "uuid": "ec3c8b97-f308-4fee-aa16-95e2c7595acd",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
-      "tag": "🇺🇸 US | VMESS | @v2raych #1",
-      "type": "vmess",
-      "server": "172.111.38.246",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
       }
     },
     {

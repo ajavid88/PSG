@@ -86,8 +86,6 @@
         "🇹🇷 TR | VMESS | @orange_vpns #1",
         "🇦🇹 AT | VMESS | @orange_vpns #1",
         "🇽🇽 XX | VMESS | @proxy48 #1",
-        "🇫🇮 FI | VMESS | @v2ray_free_conf #1",
-        "🇺🇸 US | VMESS | @v2raych #1",
         "🇺🇸 US | VMESS | @v2rayopen #1"
       ],
       "tag": "proxy",
@@ -105,8 +103,6 @@
         "🇹🇷 TR | VMESS | @orange_vpns #1",
         "🇦🇹 AT | VMESS | @orange_vpns #1",
         "🇽🇽 XX | VMESS | @proxy48 #1",
-        "🇫🇮 FI | VMESS | @v2ray_free_conf #1",
-        "🇺🇸 US | VMESS | @v2raych #1",
         "🇺🇸 US | VMESS | @v2rayopen #1"
       ],
       "tag": "auto",
@@ -293,33 +289,6 @@
       "transport": {
         "type": "grpc",
         "service_name": "WgCmp8p80KDzo64uHE"
-      }
-    },
-    {
-      "tag": "🇫🇮 FI | VMESS | @v2ray_free_conf #1",
-      "type": "vmess",
-      "server": "185.212.149.7",
-      "server_port": 52080,
-      "uuid": "ec3c8b97-f308-4fee-aa16-95e2c7595acd",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
-      "tag": "🇺🇸 US | VMESS | @v2raych #1",
-      "type": "vmess",
-      "server": "172.111.38.246",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
       }
     },
     {

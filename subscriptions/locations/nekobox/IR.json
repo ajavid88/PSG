@@ -77,10 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇷 IR | VLESS | @NamiraConfigs #1",
         "🇮🇷 IR | SS | @ai_duet #1",
         "🇮🇷 IR | VLESS | @bored_vpn #1",
-        "🇮🇷 IR | VLESS | @bored_vpn #2",
         "🇮🇷 IR | VLESS | @config_proxy #1",
         "🇮🇷 IR | VLESS | @config_proxy #2",
         "🇮🇷 IR | VLESS | @father_vpn #1",
@@ -95,8 +93,10 @@
         "🇮🇷 IR | VLESS | @nofiltering2 #2",
         "🇮🇷 IR | VLESS | @prooxyk #1",
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
+        "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
+        "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
-        "🇮🇷 IR | VMESS | @v2raych #1",
+        "🇮🇷 IR | VLESS | @v2raych #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
@@ -108,10 +108,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇷 IR | VLESS | @NamiraConfigs #1",
         "🇮🇷 IR | SS | @ai_duet #1",
         "🇮🇷 IR | VLESS | @bored_vpn #1",
-        "🇮🇷 IR | VLESS | @bored_vpn #2",
         "🇮🇷 IR | VLESS | @config_proxy #1",
         "🇮🇷 IR | VLESS | @config_proxy #2",
         "🇮🇷 IR | VLESS | @father_vpn #1",
@@ -126,8 +124,10 @@
         "🇮🇷 IR | VLESS | @nofiltering2 #2",
         "🇮🇷 IR | VLESS | @prooxyk #1",
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
+        "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
+        "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
-        "🇮🇷 IR | VMESS | @v2raych #1",
+        "🇮🇷 IR | VLESS | @v2raych #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
@@ -147,14 +147,6 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "176.117.107.240",
-      "server_port": 55749,
-      "uuid": "b0be9e0e-6222-4fc1-9f45-bd8ab7b5d8ce",
-      "packet_encoding": "xudp"
-    },
-    {
       "tag": "🇮🇷 IR | SS | @ai_duet #1",
       "type": "shadowsocks",
       "server": "109.122.251.86",
@@ -164,28 +156,6 @@
     },
     {
       "tag": "🇮🇷 IR | VLESS | @bored_vpn #1",
-      "type": "vless",
-      "server": "front.arazmta.ir",
-      "server_port": 34467,
-      "uuid": "5cac8a52-b194-4068-9c2a-3fa3c08e418d",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @bored_vpn #2",
       "type": "vless",
       "server": "beta.altheora.ir",
       "server_port": 42188,
@@ -347,6 +317,32 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "dashboard.nixonthost.top",
+      "server_port": 41042,
+      "uuid": "ab388638-8e56-48ac-961e-bd66fa952785",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "brzz.freezen.shop",
+      "server_port": 2053,
+      "uuid": "7cd19b78-82d9-41a7-ab3b-deb35a923496",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
       "type": "vless",
       "server": "185.143.233.120",
@@ -355,13 +351,21 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇮🇷 IR | VMESS | @v2raych #1",
-      "type": "vmess",
-      "server": "dashboard.nixonthost.top",
-      "server_port": 41042,
-      "uuid": "d11d427d-8d10-4ef9-b45e-444f884cd06b",
-      "security": "auto",
-      "alter_id": 0
+      "tag": "🇮🇷 IR | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "webam3.freezen.shop",
+      "server_port": 2053,
+      "uuid": "7cd19b78-82d9-41a7-ab3b-deb35a923496",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",

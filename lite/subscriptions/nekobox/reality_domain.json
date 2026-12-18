@@ -84,6 +84,9 @@
         "🇧🇬 BG | VLESS | @mehrosaboran #1",
         "🇺🇸 US | VLESS | @mtproxy22_v2ray #1",
         "🇳🇱 NL | VLESS | @orange_vpns #1",
+        "🇬🇧 GB | VLESS | @v2ray_free_conf #1",
+        "🇮🇷 IR | VLESS | @v2raych #1",
+        "🇩🇪 DE | VLESS | @v2raych #1",
         "🇷🇺 RU | VLESS | @v2rayprotocol #1"
       ],
       "tag": "proxy",
@@ -99,6 +102,9 @@
         "🇧🇬 BG | VLESS | @mehrosaboran #1",
         "🇺🇸 US | VLESS | @mtproxy22_v2ray #1",
         "🇳🇱 NL | VLESS | @orange_vpns #1",
+        "🇬🇧 GB | VLESS | @v2ray_free_conf #1",
+        "🇮🇷 IR | VLESS | @v2raych #1",
+        "🇩🇪 DE | VLESS | @v2raych #1",
         "🇷🇺 RU | VLESS | @v2rayprotocol #1"
       ],
       "tag": "auto",
@@ -261,6 +267,58 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇬🇧 GB | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "uk-lb.rehan-iogsar.ir",
+      "server_port": 8880,
+      "uuid": "42dba291-b26e-4f9b-90ec-9d92f67f7a2b",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "beta.altheora.ir",
+      "server_port": 42188,
+      "uuid": "d949a7c5-9732-49a8-9433-90322b6f9a33",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "xjg4zfya30.nextcloud.slowcozy.app",
+      "server_port": 443,
+      "uuid": "1faf34a0-4182-73c4-9db7-545d5ed49723",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     },

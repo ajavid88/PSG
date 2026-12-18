@@ -90,8 +90,8 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇦🇪 AE | VLESS | @NamiraConfigs #1",
         "🇦🇪 AE | VLESS | @kafing_2 #1",
-        "🇦🇪 AE | VMESS | @v2ray_free_conf #1",
         "🇦🇪 AE | VLESS | @v2rayngvpn_1 #1"
       ],
       "tag": "proxy",
@@ -100,8 +100,8 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇦🇪 AE | VLESS | @NamiraConfigs #1",
         "🇦🇪 AE | VLESS | @kafing_2 #1",
-        "🇦🇪 AE | VMESS | @v2ray_free_conf #1",
         "🇦🇪 AE | VLESS | @v2rayngvpn_1 #1"
       ],
       "tag": "auto",
@@ -114,30 +114,29 @@
       "type": "direct"
     },
     {
-      "tag": "🇦🇪 AE | VLESS | @kafing_2 #1",
+      "tag": "🇦🇪 AE | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "94.140.0.74",
-      "server_port": 2087,
-      "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇦🇪 AE | VMESS | @v2ray_free_conf #1",
-      "type": "vmess",
-      "server": "151.247.78.24",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "server": "soralia.ir",
+      "server_port": 443,
+      "uuid": "03938f8b-5158-4b50-b6e6-936ad489587d",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "tag": "🇦🇪 AE | VLESS | @kafing_2 #1",
+      "type": "vless",
+      "server": "94.140.0.74",
+      "server_port": 2087,
+      "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇦🇪 AE | VLESS | @v2rayngvpn_1 #1",

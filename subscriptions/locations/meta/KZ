@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇨🇾 CY | VLESS | @netfreedom0 #1", "server": "vde.b.qaz.it.com", "port": 9543, "type": "vless", "skip-cert-verify": true, "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇰🇿 KZ | VLESS | @v2ray_collector #1", "server": "196.198.111.244", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇨🇾 CY | VLESS | @netfreedom0 #1'
+      - '🇰🇿 KZ | VLESS | @v2ray_collector #1'
 
   - name: 🌍 Global Media
     type: select

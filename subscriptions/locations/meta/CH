@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇨🇳 CN | TROJAN | @v2raych #1", "server": "118.253.167.243", "port": 59443, "type": "trojan", "skip-cert-verify": false, "password": "14bac0e43c849123ccb0fd0690f24316", "sni": "tyy129.magiclampcloud.com"}
+  - {"name": "🇨🇭 CH | VLESS | @v2ray_free_conf #1", "server": "178.83.209.124", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇨🇳 CN | TROJAN | @v2raych #1'
+      - '🇨🇭 CH | VLESS | @v2ray_free_conf #1'
 
   - name: 🌍 Global Media
     type: select

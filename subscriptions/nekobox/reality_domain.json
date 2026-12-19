@@ -83,10 +83,12 @@
         "🇳🇱 NL | VLESS | @NamiraConfigs #1",
         "🇧🇬 BG | VLESS | @free1_vpn #1",
         "🇩🇪 DE | VLESS | @mehrosaboran #2",
-        "🇦🇪 AE | VLESS | @netfreedom0 #1",
+        "🇫🇷 FR | VLESS | @netfreedom0 #1",
         "🇹🇷 TR | VLESS | @outline_ir #1",
         "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
-        "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
+        "🇭🇺 HU | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇦🇪 AE | VLESS | @v2rayngvpn_1 #1",
         "🇩🇪 DE | VLESS | @vmesskhodam #1",
         "🇳🇱 NL | VLESS | @vmesskhodam #1",
         "🇮🇷 IR | VLESS | @vmesskhodam #1"
@@ -103,10 +105,12 @@
         "🇳🇱 NL | VLESS | @NamiraConfigs #1",
         "🇧🇬 BG | VLESS | @free1_vpn #1",
         "🇩🇪 DE | VLESS | @mehrosaboran #2",
-        "🇦🇪 AE | VLESS | @netfreedom0 #1",
+        "🇫🇷 FR | VLESS | @netfreedom0 #1",
         "🇹🇷 TR | VLESS | @outline_ir #1",
         "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
-        "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
+        "🇭🇺 HU | VLESS | @v2raych #1",
+        "🇹🇷 TR | VLESS | @v2raych #1",
+        "🇦🇪 AE | VLESS | @v2rayngvpn_1 #1",
         "🇩🇪 DE | VLESS | @vmesskhodam #1",
         "🇳🇱 NL | VLESS | @vmesskhodam #1",
         "🇮🇷 IR | VLESS | @vmesskhodam #1"
@@ -263,7 +267,7 @@
       }
     },
     {
-      "tag": "🇦🇪 AE | VLESS | @netfreedom0 #1",
+      "tag": "🇫🇷 FR | VLESS | @netfreedom0 #1",
       "type": "vless",
       "server": "vde.b.qaz.it.com",
       "server_port": 9543,
@@ -309,9 +313,9 @@
     {
       "tag": "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "login.arakphone.ir",
-      "server_port": 37488,
-      "uuid": "bf203afb-3081-4b37-891f-96482184259d",
+      "server": "tun203.appii.ir",
+      "server_port": 8022,
+      "uuid": "0c96c537-ecdd-4bf4-b150-3ab1b8ee2af2",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -329,7 +333,51 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
+      "tag": "🇭🇺 HU | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "leviko-hu2025.shopingggg.ir",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "tajomk.co.uk",
+      "server_port": 2083,
+      "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇦🇪 AE | VLESS | @v2rayngvpn_1 #1",
       "type": "vless",
       "server": "tr.storevpn.shop",
       "server_port": 32453,

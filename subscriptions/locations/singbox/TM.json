@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgQ04=
+//profile-title: base64:UFNHIHwgVE0=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇨🇳 CN | TROJAN | @v2raych #1"
+        "🇹🇲 TM | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇨🇳 CN | TROJAN | @v2raych #1"
+        "🇹🇲 TM | VLESS | @v2ray_free_conf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,11 +110,26 @@
       "type": "direct"
     },
     {
-      "tag": "🇨🇳 CN | TROJAN | @v2raych #1",
-      "type": "trojan",
-      "server": "118.253.167.243",
-      "server_port": 59443,
-      "password": "14bac0e43c849123ccb0fd0690f24316"
+      "tag": "🇹🇲 TM | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "212.60.154.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgQkc=
+//profile-title: base64:UFNHIHwgQ0g=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,9 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇧🇬 BG | VLESS | @v2ray1_ng #1"
+        "🇨🇭 CH | SS | @bored_vpn #1",
+        "🇨🇭 CH | VLESS | @free1_vpn #1",
+        "🇨🇭 CH | SS | @v2rayopen #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +100,9 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇧🇬 BG | VLESS | @v2ray1_ng #1"
+        "🇨🇭 CH | SS | @bored_vpn #1",
+        "🇨🇭 CH | VLESS | @free1_vpn #1",
+        "🇨🇭 CH | SS | @v2rayopen #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,11 +114,19 @@
       "type": "direct"
     },
     {
-      "tag": "🇧🇬 BG | VLESS | @v2ray1_ng #1",
+      "tag": "🇨🇭 CH | SS | @bored_vpn #1",
+      "type": "shadowsocks",
+      "server": "79.127.184.90",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
+    },
+    {
+      "tag": "🇨🇭 CH | VLESS | @free1_vpn #1",
       "type": "vless",
-      "server": "p1real4.greewebservices.ir",
-      "server_port": 1260,
-      "uuid": "2787fd1b-9ca6-4f42-ad3a-5f67f8969428",
+      "server": "178.83.209.79",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -130,6 +142,14 @@
           "enabled": true
         }
       }
+    },
+    {
+      "tag": "🇨🇭 CH | SS | @v2rayopen #1",
+      "type": "shadowsocks",
+      "server": "23.166.88.189",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
     }
   ],
   "route": {

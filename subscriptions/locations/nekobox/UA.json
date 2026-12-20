@@ -79,7 +79,8 @@
         "direct",
         "🇺🇦 UA | SS | @mtproxy22_v2ray #1",
         "🇺🇦 UA | VLESS | @v2raych #1",
-        "🇺🇦 UA | VLESS | @v2raymelliii #1"
+        "🇺🇦 UA | VLESS | @v2raymelliii #1",
+        "🇺🇦 UA | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -89,7 +90,8 @@
       "outbounds": [
         "🇺🇦 UA | SS | @mtproxy22_v2ray #1",
         "🇺🇦 UA | VLESS | @v2raych #1",
-        "🇺🇦 UA | VLESS | @v2raymelliii #1"
+        "🇺🇦 UA | VLESS | @v2raymelliii #1",
+        "🇺🇦 UA | VLESS | @vmesc #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -115,7 +117,7 @@
     {
       "tag": "🇺🇦 UA | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "185.164.175.70",
+      "server": "185.164.175.115",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
@@ -138,6 +140,28 @@
       "tag": "🇺🇦 UA | VLESS | @v2raymelliii #1",
       "type": "vless",
       "server": "leviko-it5711.shopingggg.ir",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇺🇦 UA | VLESS | @vmesc #1",
+      "type": "vless",
+      "server": "185.164.175.134",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",

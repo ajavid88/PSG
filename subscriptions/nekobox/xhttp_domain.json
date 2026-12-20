@@ -80,6 +80,7 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
         "🇺🇸 US | TROJAN | @bored_vpn #1",
         "🇺🇸 US | TROJAN | @bored_vpn #2",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
@@ -90,10 +91,11 @@
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇮🇷 IR | VLESS | @nofiltering2 #1",
         "🇮🇷 IR | VLESS | @nofiltering2 #2",
+        "🇮🇷 IR | VLESS | @outline_ir #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
+        "🇺🇸 US | TROJAN | @v2ray_free_conf #1",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
-        "🇮🇷 IR | VLESS | @vmesc #1",
-        "🇮🇷 IR | VLESS | @NamiraConfigs #1"
+        "🇩🇪 DE | VLESS | @NamiraConfigs #3"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -104,6 +106,7 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
         "🇺🇸 US | TROJAN | @bored_vpn #1",
         "🇺🇸 US | TROJAN | @bored_vpn #2",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
@@ -114,10 +117,11 @@
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇮🇷 IR | VLESS | @nofiltering2 #1",
         "🇮🇷 IR | VLESS | @nofiltering2 #2",
+        "🇮🇷 IR | VLESS | @outline_ir #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
+        "🇺🇸 US | TROJAN | @v2ray_free_conf #1",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
-        "🇮🇷 IR | VLESS | @vmesc #1",
-        "🇮🇷 IR | VLESS | @NamiraConfigs #1"
+        "🇩🇪 DE | VLESS | @NamiraConfigs #3"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -203,6 +207,14 @@
           "Host": ""
         }
       }
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "de-smart.rehan-iogsar.ir",
+      "server_port": 2443,
+      "uuid": "47e1e46f-fed6-4274-a5dd-97d94823f3f4",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇺🇸 US | TROJAN | @bored_vpn #1",
@@ -337,12 +349,36 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇮🇷 IR | VLESS | @outline_ir #1",
+      "type": "vless",
+      "server": "sos.zompen.ir",
+      "server_port": 2087,
+      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
+      "packet_encoding": "xudp"
+    },
+    {
       "tag": "🇽🇽 XX | VLESS | @proxy_confiingir #2",
       "type": "vless",
       "server": "securitytrails.com",
       "server_port": 443,
       "uuid": "90c09d42-c5f6-4602-bba8-957df1ed5598",
       "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 US | TROJAN | @v2ray_free_conf #1",
+      "type": "trojan",
+      "server": "ipfaast2.kingmna.com",
+      "server_port": 443,
+      "password": "q40A_5jyfqg8X1i__GcNfA",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -371,31 +407,23 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @vmesc #1",
+      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #3",
       "type": "vless",
-      "server": "fatht.netbazshop.ir",
-      "server_port": 2083,
-      "uuid": "74161b23-1dd4-421a-921c-6692c5e4209c",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "0000000-27788888888-266-----------1---------1.kafsh-topakin.ir",
-      "server_port": 2082,
-      "uuid": "-----------BanV2ray----------",
+      "server": "shopm.mobile-signal.sbs",
+      "server_port": 2020,
+      "uuid": "add6750c-5246-4a7a-a787-1a30458dd624",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "www.google.com",
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         },
         "reality": {
-          "public_key": "rE8SP-UksM1WIu_fegRQLzrtK1iZ75uu6Z7SRH6_G0o",
-          "short_id": "",
+          "public_key": "Y4p4HRi0gpl0BB2rUert5sIDVRJXW8v_DaMpFEYYsCg",
+          "short_id": "1a0b8a8b71eeaf48",
           "enabled": true
         }
       }

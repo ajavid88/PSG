@@ -91,10 +91,8 @@
         "auto",
         "direct",
         "🇸🇬 SG | VLESS | @netfreedom0 #1",
-        "🇸🇬 SG | SS | @v2ray_free_conf #1",
-        "🇸🇬 SG | VLESS | @v2raych #1",
-        "🇸🇬 SG | VLESS | @v2rayexpress #1",
-        "🇸🇬 SG | VLESS | @v2rayprotocol #1"
+        "🇸🇬 SG | TROJAN | @outlinereleasedkey #1",
+        "🇸🇬 SG | VLESS | @v2rayexpress #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -103,10 +101,8 @@
       "interval": "10m",
       "outbounds": [
         "🇸🇬 SG | VLESS | @netfreedom0 #1",
-        "🇸🇬 SG | SS | @v2ray_free_conf #1",
-        "🇸🇬 SG | VLESS | @v2raych #1",
-        "🇸🇬 SG | VLESS | @v2rayexpress #1",
-        "🇸🇬 SG | VLESS | @v2rayprotocol #1"
+        "🇸🇬 SG | TROJAN | @outlinereleasedkey #1",
+        "🇸🇬 SG | VLESS | @v2rayexpress #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -140,20 +136,11 @@
       }
     },
     {
-      "tag": "🇸🇬 SG | SS | @v2ray_free_conf #1",
-      "type": "shadowsocks",
-      "server": "149.88.106.73",
-      "server_port": 19999,
-      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
-      "password": null
-    },
-    {
-      "tag": "🇸🇬 SG | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "sg.075661.xyz",
-      "server_port": 47776,
-      "uuid": "7d4a8e01-a063-4745-a791-e24233a14a5d",
-      "packet_encoding": "xudp",
+      "tag": "🇸🇬 SG | TROJAN | @outlinereleasedkey #1",
+      "type": "trojan",
+      "server": "45.135.228.80",
+      "server_port": 443,
+      "password": "UX82473651",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -161,11 +148,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     },
@@ -175,28 +157,6 @@
       "server": "5.223.42.211",
       "server_port": 443,
       "uuid": "9d33dc91-fb84-4f96-d9b1-fe28a230a94f",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬 SG | VLESS | @v2rayprotocol #1",
-      "type": "vless",
-      "server": "149.88.106.72",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

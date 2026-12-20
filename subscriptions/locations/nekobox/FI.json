@@ -79,7 +79,8 @@
         "direct",
         "🇫🇮 FI | SS | @mtproxy22_v2ray #1",
         "🇫🇮 FI | TROJAN | @v2rayprotocol #1",
-        "🇫🇮 FI | VLESS | @vmesc #1"
+        "🇫🇮 FI | VLESS | @vmesc #1",
+        "🇫🇮 FI | TROJAN | @vmesskhodam #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -89,7 +90,8 @@
       "outbounds": [
         "🇫🇮 FI | SS | @mtproxy22_v2ray #1",
         "🇫🇮 FI | TROJAN | @v2rayprotocol #1",
-        "🇫🇮 FI | VLESS | @vmesc #1"
+        "🇫🇮 FI | VLESS | @vmesc #1",
+        "🇫🇮 FI | TROJAN | @vmesskhodam #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -147,6 +149,22 @@
           "public_key": "",
           "short_id": "",
           "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇫🇮 FI | TROJAN | @vmesskhodam #1",
+      "type": "trojan",
+      "server": "31.76.102.62",
+      "server_port": 443,
+      "password": "cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.anmbl.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     }

@@ -81,8 +81,9 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇮🇷 IR | VLESS | @mehrosaboran #1",
-        "🇨🇾 CY | VLESS | @netfreedom0 #1",
-        "🇩🇪 DE | VLESS | @vmesskhodam #1"
+        "🇩🇪 DE | VLESS | @netfreedom0 #1",
+        "🇸🇬 SG | VLESS | @v2raych #1",
+        "🇳🇱 NL | VLESS | @vmesskhodam #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -94,8 +95,9 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇮🇷 IR | VLESS | @mehrosaboran #1",
-        "🇨🇾 CY | VLESS | @netfreedom0 #1",
-        "🇩🇪 DE | VLESS | @vmesskhodam #1"
+        "🇩🇪 DE | VLESS | @netfreedom0 #1",
+        "🇸🇬 SG | VLESS | @v2raych #1",
+        "🇳🇱 NL | VLESS | @vmesskhodam #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -191,7 +193,7 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇨🇾 CY | VLESS | @netfreedom0 #1",
+      "tag": "🇩🇪 DE | VLESS | @netfreedom0 #1",
       "type": "vless",
       "server": "vde.b.qaz.it.com",
       "server_port": 9543,
@@ -213,11 +215,33 @@
       }
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @vmesskhodam #1",
+      "tag": "🇸🇬 SG | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "cloud-de04.dynv6.net",
-      "server_port": 8443,
-      "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd",
+      "server": "sg.075661.xyz",
+      "server_port": 47776,
+      "uuid": "7d4a8e01-a063-4745-a791-e24233a14a5d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱 NL | VLESS | @vmesskhodam #1",
+      "type": "vless",
+      "server": "8d3887t.nl25.h1clayd.shop",
+      "server_port": 443,
+      "uuid": "2d6b68d0-8376-4338-8225-db1c8226a6eb",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

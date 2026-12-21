@@ -97,8 +97,9 @@
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
-        "🇮🇷 IR | VLESS | @NamiraConfigs #1",
-        "🇮🇷 IR | VLESS | @NamiraConfigs #2"
+        "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
+        "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
+        "🇮🇷 IR | VLESS | @vmesskhodam #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -126,8 +127,9 @@
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
-        "🇮🇷 IR | VLESS | @NamiraConfigs #1",
-        "🇮🇷 IR | VLESS | @NamiraConfigs #2"
+        "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
+        "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
+        "🇮🇷 IR | VLESS | @vmesskhodam #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -359,42 +361,39 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @NamiraConfigs #1",
+      "tag": "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
       "type": "vless",
-      "server": "frank20.zarghamweb.ir",
-      "server_port": 53999,
-      "uuid": "c1cdbb54-4633-415b-80f3-88f9bae2316a",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pasar.zarghamweb.ir",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
+      "server": "www.zula.ir",
+      "server_port": 80,
+      "uuid": "55737b22-c50a-491a-8cd3-69f84e67e3f7",
+      "packet_encoding": "xudp"
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @NamiraConfigs #2",
+      "tag": "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
       "type": "vless",
-      "server": "nl1.nllnroute.xyz",
-      "server_port": 444,
-      "uuid": "fa22ee22-8b3a-46c5-82fe-19663b011fab",
+      "server": "www.zula.ir",
+      "server_port": 80,
+      "uuid": "bfe63cc5-412d-4aa7-b04e-75c9d52b5831",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @vmesskhodam #1",
+      "type": "vless",
+      "server": "ir10.mobileemdad.top",
+      "server_port": 443,
+      "uuid": "c1a633cd-c888-41af-9d0d-bec19d040fbc",
       "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.samsung.com",
+        "server_name": "",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
-          "public_key": "5tVqCHMLvCTGZ_rw01CjvnSFkiKpzX4yWDJB20F99xc",
-          "short_id": "e53438b61c922d66",
+          "public_key": "",
+          "short_id": "",
           "enabled": true
         }
       }

@@ -93,14 +93,15 @@
         "🇦🇺 AU | VMESS | @serverv2ray00 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
+        "🇺🇸 US | VMESS | @v2ray_free_conf #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇩🇪 DE | VMESS | @khoneproxy #3",
-        "🇬🇧 GB | VMESS | @orange_vpns #1",
-        "🇸🇪 SE | VMESS | @outlinereleasedkey #1",
+        "🇺🇸 US | VMESS | @orange_vpns #1",
         "🇽🇽 XX | VMESS | @proxy48 #1",
         "🇬🇧 GB | VMESS | @v2ray_collector #1",
+        "🇺🇸 US | VMESS | @v2ray_free_conf #2",
         "🇺🇸 US | VMESS | @v2rayprotocol #1",
         "🇺🇸 US | VMESS | @vpn_ioss #1"
       ],
@@ -126,14 +127,15 @@
         "🇦🇺 AU | VMESS | @serverv2ray00 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
+        "🇺🇸 US | VMESS | @v2ray_free_conf #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇩🇪 DE | VMESS | @khoneproxy #3",
-        "🇬🇧 GB | VMESS | @orange_vpns #1",
-        "🇸🇪 SE | VMESS | @outlinereleasedkey #1",
+        "🇺🇸 US | VMESS | @orange_vpns #1",
         "🇽🇽 XX | VMESS | @proxy48 #1",
         "🇬🇧 GB | VMESS | @v2ray_collector #1",
+        "🇺🇸 US | VMESS | @v2ray_free_conf #2",
         "🇺🇸 US | VMESS | @v2rayprotocol #1",
         "🇺🇸 US | VMESS | @vpn_ioss #1"
       ],
@@ -516,6 +518,31 @@
       }
     },
     {
+      "tag": "🇺🇸 US | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "siderail-production-fbfe.up.railway.app",
+      "server_port": 443,
+      "uuid": "a039c6ac-5e2f-4f7e-a79b-27582a8d61e0",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "siderail-production-fbfe.up.railway.app",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/IVSugr",
+        "headers": {
+          "Host": "siderail-production-fbfe.up.railway.app"
+        }
+      }
+    },
+    {
       "tag": "🇺🇸 US | VMESS | @vpngate_config #1",
       "type": "vmess",
       "server": "cold-dawn-9246.fly.dev",
@@ -593,40 +620,13 @@
       }
     },
     {
-      "tag": "🇬🇧 GB | VMESS | @orange_vpns #1",
+      "tag": "🇺🇸 US | VMESS | @orange_vpns #1",
       "type": "vmess",
-      "server": "82.153.62.26",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "server": "169.197.142.22",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇪 SE | VMESS | @outlinereleasedkey #1",
-      "type": "vmess",
-      "server": "62.93.166.184",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "alter_id": 0
     },
     {
       "tag": "🇽🇽 XX | VMESS | @proxy48 #1",
@@ -654,6 +654,24 @@
       "tag": "🇬🇧 GB | VMESS | @v2ray_collector #1",
       "type": "vmess",
       "server": "142.202.51.42",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 US | VMESS | @v2ray_free_conf #2",
+      "type": "vmess",
+      "server": "23.82.138.28",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",

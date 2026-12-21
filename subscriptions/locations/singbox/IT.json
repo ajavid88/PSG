@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇹 IT | VLESS | @v2ray_free_conf #1"
+        "🇮🇹 IT | VMESS | @orange_vpns #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇹 IT | VLESS | @v2ray_free_conf #1"
+        "🇮🇹 IT | VMESS | @orange_vpns #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,24 +110,20 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇹 IT | VLESS | @v2ray_free_conf #1",
-      "type": "vless",
-      "server": "81.22.36.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
+      "tag": "🇮🇹 IT | VMESS | @orange_vpns #1",
+      "type": "vmess",
+      "server": "81.22.36.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     }

@@ -80,9 +80,8 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
-        "🇧🇬 BG | VLESS | @free1_vpn #1",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1",
+        "🇹🇷 TR | VLESS | @free1_vpn #1",
+        "🇺🇸 US | VLESS | @v2ray_free_conf #1",
         "🇳🇱 NL | VLESS | @vmesskhodam #1"
       ],
       "tag": "proxy",
@@ -94,9 +93,8 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1",
-        "🇧🇬 BG | VLESS | @free1_vpn #1",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1",
+        "🇹🇷 TR | VLESS | @free1_vpn #1",
+        "🇺🇸 US | VLESS | @v2ray_free_conf #1",
         "🇳🇱 NL | VLESS | @vmesskhodam #1"
       ],
       "tag": "auto",
@@ -185,20 +183,11 @@
       }
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
+      "tag": "🇹🇷 TR | VLESS | @free1_vpn #1",
       "type": "vless",
-      "server": "gormesabzi.jafarghasemiturkk.ir",
-      "server_port": 8080,
-      "uuid": "36358fb3-19fd-424b-9d2a-7719f56d3e21",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "tag": "🇧🇬 BG | VLESS | @free1_vpn #1",
-      "type": "vless",
-      "server": "p1real4.greewebservices.ir",
-      "server_port": 1260,
-      "uuid": "2787fd1b-9ca6-4f42-ad3a-5f67f8969428",
+      "server": "tajomk.co.uk",
+      "server_port": 2083,
+      "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -216,12 +205,21 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1",
+      "tag": "🇺🇸 US | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "mych.lostgaming.ir",
-      "server_port": 2626,
-      "uuid": "adb6dbbd-b9bb-4ba9-bf4c-474f58b049db",
-      "packet_encoding": "xudp"
+      "server": "smart2.khinikadze.com",
+      "server_port": 443,
+      "uuid": "b341c4f6-d1e1-498c-a814-92d739c80bd2",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇳🇱 NL | VLESS | @vmesskhodam #1",

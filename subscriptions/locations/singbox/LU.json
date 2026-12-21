@@ -90,6 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇱🇺 LU | SS | @bored_vpn #1",
         "🇱🇺 LU | VLESS | @outlinereleasedkey #1"
       ],
       "tag": "proxy",
@@ -98,6 +99,7 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇱🇺 LU | SS | @bored_vpn #1",
         "🇱🇺 LU | VLESS | @outlinereleasedkey #1"
       ],
       "tag": "auto",
@@ -108,6 +110,14 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇱🇺 LU | SS | @bored_vpn #1",
+      "type": "shadowsocks",
+      "server": "158.173.198.9",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
+      "password": null
     },
     {
       "tag": "🇱🇺 LU | VLESS | @outlinereleasedkey #1",

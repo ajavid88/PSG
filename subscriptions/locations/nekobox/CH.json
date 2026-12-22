@@ -80,6 +80,7 @@
         "🇨🇭 CH | SS | @bored_vpn #1",
         "🇨🇭 CH | VLESS | @free1_vpn #1",
         "🇨🇭 CH | VLESS | @v2ray_free_conf #1",
+        "🇨🇭 CH | VLESS | @v2raych #1",
         "🇨🇭 CH | SS | @v2rayopen #1"
       ],
       "tag": "proxy",
@@ -91,6 +92,7 @@
         "🇨🇭 CH | SS | @bored_vpn #1",
         "🇨🇭 CH | VLESS | @free1_vpn #1",
         "🇨🇭 CH | VLESS | @v2ray_free_conf #1",
+        "🇨🇭 CH | VLESS | @v2raych #1",
         "🇨🇭 CH | SS | @v2rayopen #1"
       ],
       "tag": "auto",
@@ -139,9 +141,31 @@
     {
       "tag": "🇨🇭 CH | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "185.103.164.69",
-      "server_port": 8443,
-      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+      "server": "179.237.97.113",
+      "server_port": 443,
+      "uuid": "e234c717-ad85-4ec6-a44b-b3a1b4a42991",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇨🇭 CH | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "85.208.69.43",
+      "server_port": 33055,
+      "uuid": "ce8faf30-b1d6-4a53-95a0-8520dc609db3",
       "packet_encoding": "xudp"
     },
     {

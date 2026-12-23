@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇳🇴 NO | VLESS | @red2ray #1", "server": "91.217.206.61", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇭🇰 HK | TROJAN | @v2raych #1", "server": "152.175.12.244", "port": 55619, "type": "trojan", "skip-cert-verify": true, "password": "0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇳🇴 NO | VLESS | @red2ray #1'
+      - '🇭🇰 HK | TROJAN | @v2raych #1'
 
   - name: 🌍 Global Media
     type: select

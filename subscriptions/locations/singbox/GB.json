@@ -108,11 +108,10 @@
         "🇬🇧 GB | VLESS | @privatevpns #2",
         "🇬🇧 GB | TROJAN | @prrofile_purple #1",
         "🇬🇧 GB | VLESS | @v2ray_collector #1",
-        "🇬🇧 GB | SS | @v2ray_free_conf #1",
+        "🇬🇧 GB | VMESS | @v2ray_free_conf #1",
         "🇬🇧 GB | SS | @v2ray_youtube #1",
         "🇬🇧 GB | SS | @v2rayopen #1",
         "🇬🇧 GB | SS | @v2rayopen #2",
-        "🇬🇧 GB | SS | @v2rayopen #3",
         "🇬🇧 GB | VLESS | @v2rayprotocol #1",
         "🇬🇧 GB | VLESS | @v2rayvpnchannel #1",
         "🇬🇧 GB | VLESS | @v2rayvpnchannel #2",
@@ -148,11 +147,10 @@
         "🇬🇧 GB | VLESS | @privatevpns #2",
         "🇬🇧 GB | TROJAN | @prrofile_purple #1",
         "🇬🇧 GB | VLESS | @v2ray_collector #1",
-        "🇬🇧 GB | SS | @v2ray_free_conf #1",
+        "🇬🇧 GB | VMESS | @v2ray_free_conf #1",
         "🇬🇧 GB | SS | @v2ray_youtube #1",
         "🇬🇧 GB | SS | @v2rayopen #1",
         "🇬🇧 GB | SS | @v2rayopen #2",
-        "🇬🇧 GB | SS | @v2rayopen #3",
         "🇬🇧 GB | VLESS | @v2rayprotocol #1",
         "🇬🇧 GB | VLESS | @v2rayvpnchannel #1",
         "🇬🇧 GB | VLESS | @v2rayvpnchannel #2",
@@ -326,12 +324,22 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇬🇧 GB | SS | @v2ray_free_conf #1",
-      "type": "shadowsocks",
-      "server": "57.129.138.142",
-      "server_port": 8080,
-      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz",
-      "password": null
+      "tag": "🇬🇧 GB | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "87.82.61.87",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇬🇧 GB | SS | @v2ray_youtube #1",
@@ -351,14 +359,6 @@
     },
     {
       "tag": "🇬🇧 GB | SS | @v2rayopen #2",
-      "type": "shadowsocks",
-      "server": "82.38.31.198",
-      "server_port": 8080,
-      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR",
-      "password": null
-    },
-    {
-      "tag": "🇬🇧 GB | SS | @v2rayopen #3",
       "type": "shadowsocks",
       "server": "82.38.31.220",
       "server_port": 8080,

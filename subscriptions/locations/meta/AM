@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇹🇲 TM | VMESS | @vpn_ioss #1", "server": "212.60.154.8", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇦🇲 AM | VLESS | @v2ray_free_conf #1", "server": "88.218.92.157", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇹🇲 TM | VMESS | @vpn_ioss #1'
+      - '🇦🇲 AM | VLESS | @v2ray_free_conf #1'
 
   - name: 🌍 Global Media
     type: select

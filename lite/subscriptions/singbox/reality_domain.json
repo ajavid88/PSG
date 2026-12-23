@@ -93,7 +93,8 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1"
+        "🇩🇪 DE | VLESS | @mehrosaboran #1",
+        "🇮🇷 IR | VLESS | @vmesskhodam #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -104,7 +105,8 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1"
+        "🇩🇪 DE | VLESS | @mehrosaboran #1",
+        "🇮🇷 IR | VLESS | @vmesskhodam #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -193,6 +195,28 @@
       "server": "cloud-de04.dynv6.net",
       "server_port": 8443,
       "uuid": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @vmesskhodam #1",
+      "type": "vless",
+      "server": "ir10.mobileemdad.top",
+      "server_port": 443,
+      "uuid": "c1a633cd-c888-41af-9d0d-bec19d040fbc",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

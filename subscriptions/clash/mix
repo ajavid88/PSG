@@ -41,11 +41,12 @@ proxies:
   - {"name": "🇺🇸 US | VMESS | @mi_pn_official #1", "server": "auth.speedtest.net", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/linkvws", "headers": {"Host": "nelly.homes"}}}
   - {"name": "🇺🇸 US | VMESS | @mi_pn_official #2", "server": "172.67.71.160", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/linkvws", "headers": {"Host": "nelly.homes"}}}
   - {"name": "🇦🇹 AT | TROJAN | @mpproxy #1", "server": "152.53.45.251", "port": 8888, "type": "trojan", "skip-cert-verify": false, "password": "trojan"}
-  - {"name": "🇩🇪 DE | VMESS | @outlinereleasedkey #1", "server": "178.208.178.6", "port": 11371, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
   - {"name": "🇸🇬 SG | TROJAN | @outlinereleasedkey #1", "server": "45.135.228.80", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "UX82473651", "sni": "faithful-lemming.otter826.click"}
+  - {"name": "🇳🇱 NL | VMESS | @outlinereleasedkey #1", "server": "217.217.212.17", "port": 1270, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
   - {"name": "🇺🇸 US | VMESS | @proxy48 #1", "server": "188.114.97.3", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "f584de15-2034-4170-a723-f48c2bae5e0f", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/linkws", "headers": {"Host": "afrhms16v.bestxray.buzz"}}}
   - {"name": "🇽🇽 XX | VMESS | @proxy48 #1", "server": "172.66.213.38", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "dfbbc8de-8a4f-407d-8069-6de38d83c4e1", "alterId": 0, "cipher": "chacha20-poly1305", "network": "grpc", "tls": true, "grpc-opts": {"grpc-service-name": "WgCmp8p80KDzo64uHE"}}
-  - {"name": "🇬🇧 GB | TROJAN | @prrofile_purple #1", "server": "151.101.56.255", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "MiTiVPN"}
+  - {"name": "🇽🇽 XX | TROJAN | @prrofile_purple #1", "server": "188.114.97.6", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "humanity"}
+  - {"name": "🇽🇽 XX | TROJAN | @prrofile_purple #2", "server": "188.114.97.6", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "humanity"}
   - {"name": "🇪🇸 ES | TROJAN | @red2ray #1", "server": "66.163.118.203", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a"}
   - {"name": "🇺🇸 US | TROJAN | @red2ray #1", "server": "216.152.156.159", "port": 443, "type": "trojan", "skip-cert-verify": false, "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a"}
   - {"name": "🇦🇺 AU | VMESS | @serverv2ray00 #1", "server": "162.159.135.79", "port": 443, "type": "vmess", "skip-cert-verify": true, "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581", "alterId": 0, "cipher": "auto", "network": "ws", "tls": true, "ws-opts": {"path": "/linkvws", "headers": {"Host": "janett.click"}}}
@@ -94,11 +95,12 @@ proxy-groups:
       - '🇺🇸 US | VMESS | @mi_pn_official #1'
       - '🇺🇸 US | VMESS | @mi_pn_official #2'
       - '🇦🇹 AT | TROJAN | @mpproxy #1'
-      - '🇩🇪 DE | VMESS | @outlinereleasedkey #1'
       - '🇸🇬 SG | TROJAN | @outlinereleasedkey #1'
+      - '🇳🇱 NL | VMESS | @outlinereleasedkey #1'
       - '🇺🇸 US | VMESS | @proxy48 #1'
       - '🇽🇽 XX | VMESS | @proxy48 #1'
-      - '🇬🇧 GB | TROJAN | @prrofile_purple #1'
+      - '🇽🇽 XX | TROJAN | @prrofile_purple #1'
+      - '🇽🇽 XX | TROJAN | @prrofile_purple #2'
       - '🇪🇸 ES | TROJAN | @red2ray #1'
       - '🇺🇸 US | TROJAN | @red2ray #1'
       - '🇦🇺 AU | VMESS | @serverv2ray00 #1'

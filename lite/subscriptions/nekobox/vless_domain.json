@@ -84,6 +84,7 @@
         "🇺🇸 US | VLESS | @NamiraConfigs #1",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #2",
+        "🇧🇬 BG | VLESS | @bored_vpn #1",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇽🇽 XX | VLESS | @dailyv2ray #2",
         "🇺🇸 US | VLESS | @deli_servers #1",
@@ -111,7 +112,7 @@
         "🇫🇷 FR | VLESS | @mainmat #1",
         "🇺🇸 US | VLESS | @mrvpn1403 #1",
         "🇺🇸 US | VLESS | @mrvpn1403 #2",
-        "🇩🇪 DE | VLESS | @mtproxy22_v2ray #2",
+        "🇩🇪 DE | VLESS | @mtproxy22_v2ray #1",
         "🇮🇷 IR | VLESS | @nn_vpn #1",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇹🇷 TR | VLESS | @orange_vpns #1",
@@ -131,13 +132,13 @@
         "🇽🇽 XX | VLESS | @v2ray4win #1",
         "🇽🇽 XX | VLESS | @v2raybe #1",
         "🇽🇽 XX | VLESS | @v2raybe #2",
+        "🇺🇸 US | VLESS | @v2raych #1",
         "🇹🇷 TR | VLESS | @v2raying #1",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #2",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
         "🇽🇽 XX | VLESS | @v_2rayngvpn #1",
-        "🇮🇷 IR | VLESS | @vmesskhodam #1",
         "🇽🇽 XX | VLESS | @wbrovers #1"
       ],
       "tag": "proxy",
@@ -153,6 +154,7 @@
         "🇺🇸 US | VLESS | @NamiraConfigs #1",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #2",
+        "🇧🇬 BG | VLESS | @bored_vpn #1",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
         "🇽🇽 XX | VLESS | @dailyv2ray #2",
         "🇺🇸 US | VLESS | @deli_servers #1",
@@ -180,7 +182,7 @@
         "🇫🇷 FR | VLESS | @mainmat #1",
         "🇺🇸 US | VLESS | @mrvpn1403 #1",
         "🇺🇸 US | VLESS | @mrvpn1403 #2",
-        "🇩🇪 DE | VLESS | @mtproxy22_v2ray #2",
+        "🇩🇪 DE | VLESS | @mtproxy22_v2ray #1",
         "🇮🇷 IR | VLESS | @nn_vpn #1",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
         "🇹🇷 TR | VLESS | @orange_vpns #1",
@@ -200,13 +202,13 @@
         "🇽🇽 XX | VLESS | @v2ray4win #1",
         "🇽🇽 XX | VLESS | @v2raybe #1",
         "🇽🇽 XX | VLESS | @v2raybe #2",
+        "🇺🇸 US | VLESS | @v2raych #1",
         "🇹🇷 TR | VLESS | @v2raying #1",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #2",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
         "🇽🇽 XX | VLESS | @v_2rayngvpn #1",
-        "🇮🇷 IR | VLESS | @vmesskhodam #1",
         "🇽🇽 XX | VLESS | @wbrovers #1"
       ],
       "tag": "auto",
@@ -334,6 +336,28 @@
       "server_port": 8880,
       "uuid": "7b5ee755-9856-49aa-ab17-b3905bfecdfc",
       "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇧🇬 BG | VLESS | @bored_vpn #1",
+      "type": "vless",
+      "server": "p11real2.greewebservices.ir",
+      "server_port": 1030,
+      "uuid": "8fa3d4cb-35eb-4cae-96f1-3180ee30c44f",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇩🇪 DE | VLESS | @configv2rayforfree #1",
@@ -665,7 +689,7 @@
       }
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @mtproxy22_v2ray #2",
+      "tag": "🇩🇪 DE | VLESS | @mtproxy22_v2ray #1",
       "type": "vless",
       "server": "wdefrer.iddns.ir",
       "server_port": 2087,
@@ -897,6 +921,23 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇺🇸 US | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "app-sh-1.worlds-aii-agents.com",
+      "server_port": 443,
+      "uuid": "2c6a3a26-6971-4011-8f09-3caa3338d775",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇹🇷 TR | VLESS | @v2raying #1",
       "type": "vless",
       "server": "tajomk.co.uk",
@@ -970,28 +1011,6 @@
       "server_port": 8080,
       "uuid": "d3153cb1-c5e5-480e-9929-d5c608cf0535",
       "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @vmesskhodam #1",
-      "type": "vless",
-      "server": "ir10.mobileemdad.top",
-      "server_port": 443,
-      "uuid": "c1a633cd-c888-41af-9d0d-bec19d040fbc",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
     },
     {
       "tag": "🇽🇽 XX | VLESS | @wbrovers #1",

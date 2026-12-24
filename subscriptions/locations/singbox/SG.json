@@ -92,8 +92,8 @@
         "direct",
         "🇸🇬 SG | VLESS | @netfreedom0 #1",
         "🇸🇬 SG | SS | @outline_ir #1",
-        "🇸🇬 SG | TROJAN | @outlinereleasedkey #1",
-        "🇸🇬 SG | VLESS | @v2rayexpress #1"
+        "🇸🇬 SG | VLESS | @v2rayexpress #1",
+        "🇸🇬 SG | VLESS | @v2rayprotocol #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -103,8 +103,8 @@
       "outbounds": [
         "🇸🇬 SG | VLESS | @netfreedom0 #1",
         "🇸🇬 SG | SS | @outline_ir #1",
-        "🇸🇬 SG | TROJAN | @outlinereleasedkey #1",
-        "🇸🇬 SG | VLESS | @v2rayexpress #1"
+        "🇸🇬 SG | VLESS | @v2rayexpress #1",
+        "🇸🇬 SG | VLESS | @v2rayprotocol #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -146,27 +146,33 @@
       "password": null
     },
     {
-      "tag": "🇸🇬 SG | TROJAN | @outlinereleasedkey #1",
-      "type": "trojan",
-      "server": "45.135.228.80",
-      "server_port": 443,
-      "password": "UX82473651",
-      "tls": {
-        "enabled": true,
-        "server_name": "faithful-lemming.otter826.click",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "🇸🇬 SG | VLESS | @v2rayexpress #1",
       "type": "vless",
       "server": "5.223.42.211",
       "server_port": 443,
       "uuid": "9d33dc91-fb84-4f96-d9b1-fe28a230a94f",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬 SG | VLESS | @v2rayprotocol #1",
+      "type": "vless",
+      "server": "103.106.229.177",
+      "server_port": 21001,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

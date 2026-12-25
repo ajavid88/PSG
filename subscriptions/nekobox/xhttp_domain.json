@@ -88,10 +88,9 @@
         "🇮🇷 IR | VLESS | @nofiltering2 #1",
         "🇮🇷 IR | VLESS | @nofiltering2 #2",
         "🇮🇷 IR | VLESS | @nofiltering2 #3",
-        "🇮🇷 IR | VLESS | @outline_ir #1",
+        "🇺🇸 US | VLESS | @outline_ir #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇮🇷 IR | VLESS | @v2raych #1",
-        "🇸🇪 SE | VLESS | @v2raych #1",
+        "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
         "🇳🇿 NZ | VLESS | @v2rayprotocol #1"
       ],
@@ -112,10 +111,9 @@
         "🇮🇷 IR | VLESS | @nofiltering2 #1",
         "🇮🇷 IR | VLESS | @nofiltering2 #2",
         "🇮🇷 IR | VLESS | @nofiltering2 #3",
-        "🇮🇷 IR | VLESS | @outline_ir #1",
+        "🇺🇸 US | VLESS | @outline_ir #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇮🇷 IR | VLESS | @v2raych #1",
-        "🇸🇪 SE | VLESS | @v2raych #1",
+        "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
         "🇽🇽 XX | VLESS | @v2rayngvpn_1 #1",
         "🇳🇿 NZ | VLESS | @v2rayprotocol #1"
       ],
@@ -286,12 +284,21 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @outline_ir #1",
+      "tag": "🇺🇸 US | VLESS | @outline_ir #1",
       "type": "vless",
-      "server": "voldemort.wingerdt.org",
-      "server_port": 15627,
-      "uuid": "304dabc0-8aa8-40f1-b484-f2763449cc28",
-      "packet_encoding": "xudp"
+      "server": "54a2930ba989.salzivo.ir",
+      "server_port": 443,
+      "uuid": "73b6b7ac-e4e7-46c2-9361-6b0dd108ce1b",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇽🇽 XX | VLESS | @proxy_confiingir #2",
@@ -311,19 +318,11 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @v2raych #1",
+      "tag": "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "a7.memqexa.ir",
+      "server": "sos.zompen.ir",
       "server_port": 2087,
-      "uuid": "f090930c-3b67-4caf-d7bf-f1de2de9d34a",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇸🇪 SE | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "sw.remisooo.com",
-      "server_port": 2083,
-      "uuid": "707e84bc-b450-4dae-985b-712fc87bf234",
+      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
       "packet_encoding": "xudp"
     },
     {

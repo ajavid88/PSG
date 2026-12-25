@@ -86,7 +86,9 @@
         "🇳🇱 NL | VLESS | @orange_vpns #1",
         "🇮🇷 IR | VLESS | @outline_ir #1",
         "🇪🇪 EE | VLESS | @v2ray_collector #1",
+        "🇳🇱 NL | VLESS | @v2ray_free_conf #2",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
+        "🇹🇷 TR | VLESS | @vmesc #1",
         "🇩🇪 DE | VLESS | @NamiraConfigs #2"
       ],
       "tag": "proxy",
@@ -104,7 +106,9 @@
         "🇳🇱 NL | VLESS | @orange_vpns #1",
         "🇮🇷 IR | VLESS | @outline_ir #1",
         "🇪🇪 EE | VLESS | @v2ray_collector #1",
+        "🇳🇱 NL | VLESS | @v2ray_free_conf #2",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
+        "🇹🇷 TR | VLESS | @vmesc #1",
         "🇩🇪 DE | VLESS | @NamiraConfigs #2"
       ],
       "tag": "auto",
@@ -279,11 +283,55 @@
       }
     },
     {
+      "tag": "🇳🇱 NL | VLESS | @v2ray_free_conf #2",
+      "type": "vless",
+      "server": "binambinambinam2027.captain-na.com",
+      "server_port": 28206,
+      "uuid": "5fd8c900-a346-4582-847a-df94dd5ed495",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
       "tag": "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
       "type": "vless",
       "server": "tr.storevpn.shop",
       "server_port": 32453,
       "uuid": "f1f4556e-fb1a-4a61-b3cc-a982669b91a7",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @vmesc #1",
+      "type": "vless",
+      "server": "tajomk.co.uk",
+      "server_port": 2083,
+      "uuid": "b56a7590-d6fc-461f-8bbf-bbaa02e33747",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

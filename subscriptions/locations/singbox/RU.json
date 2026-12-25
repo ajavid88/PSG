@@ -91,8 +91,8 @@
         "auto",
         "direct",
         "🇷🇺 RU | SS | @flyv2ray #1",
+        "🇷🇺 RU | VLESS | @outline_ir #1",
         "🇷🇺 RU | VLESS | @selinc #1",
-        "🇷🇺 RU | VLESS | @v2ray_free_conf #1",
         "🇷🇺 RU | VLESS | @v2ray_youtube #1"
       ],
       "tag": "proxy",
@@ -102,8 +102,8 @@
       "interval": "10m",
       "outbounds": [
         "🇷🇺 RU | SS | @flyv2ray #1",
+        "🇷🇺 RU | VLESS | @outline_ir #1",
         "🇷🇺 RU | VLESS | @selinc #1",
-        "🇷🇺 RU | VLESS | @v2ray_free_conf #1",
         "🇷🇺 RU | VLESS | @v2ray_youtube #1"
       ],
       "tag": "auto",
@@ -124,6 +124,28 @@
       "password": null
     },
     {
+      "tag": "🇷🇺 RU | VLESS | @outline_ir #1",
+      "type": "vless",
+      "server": "45.92.161.22",
+      "server_port": 2053,
+      "uuid": "4b0f681b-16c7-449e-a9f3-e2fda6690633",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
       "tag": "🇷🇺 RU | VLESS | @selinc #1",
       "type": "vless",
       "server": "136.148.83.69",
@@ -139,14 +161,6 @@
           "fingerprint": "chrome"
         }
       }
-    },
-    {
-      "tag": "🇷🇺 RU | VLESS | @v2ray_free_conf #1",
-      "type": "vless",
-      "server": "116.206.95.179",
-      "server_port": 2089,
-      "uuid": "611f7695-ade0-48e5-89ff-ba60e8c6f164",
-      "packet_encoding": "xudp"
     },
     {
       "tag": "🇷🇺 RU | VLESS | @v2ray_youtube #1",

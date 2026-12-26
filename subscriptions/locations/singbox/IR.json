@@ -99,14 +99,12 @@
         "🇮🇷 IR | VLESS | @father_vpn #1",
         "🇮🇷 IR | VMESS | @khoneproxy #1",
         "🇮🇷 IR | VLESS | @lemonshopvpn #1",
+        "🇮🇷 IR | VLESS | @mehrosaboran #1",
         "🇮🇷 IR | VLESS | @miov2ray #1",
         "🇮🇷 IR | VLESS | @mpproxy #1",
         "🇮🇷 IR | VLESS | @netmellianti #1",
         "🇮🇷 IR | VLESS | @nn_vpn #1",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
-        "🇮🇷 IR | VLESS | @nofiltering2 #1",
-        "🇮🇷 IR | VLESS | @nofiltering2 #2",
-        "🇮🇷 IR | VLESS | @nofiltering2 #3",
         "🇮🇷 IR | VLESS | @prooxyk #1",
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
@@ -130,14 +128,12 @@
         "🇮🇷 IR | VLESS | @father_vpn #1",
         "🇮🇷 IR | VMESS | @khoneproxy #1",
         "🇮🇷 IR | VLESS | @lemonshopvpn #1",
+        "🇮🇷 IR | VLESS | @mehrosaboran #1",
         "🇮🇷 IR | VLESS | @miov2ray #1",
         "🇮🇷 IR | VLESS | @mpproxy #1",
         "🇮🇷 IR | VLESS | @netmellianti #1",
         "🇮🇷 IR | VLESS | @nn_vpn #1",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
-        "🇮🇷 IR | VLESS | @nofiltering2 #1",
-        "🇮🇷 IR | VLESS | @nofiltering2 #2",
-        "🇮🇷 IR | VLESS | @nofiltering2 #3",
         "🇮🇷 IR | VLESS | @prooxyk #1",
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
@@ -166,9 +162,17 @@
     {
       "tag": "🇮🇷 IR | VLESS | @bored_vpn #1",
       "type": "vless",
-      "server": "trt2.mobileemdad.top",
-      "server_port": 443,
-      "uuid": "9174f6d0-1ff8-48c4-9bf7-e3c9bbc56692",
+      "server": "fstg.apziin.ir",
+      "server_port": 8014,
+      "uuid": "1d908702-d0ad-45a2-b18e-b58adaa6ec79",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @bored_vpn #2",
+      "type": "vless",
+      "server": "apex.nexulio.ir",
+      "server_port": 52366,
+      "uuid": "8f50a6b9-1123-4da9-8b34-fce0cb3af464",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -177,23 +181,20 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @bored_vpn #2",
-      "type": "vless",
-      "server": "fstg.apziin.ir",
-      "server_port": 8014,
-      "uuid": "1d908702-d0ad-45a2-b18e-b58adaa6ec79",
-      "packet_encoding": "xudp"
-    },
-    {
       "tag": "🇮🇷 IR | VLESS | @bored_vpn #3",
       "type": "vless",
-      "server": "apex.nexulio.ir",
-      "server_port": 52366,
-      "uuid": "8f50a6b9-1123-4da9-8b34-fce0cb3af464",
+      "server": "dl.tak2.uploadeliasiran03.ir",
+      "server_port": 8443,
+      "uuid": "e0d32158-891e-41b0-9320-42ef9d51092d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -261,6 +262,23 @@
       }
     },
     {
+      "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1",
+      "type": "vless",
+      "server": "trt2.mobileemdad.top",
+      "server_port": 443,
+      "uuid": "9174f6d0-1ff8-48c4-9bf7-e3c9bbc56692",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇮🇷 IR | VLESS | @miov2ray #1",
       "type": "vless",
       "server": "parspack.com",
@@ -316,30 +334,6 @@
       "server": "op.morafest.com",
       "server_port": 2087,
       "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #1",
-      "type": "vless",
-      "server": "sos.zompen.ir",
-      "server_port": 2087,
-      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #2",
-      "type": "vless",
-      "server": "sos.zompen.ir",
-      "server_port": 2087,
-      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #3",
-      "type": "vless",
-      "server": "sos.zompen.ir",
-      "server_port": 2087,
-      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
       "packet_encoding": "xudp"
     },
     {

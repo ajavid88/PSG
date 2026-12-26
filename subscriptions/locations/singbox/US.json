@@ -1004,18 +1004,34 @@
     {
       "tag": "🇺🇸 US | SS | @v2ray_free_conf #1",
       "type": "shadowsocks",
-      "server": "31.77.143.194",
-      "server_port": 41697,
-      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3VkxlR0pOZkRYd3FRZmxMQ1NyeXEy",
+      "server": "66.163.122.94",
+      "server_port": 19999,
+      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
       "password": null
     },
     {
       "tag": "🇺🇸 US | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "185.241.211.36",
-      "server_port": 8443,
-      "uuid": "7f2d908f-9773-42fd-be7d-7c7ccc6682d7",
-      "packet_encoding": "xudp"
+      "server": "aws52-f20e.ir-learn.com",
+      "server_port": 443,
+      "uuid": "2818bf9f-edde-4fe2-aeb0-dd76ab33abb5",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": ""
+        }
+      }
     },
     {
       "tag": "🇺🇸 US | VLESS | @v2rayngconfiig #1",

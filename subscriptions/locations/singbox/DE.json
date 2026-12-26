@@ -98,10 +98,10 @@
         "🇩🇪 DE | VLESS | @father_vpn #2",
         "🇩🇪 DE | VLESS | @father_vpn #3",
         "🇩🇪 DE | VLESS | @flyv2ray #1",
+        "🇩🇪 DE | VLESS | @kafing_2 #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇩🇪 DE | VMESS | @khoneproxy #3",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1",
         "🇩🇪 DE | VLESS | @minovpnch #1",
         "🇩🇪 DE | VLESS | @mpproxy #1",
         "🇩🇪 DE | VLESS | @mtproxy22_v2ray #1",
@@ -120,8 +120,6 @@
         "🇩🇪 DE | TROJAN | @v2ray_collector #1",
         "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
         "🇩🇪 DE | VLESS | @v2raych #1",
-        "🇩🇪 DE | VLESS | @v2raych #2",
-        "🇩🇪 DE | VLESS | @v2raych #3",
         "🇩🇪 DE | VLESS | @v2rayngconfiig #1",
         "🇩🇪 DE | SS | @v2rayprotocol #1",
         "🇩🇪 DE | VLESS | @v2rayza #1",
@@ -148,10 +146,10 @@
         "🇩🇪 DE | VLESS | @father_vpn #2",
         "🇩🇪 DE | VLESS | @father_vpn #3",
         "🇩🇪 DE | VLESS | @flyv2ray #1",
+        "🇩🇪 DE | VLESS | @kafing_2 #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇩🇪 DE | VMESS | @khoneproxy #3",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1",
         "🇩🇪 DE | VLESS | @minovpnch #1",
         "🇩🇪 DE | VLESS | @mpproxy #1",
         "🇩🇪 DE | VLESS | @mtproxy22_v2ray #1",
@@ -170,8 +168,6 @@
         "🇩🇪 DE | TROJAN | @v2ray_collector #1",
         "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
         "🇩🇪 DE | VLESS | @v2raych #1",
-        "🇩🇪 DE | VLESS | @v2raych #2",
-        "🇩🇪 DE | VLESS | @v2raych #3",
         "🇩🇪 DE | VLESS | @v2rayngconfiig #1",
         "🇩🇪 DE | SS | @v2rayprotocol #1",
         "🇩🇪 DE | VLESS | @v2rayza #1",
@@ -327,6 +323,23 @@
       }
     },
     {
+      "tag": "🇩🇪 DE | VLESS | @kafing_2 #1",
+      "type": "vless",
+      "server": "freeiran.lookanet.app",
+      "server_port": 443,
+      "uuid": "ddb4b81b-3c9d-43b9-b854-372cfb5f2bd3",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇩🇪 DE | VMESS | @khoneproxy #1",
       "type": "vmess",
       "server": "142.132.163.200",
@@ -377,14 +390,6 @@
           "fingerprint": "chrome"
         }
       }
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @mehrosaboran #1",
-      "type": "vless",
-      "server": "2ae917b933af21922ae917b933af21922ae917b933af2192.ssdhdd.org",
-      "server_port": 8080,
-      "uuid": "f22caf15-29f0-48d6-8e2e-f46bec47f682",
-      "packet_encoding": "xudp"
     },
     {
       "tag": "🇩🇪 DE | VLESS | @minovpnch #1",
@@ -613,9 +618,9 @@
     {
       "tag": "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "static.158.104.167.89.clients.your-server.de",
+      "server": "31.172.71.141",
       "server_port": 443,
-      "uuid": "48ac211a-559a-4273-adb7-35281587a7e2",
+      "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -624,59 +629,21 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
         }
       }
     },
     {
       "tag": "🇩🇪 DE | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "static.83.193.233.167.clients.your-server.de",
-      "server_port": 443,
-      "uuid": "48ac211a-559a-4273-adb7-35281587a7e2",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @v2raych #2",
-      "type": "vless",
-      "server": "aws37-7f78.ir-learn.com",
-      "server_port": 443,
-      "uuid": "7044c50d-2ff7-4f42-9351-1f7f99aaa886",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @v2raych #3",
-      "type": "vless",
-      "server": "aws37-7f78.ir-learn.com",
-      "server_port": 443,
-      "uuid": "7044c50d-2ff7-4f42-9351-1f7f99aaa886",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "server": "bugfreenet.outlineishere.cv",
+      "server_port": 8080,
+      "uuid": "a152c293-96cd-403a-af32-ff9a2d6d0340",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇩🇪 DE | VLESS | @v2rayngconfiig #1",

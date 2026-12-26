@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgTFY=
+//profile-title: base64:UFNHIHwgTlo=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇱🇻 LV | VMESS | @v2raych #1"
+        "🇳🇿 NZ | VLESS | @v2rayprotocol #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇱🇻 LV | VMESS | @v2raych #1"
+        "🇳🇿 NZ | VLESS | @v2rayprotocol #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,22 +110,12 @@
       "type": "direct"
     },
     {
-      "tag": "🇱🇻 LV | VMESS | @v2raych #1",
-      "type": "vmess",
-      "server": "87.82.206.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "tag": "🇳🇿 NZ | VLESS | @v2rayprotocol #1",
+      "type": "vless",
+      "server": "ipviip.kingmna.com",
+      "server_port": 2087,
+      "uuid": "802a12fe-44f6-450e-91db-c1c796d6550e",
+      "packet_encoding": "xudp"
     }
   ],
   "route": {

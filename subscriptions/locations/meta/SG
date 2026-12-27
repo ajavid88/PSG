@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇸🇬 SG | VLESS | @v2ray_free_conf #1", "server": "140.245.113.33", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "f4ca59b2-767d-3425-8dfc-95a96a0e6802", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇸🇬 SG | VLESS | @v2ray_free_conf #1", "server": "103.106.229.177", "port": 21001, "type": "vless", "skip-cert-verify": true, "uuid": "67952583-8572-42e1-943d-0602794f885b", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
   - {"name": "🇸🇬 SG | VLESS | @v2rayexpress #1", "server": "5.223.42.211", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "9d33dc91-fb84-4f96-d9b1-fe28a230a94f", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
 
 proxy-groups:

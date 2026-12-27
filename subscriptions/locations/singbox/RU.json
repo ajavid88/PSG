@@ -90,10 +90,10 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇷🇺 RU | SS | @mtproxy22_v2ray #1",
         "🇷🇺 RU | VLESS | @outline_ir #1",
         "🇷🇺 RU | VLESS | @selinc #1",
-        "🇷🇺 RU | VLESS | @v2ray_youtube #1",
-        "🇷🇺 RU | VLESS | @v2raych #1"
+        "🇷🇺 RU | VLESS | @v2ray_youtube #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -101,10 +101,10 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇷🇺 RU | SS | @mtproxy22_v2ray #1",
         "🇷🇺 RU | VLESS | @outline_ir #1",
         "🇷🇺 RU | VLESS | @selinc #1",
-        "🇷🇺 RU | VLESS | @v2ray_youtube #1",
-        "🇷🇺 RU | VLESS | @v2raych #1"
+        "🇷🇺 RU | VLESS | @v2ray_youtube #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -114,6 +114,14 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇷🇺 RU | SS | @mtproxy22_v2ray #1",
+      "type": "shadowsocks",
+      "server": "185.184.128.1",
+      "server_port": 22,
+      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZeGNMS0tKUVh4UVlvamFG",
+      "password": null
     },
     {
       "tag": "🇷🇺 RU | VLESS | @outline_ir #1",
@@ -175,14 +183,6 @@
           "enabled": true
         }
       }
-    },
-    {
-      "tag": "🇷🇺 RU | VLESS | @v2raych #1",
-      "type": "vless",
-      "server": "45.92.161.22",
-      "server_port": 2053,
-      "uuid": "4b0f681b-16c7-449e-a9f3-e2fda6690633",
-      "packet_encoding": "xudp"
     }
   ],
   "route": {

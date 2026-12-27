@@ -142,9 +142,8 @@
         "🇽🇽 XX | VLESS | @v2ray4win #1",
         "🇽🇽 XX | VLESS | @v2raybe #1",
         "🇽🇽 XX | VLESS | @v2raybe #2",
+        "🇽🇽 XX | VLESS | @v2raych #1",
         "🇪🇪 EE | VLESS | @v2raymelliii #1",
-        "🇬🇧 GB | VLESS | @v2rayprotocol #1",
-        "🇮🇷 IR | VLESS | @v2rayprotocol #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #2",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
@@ -211,9 +210,8 @@
         "🇽🇽 XX | VLESS | @v2ray4win #1",
         "🇽🇽 XX | VLESS | @v2raybe #1",
         "🇽🇽 XX | VLESS | @v2raybe #2",
+        "🇽🇽 XX | VLESS | @v2raych #1",
         "🇪🇪 EE | VLESS | @v2raymelliii #1",
-        "🇬🇧 GB | VLESS | @v2rayprotocol #1",
-        "🇮🇷 IR | VLESS | @v2rayprotocol #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #2",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
@@ -872,6 +870,23 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇽🇽 XX | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "quasarzone.com",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇪🇪 EE | VLESS | @v2raymelliii #1",
       "type": "vless",
       "server": "ad3b88t.se5.h1clayd.shop",
@@ -892,22 +907,6 @@
           "enabled": true
         }
       }
-    },
-    {
-      "tag": "🇬🇧 GB | VLESS | @v2rayprotocol #1",
-      "type": "vless",
-      "server": "ipviip.kingmna.com",
-      "server_port": 2087,
-      "uuid": "802a12fe-44f6-450e-91db-c1c796d6550e",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @v2rayprotocol #1",
-      "type": "vless",
-      "server": "l7ra8d2x7d.lezzavista.ir",
-      "server_port": 220,
-      "uuid": "8312b54d-bb18-4a62-9bf9-f0babf91a5e9",
-      "packet_encoding": "xudp"
     },
     {
       "tag": "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",

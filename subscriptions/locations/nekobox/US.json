@@ -131,16 +131,13 @@
         "🇺🇸 US | VMESS | @v2ray4win #2",
         "🇺🇸 US | TROJAN | @v2ray_collector #1",
         "🇺🇸 US | VLESS | @v2ray_free_conf #1",
-        "🇺🇸 US | VLESS | @v2raych #1",
-        "🇺🇸 US | TROJAN | @v2raych #1",
-        "🇺🇸 US | TROJAN | @v2raych #2",
+        "🇺🇸 US | VLESS | @v2ray_free_conf #2",
+        "🇺🇸 US | VLESS | @v2ray_free_conf #3",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #2",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #3",
         "🇺🇸 US | SS | @v2rayopen #1",
-        "🇺🇸 US | VLESS | @v2rayopen #1",
-        "🇺🇸 US | VLESS | @v2rayprotocol #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #2",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #3",
@@ -148,6 +145,7 @@
         "🇺🇸 US | VLESS | @vmesskhodam #1",
         "🇺🇸 US | VLESS | @vpn_ioss #1",
         "🇺🇸 US | VMESS | @vpn_ioss #1",
+        "🇺🇸 US | VMESS | @vpn_ioss #2",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇺🇸 US | VLESS | @vpnowl #1"
       ],
@@ -211,16 +209,13 @@
         "🇺🇸 US | VMESS | @v2ray4win #2",
         "🇺🇸 US | TROJAN | @v2ray_collector #1",
         "🇺🇸 US | VLESS | @v2ray_free_conf #1",
-        "🇺🇸 US | VLESS | @v2raych #1",
-        "🇺🇸 US | TROJAN | @v2raych #1",
-        "🇺🇸 US | TROJAN | @v2raych #2",
+        "🇺🇸 US | VLESS | @v2ray_free_conf #2",
+        "🇺🇸 US | VLESS | @v2ray_free_conf #3",
         "🇺🇸 US | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #2",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #3",
         "🇺🇸 US | SS | @v2rayopen #1",
-        "🇺🇸 US | VLESS | @v2rayopen #1",
-        "🇺🇸 US | VLESS | @v2rayprotocol #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #2",
         "🇺🇸 US | VLESS | @v2rayy_vpn13 #3",
@@ -228,6 +223,7 @@
         "🇺🇸 US | VLESS | @vmesskhodam #1",
         "🇺🇸 US | VLESS | @vpn_ioss #1",
         "🇺🇸 US | VMESS | @vpn_ioss #1",
+        "🇺🇸 US | VMESS | @vpn_ioss #2",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇺🇸 US | VLESS | @vpnowl #1"
       ],
@@ -1076,23 +1072,6 @@
     {
       "tag": "🇺🇸 US | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "100.62.176.71",
-      "server_port": 443,
-      "uuid": "61d7b154-0477-475c-9a3c-bb5947ffad55",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 US | VLESS | @v2raych #1",
-      "type": "vless",
       "server": "ipv44.zedmodeonfu.cyou",
       "server_port": 443,
       "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
@@ -1108,11 +1087,12 @@
       }
     },
     {
-      "tag": "🇺🇸 US | TROJAN | @v2raych #1",
-      "type": "trojan",
-      "server": "mitivpn.miti.lifestyle",
+      "tag": "🇺🇸 US | VLESS | @v2ray_free_conf #2",
+      "type": "vless",
+      "server": "45.66.160.9",
       "server_port": 443,
-      "password": "mitivpn",
+      "uuid": "4afb90bf-2c5a-4268-8860-84b4b071655d",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -1124,20 +1104,12 @@
       }
     },
     {
-      "tag": "🇺🇸 US | TROJAN | @v2raych #2",
-      "type": "trojan",
-      "server": "mitivpn.miti.lifestyle",
-      "server_port": 443,
-      "password": "mitivpn",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
+      "tag": "🇺🇸 US | VLESS | @v2ray_free_conf #3",
+      "type": "vless",
+      "server": "news.zoom.us",
+      "server_port": 2096,
+      "uuid": "76fbf097-5e11-4d39-9cb5-838960308c98",
+      "packet_encoding": "xudp"
     },
     {
       "tag": "🇺🇸 US | VLESS | @v2rayngconfiig #1",
@@ -1205,45 +1177,6 @@
       "server_port": 1080,
       "method": "YXV0bzo=",
       "password": null
-    },
-    {
-      "tag": "🇺🇸 US | VLESS | @v2rayopen #1",
-      "type": "vless",
-      "server": "barbered-mattocks.video-streams.org",
-      "server_port": 443,
-      "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 US | VLESS | @v2rayprotocol #1",
-      "type": "vless",
-      "server": "159.89.87.21",
-      "server_port": 28190,
-      "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
     },
     {
       "tag": "🇺🇸 US | VLESS | @v2rayy_vpn13 #1",
@@ -1359,6 +1292,15 @@
     },
     {
       "tag": "🇺🇸 US | VMESS | @vpn_ioss #1",
+      "type": "vmess",
+      "server": "67.220.95.3",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "tag": "🇺🇸 US | VMESS | @vpn_ioss #2",
       "type": "vmess",
       "server": "38.64.138.148",
       "server_port": 1270,

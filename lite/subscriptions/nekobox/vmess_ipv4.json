@@ -83,7 +83,8 @@
         "🇮🇷 IR | VMESS | @bored_vpn #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇸🇪 SE | VMESS | @vpn_ioss #1"
+        "🇺🇦 UA | VMESS | @v2raych #1",
+        "🇺🇸 US | VMESS | @vpn_ioss #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -97,7 +98,8 @@
         "🇮🇷 IR | VMESS | @bored_vpn #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇸🇪 SE | VMESS | @vpn_ioss #1"
+        "🇺🇦 UA | VMESS | @v2raych #1",
+        "🇺🇸 US | VMESS | @vpn_ioss #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -228,10 +230,10 @@
       }
     },
     {
-      "tag": "🇸🇪 SE | VMESS | @vpn_ioss #1",
+      "tag": "🇺🇦 UA | VMESS | @v2raych #1",
       "type": "vmess",
-      "server": "62.93.166.174",
-      "server_port": 1270,
+      "server": "185.164.175.51",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
@@ -244,6 +246,15 @@
           "fingerprint": "chrome"
         }
       }
+    },
+    {
+      "tag": "🇺🇸 US | VMESS | @vpn_ioss #1",
+      "type": "vmess",
+      "server": "67.220.95.3",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0
     }
   ],
   "route": {

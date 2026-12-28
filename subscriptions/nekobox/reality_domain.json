@@ -88,7 +88,8 @@
         "🇩🇪 DE | VLESS | @outline_ir #1",
         "🇫🇮 FI | VLESS | @outline_ir #1",
         "🇩🇪 DE | VLESS | @outlinereleasedkey #1",
-        "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
+        "🇳🇱 NL | VLESS | @v2ray_free_conf #1",
+        "🇩🇪 DE | VLESS | @v2raych #1",
         "🇪🇪 EE | VLESS | @v2raymelliii #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
         "🇷🇺 RU | VLESS | @v2rayprotocol #1",
@@ -112,7 +113,8 @@
         "🇩🇪 DE | VLESS | @outline_ir #1",
         "🇫🇮 FI | VLESS | @outline_ir #1",
         "🇩🇪 DE | VLESS | @outlinereleasedkey #1",
-        "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
+        "🇳🇱 NL | VLESS | @v2ray_free_conf #1",
+        "🇩🇪 DE | VLESS | @v2raych #1",
         "🇪🇪 EE | VLESS | @v2raymelliii #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
         "🇷🇺 RU | VLESS | @v2rayprotocol #1",
@@ -335,11 +337,11 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇮🇷 IR | VLESS | @v2ray_free_conf #1",
+      "tag": "🇳🇱 NL | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "dl.tak3.uploadeliasiran01.ir",
-      "server_port": 8443,
-      "uuid": "ec136b59-6127-4fb6-a222-dccf1ad0900a",
+      "server": "drink.qirvud.ir",
+      "server_port": 8080,
+      "uuid": "f8dd125d-c77c-5218-d77a-5a8e3309ac8d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -353,6 +355,23 @@
           "public_key": "",
           "short_id": "",
           "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "uk.soonteam.online",
+      "server_port": 443,
+      "uuid": "84bee45a-6ccc-446b-8bf1-65cbc04bbe77",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },

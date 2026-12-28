@@ -78,8 +78,6 @@
         "auto",
         "direct",
         "🇮🇷 IR | SS | @ai_duet #1",
-        "🇮🇷 IR | VLESS | @bored_vpn #1",
-        "🇮🇷 IR | VMESS | @bored_vpn #1",
         "🇮🇷 IR | VLESS | @config_proxy #1",
         "🇮🇷 IR | VLESS | @config_proxy #2",
         "🇮🇷 IR | VLESS | @father_vpn #1",
@@ -105,8 +103,6 @@
       "interval": "10m",
       "outbounds": [
         "🇮🇷 IR | SS | @ai_duet #1",
-        "🇮🇷 IR | VLESS | @bored_vpn #1",
-        "🇮🇷 IR | VMESS | @bored_vpn #1",
         "🇮🇷 IR | VLESS | @config_proxy #1",
         "🇮🇷 IR | VLESS | @config_proxy #2",
         "🇮🇷 IR | VLESS | @father_vpn #1",
@@ -145,37 +141,6 @@
       "server_port": 20700,
       "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwTEdDUG5qMldnenhYMUllZFc4eWQ3dHJ3UmxYcWpMYQ==",
       "password": null
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @bored_vpn #1",
-      "type": "vless",
-      "server": "dl.tak2.uploadeliasiran03.ir",
-      "server_port": 8443,
-      "uuid": "e0d32158-891e-41b0-9320-42ef9d51092d",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
-    },
-    {
-      "tag": "🇮🇷 IR | VMESS | @bored_vpn #1",
-      "type": "vmess",
-      "server": "178.239.157.4",
-      "server_port": 19946,
-      "uuid": "c709949e-3e8e-45e8-8f21-b69579c22a63",
-      "security": "auto",
-      "alter_id": 0
     },
     {
       "tag": "🇮🇷 IR | VLESS | @config_proxy #1",

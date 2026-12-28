@@ -88,14 +88,11 @@
         "🇺🇸 US | VLESS | @qeshmserver #1",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
-        "🇩🇪 DE | VLESS | @v2rayprotocol #1",
+        "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
-        "🇺🇸 US | TROJAN | @mehrosaboran #1",
         "🇩🇪 DE | VLESS | @mehrosaboran #1",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
-        "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇺🇸 US | VLESS | @v2ray_free_conf #1",
-        "🇽🇽 XX | VLESS | @v2rayprotocol #1"
+        "🇽🇽 XX | VLESS | @proxy_confiingir #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -114,14 +111,11 @@
         "🇺🇸 US | VLESS | @qeshmserver #1",
         "🇽🇽 XX | VLESS | @v2rayngconfiig #1",
         "🇺🇸 US | VLESS | @v2rayngvpn_1 #1",
-        "🇩🇪 DE | VLESS | @v2rayprotocol #1",
+        "🇺🇸 US | VLESS | @bored_vpn #1",
         "🇩🇪 DE | VLESS | @configv2rayforfree #1",
-        "🇺🇸 US | TROJAN | @mehrosaboran #1",
         "🇩🇪 DE | VLESS | @mehrosaboran #1",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1",
-        "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇺🇸 US | VLESS | @v2ray_free_conf #1",
-        "🇽🇽 XX | VLESS | @v2rayprotocol #1"
+        "🇽🇽 XX | VLESS | @proxy_confiingir #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -318,11 +312,11 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @v2rayprotocol #1",
+      "tag": "🇺🇸 US | VLESS | @bored_vpn #1",
       "type": "vless",
-      "server": "193.148.253.228",
+      "server": "ipv44.zedmodeonfu.cyou",
       "server_port": 443,
-      "uuid": "bfa64ad8-5318-405f-a715-06d5b3479681",
+      "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -341,22 +335,6 @@
       "server_port": 443,
       "uuid": "c60cd62f-8dc5-415f-826b-abb7856027d1",
       "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 US | TROJAN | @mehrosaboran #1",
-      "type": "trojan",
-      "server": "ipfaast1.kingmna.com",
-      "server_port": 443,
-      "password": "uAr_Uq9D-o_fL-WLtpNPJA",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -389,40 +367,6 @@
       "server": "securitytrails.com",
       "server_port": 443,
       "uuid": "90c09d42-c5f6-4602-bba8-957df1ed5598",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 US | VLESS | @v2ray_free_conf #1",
-      "type": "vless",
-      "server": "ipv44.zedmodeonfu.cyou",
-      "server_port": 443,
-      "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇽🇽 XX | VLESS | @v2rayprotocol #1",
-      "type": "vless",
-      "server": "holand.nexavps.ir",
-      "server_port": 443,
-      "uuid": "bffdfc65-ad55-4c4e-96aa-b6598cce6a18",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,

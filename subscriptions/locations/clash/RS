@@ -23,8 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇵🇱 PL | VLESS | @mtproxy22_v2ray #1", "server": "135.126.121.129", "port": 22280, "type": "vless", "skip-cert-verify": true, "uuid": "a8dce7e0-e967-478b-82d9-bd8b20bc786f", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
-  - {"name": "🇵🇱 PL | VLESS | @vpn_ioss #1", "server": "144.31.5.74", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "de84ebc1-b565-4036-8bdd-5e6e3612a516", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇷🇸 RS | VMESS | @v2ray_collector #1", "server": "87.86.210.15", "port": 11371, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -38,8 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇵🇱 PL | VLESS | @mtproxy22_v2ray #1'
-      - '🇵🇱 PL | VLESS | @vpn_ioss #1'
+      - '🇷🇸 RS | VMESS | @v2ray_collector #1'
 
   - name: 🌍 Global Media
     type: select

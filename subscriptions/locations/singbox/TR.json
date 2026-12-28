@@ -91,7 +91,10 @@
         "auto",
         "direct",
         "🇹🇷 TR | VLESS | @NamiraConfigs #1",
+        "🇹🇷 TR | VLESS | @netmellianti #1",
         "🇹🇷 TR | VLESS | @outline_ir #1",
+        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | SS | @v2raych #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #2",
         "🇹🇷 TR | VLESS | @vmesskhodam #1"
@@ -103,7 +106,10 @@
       "interval": "10m",
       "outbounds": [
         "🇹🇷 TR | VLESS | @NamiraConfigs #1",
+        "🇹🇷 TR | VLESS | @netmellianti #1",
         "🇹🇷 TR | VLESS | @outline_ir #1",
+        "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+        "🇹🇷 TR | SS | @v2raych #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",
         "🇹🇷 TR | VLESS | @v2rayngvpn_1 #2",
         "🇹🇷 TR | VLESS | @vmesskhodam #1"
@@ -126,6 +132,28 @@
       "packet_encoding": "xudp"
     },
     {
+      "tag": "🇹🇷 TR | VLESS | @netmellianti #1",
+      "type": "vless",
+      "server": "213.156.152.124",
+      "server_port": 443,
+      "uuid": "7c393e48-7104-4d4c-98b4-c1640d80d509",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
       "tag": "🇹🇷 TR | VLESS | @outline_ir #1",
       "type": "vless",
       "server": "168.222.66.16",
@@ -146,6 +174,22 @@
           "enabled": true
         }
       }
+    },
+    {
+      "tag": "🇹🇷 TR | VLESS | @v2ray_free_conf #1",
+      "type": "vless",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "3e45751e-f658-4de4-a2da-66a2f0f18cee",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇹🇷 TR | SS | @v2raych #1",
+      "type": "shadowsocks",
+      "server": "77.92.151.89",
+      "server_port": 1080,
+      "method": "YWVzLTEyOC1nY206dHF6X3Z0OVU5bm5fSkZTLTBneEhrV2lGN1dXeG9CM0g=",
+      "password": null
     },
     {
       "tag": "🇹🇷 TR | VLESS | @v2rayngvpn_1 #1",

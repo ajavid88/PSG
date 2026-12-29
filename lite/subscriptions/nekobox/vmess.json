@@ -83,17 +83,18 @@
         "🇺🇸 US | VMESS | @freev2rays #1",
         "🇨🇿 CZ | VMESS | @freev2rays #1",
         "🇧🇾 BY | VMESS | @ir_netproxy #1",
+        "🇺🇸 US | VMESS | @ir_netproxy #1",
         "🇽🇽 XX | VMESS | @iranvpnet #1",
         "🇺🇸 US | VMESS | @mi_pn_official #1",
         "🇺🇸 US | VMESS | @mi_pn_official #2",
+        "🇺🇸 US | VMESS | @proxy48 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇬🇧 GB | VMESS | @outlinereleasedkey #1",
-        "🇽🇽 XX | VMESS | @proxy48 #1",
-        "🇷🇸 RS | VMESS | @v2ray_collector #1",
-        "🇸🇬 SG | VMESS | @v2rayprotocol #1"
+        "🇸🇪 SE | VMESS | @v2ray_collector #1",
+        "🇹🇯 TJ | VMESS | @v2ray_collector #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -107,17 +108,18 @@
         "🇺🇸 US | VMESS | @freev2rays #1",
         "🇨🇿 CZ | VMESS | @freev2rays #1",
         "🇧🇾 BY | VMESS | @ir_netproxy #1",
+        "🇺🇸 US | VMESS | @ir_netproxy #1",
         "🇽🇽 XX | VMESS | @iranvpnet #1",
         "🇺🇸 US | VMESS | @mi_pn_official #1",
         "🇺🇸 US | VMESS | @mi_pn_official #2",
+        "🇺🇸 US | VMESS | @proxy48 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇬🇧 GB | VMESS | @outlinereleasedkey #1",
-        "🇽🇽 XX | VMESS | @proxy48 #1",
-        "🇷🇸 RS | VMESS | @v2ray_collector #1",
-        "🇸🇬 SG | VMESS | @v2rayprotocol #1"
+        "🇸🇪 SE | VMESS | @v2ray_collector #1",
+        "🇹🇯 TJ | VMESS | @v2ray_collector #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -273,6 +275,31 @@
       }
     },
     {
+      "tag": "🇺🇸 US | VMESS | @ir_netproxy #1",
+      "type": "vmess",
+      "server": "172.67.207.114",
+      "server_port": 443,
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "security": "auto",
+      "alter_id": 1,
+      "tls": {
+        "enabled": true,
+        "server_name": "ophelia.mom",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "linkvws",
+        "headers": {
+          "Host": "ophelia.mom"
+        }
+      }
+    },
+    {
       "tag": "🇽🇽 XX | VMESS | @iranvpnet #1",
       "type": "vmess",
       "server": "mute-math-d64e.0e503992ad7026.WOrKERs.deV",
@@ -348,16 +375,16 @@
       }
     },
     {
-      "tag": "🇺🇸 US | VMESS | @v2ray4win #1",
+      "tag": "🇺🇸 US | VMESS | @proxy48 #1",
       "type": "vmess",
-      "server": "cf.sudoer.net",
+      "server": "188.114.97.3",
       "server_port": 443,
-      "uuid": "c11357eb-a34e-5acb-a309-f8af8082855c",
+      "uuid": "f584de15-2034-4170-a723-f48c2bae5e0f",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "801e2436-ae96-11ed-861a-17254ac8cccc.schere.net",
+        "server_name": "afrhms16v.bestxray.buzz",
         "insecure": true,
         "utls": {
           "enabled": true,
@@ -366,9 +393,34 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/api05",
+        "path": "/linkws",
         "headers": {
-          "Host": "scherehtzflk01.schere.net"
+          "Host": "afrhms16v.bestxray.buzz"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸 US | VMESS | @v2ray4win #1",
+      "type": "vmess",
+      "server": "45.85.118.88",
+      "server_port": 443,
+      "uuid": "ee30d3ff-da14-4ea8-bcd2-02e8ee3667de",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "hstr1675520106270.aidapp.life",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/aidapp.lifevws",
+        "headers": {
+          "Host": "hstr1675520106270.aidapp.life"
         }
       }
     },
@@ -450,32 +502,10 @@
       }
     },
     {
-      "tag": "🇽🇽 XX | VMESS | @proxy48 #1",
+      "tag": "🇸🇪 SE | VMESS | @v2ray_collector #1",
       "type": "vmess",
-      "server": "172.66.213.38",
-      "server_port": 443,
-      "uuid": "dfbbc8de-8a4f-407d-8069-6de38d83c4e1",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "hdfy4c1.iraniancpi.uk",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "WgCmp8p80KDzo64uHE"
-      }
-    },
-    {
-      "tag": "🇷🇸 RS | VMESS | @v2ray_collector #1",
-      "type": "vmess",
-      "server": "87.86.210.15",
-      "server_port": 11371,
+      "server": "45.159.13.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
@@ -490,13 +520,22 @@
       }
     },
     {
-      "tag": "🇸🇬 SG | VMESS | @v2rayprotocol #1",
+      "tag": "🇹🇯 TJ | VMESS | @v2ray_collector #1",
       "type": "vmess",
-      "server": "149.88.23.202",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "server": "186.241.190.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
-      "alter_id": 0
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     }
   ],
   "route": {

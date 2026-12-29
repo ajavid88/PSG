@@ -101,15 +101,19 @@
         "🇬🇧 GB | SS | @orange_vpns #1",
         "🇬🇧 GB | VMESS | @outlinereleasedkey #1",
         "🇬🇧 GB | VLESS | @privatevpns #1",
-        "🇬🇧 GB | VLESS | @v2raych #1",
+        "🇬🇧 GB | VLESS | @privatevpns #2",
+        "🇬🇧 GB | TROJAN | @prrofile_purple #1",
+        "🇬🇧 GB | SS | @v2raych #1",
         "🇬🇧 GB | SS | @v2rayng3 #1",
         "🇬🇧 GB | SS | @v2rayopen #1",
         "🇬🇧 GB | SS | @v2rayopen #2",
         "🇬🇧 GB | SS | @v2rayopen #3",
         "🇬🇧 GB | VLESS | @v2rayvpnchannel #1",
+        "🇬🇧 GB | VLESS | @v2rayvpnchannel #2",
         "🇬🇧 GB | SS | @v2rayza #1",
         "🇬🇧 GB | TUIC | @vipv2rey #1",
         "🇬🇧 GB | VLESS | @vlessconfig #1",
+        "🇬🇧 GB | VLESS | @vlessconfig #2",
         "🇬🇧 GB | SS | @vmesskhodam #1",
         "🇬🇧 GB | VLESS | @vpn_ioss #1"
       ],
@@ -130,15 +134,19 @@
         "🇬🇧 GB | SS | @orange_vpns #1",
         "🇬🇧 GB | VMESS | @outlinereleasedkey #1",
         "🇬🇧 GB | VLESS | @privatevpns #1",
-        "🇬🇧 GB | VLESS | @v2raych #1",
+        "🇬🇧 GB | VLESS | @privatevpns #2",
+        "🇬🇧 GB | TROJAN | @prrofile_purple #1",
+        "🇬🇧 GB | SS | @v2raych #1",
         "🇬🇧 GB | SS | @v2rayng3 #1",
         "🇬🇧 GB | SS | @v2rayopen #1",
         "🇬🇧 GB | SS | @v2rayopen #2",
         "🇬🇧 GB | SS | @v2rayopen #3",
         "🇬🇧 GB | VLESS | @v2rayvpnchannel #1",
+        "🇬🇧 GB | VLESS | @v2rayvpnchannel #2",
         "🇬🇧 GB | SS | @v2rayza #1",
         "🇬🇧 GB | TUIC | @vipv2rey #1",
         "🇬🇧 GB | VLESS | @vlessconfig #1",
+        "🇬🇧 GB | VLESS | @vlessconfig #2",
         "🇬🇧 GB | SS | @vmesskhodam #1",
         "🇬🇧 GB | VLESS | @vpn_ioss #1"
       ],
@@ -244,18 +252,25 @@
     {
       "tag": "🇬🇧 GB | VLESS | @privatevpns #1",
       "type": "vless",
-      "server": "3.11.185.158",
+      "server": "51.24.54.216",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇬🇧 GB | VLESS | @v2raych #1",
+      "tag": "🇬🇧 GB | VLESS | @privatevpns #2",
       "type": "vless",
-      "server": "38.114.120.117",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
+      "server": "18.171.50.92",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇬🇧 GB | TROJAN | @prrofile_purple #1",
+      "type": "trojan",
+      "server": "151.101.56.255",
+      "server_port": 443,
+      "password": "MiTiVPN",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -263,13 +278,16 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
+    },
+    {
+      "tag": "🇬🇧 GB | SS | @v2raych #1",
+      "type": "shadowsocks",
+      "server": "leviko-nl9355.shopingggg.ir",
+      "server_port": 8080,
+      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR",
+      "password": null
     },
     {
       "tag": "🇬🇧 GB | SS | @v2rayng3 #1",
@@ -306,7 +324,15 @@
     {
       "tag": "🇬🇧 GB | VLESS | @v2rayvpnchannel #1",
       "type": "vless",
-      "server": "3.11.185.158",
+      "server": "51.24.54.216",
+      "server_port": 22223,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇬🇧 GB | VLESS | @v2rayvpnchannel #2",
+      "type": "vless",
+      "server": "18.171.50.92",
       "server_port": 22223,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "packet_encoding": "xudp"
@@ -338,7 +364,15 @@
     {
       "tag": "🇬🇧 GB | VLESS | @vlessconfig #1",
       "type": "vless",
-      "server": "3.11.185.158",
+      "server": "51.24.54.216",
+      "server_port": 22224,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇬🇧 GB | VLESS | @vlessconfig #2",
+      "type": "vless",
+      "server": "18.171.50.92",
       "server_port": 22224,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "packet_encoding": "xudp"

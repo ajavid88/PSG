@@ -82,8 +82,9 @@
         "KingRezaPahlavi",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇫🇷 FR | VMESS | @orange_vpns #1",
-        "🇺🇸 US | VMESS | @v2ray_free_conf #1",
+        "🇬🇧 GB | VMESS | @outlinereleasedkey #1",
+        "🇽🇽 XX | VMESS | @proxy48 #1",
+        "🇷🇸 RS | VMESS | @v2ray_collector #1",
         "🇸🇬 SG | VMESS | @v2rayprotocol #1"
       ],
       "tag": "proxy",
@@ -97,8 +98,9 @@
         "KingRezaPahlavi",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
-        "🇫🇷 FR | VMESS | @orange_vpns #1",
-        "🇺🇸 US | VMESS | @v2ray_free_conf #1",
+        "🇬🇧 GB | VMESS | @outlinereleasedkey #1",
+        "🇽🇽 XX | VMESS | @proxy48 #1",
+        "🇷🇸 RS | VMESS | @v2ray_collector #1",
         "🇸🇬 SG | VMESS | @v2rayprotocol #1"
       ],
       "tag": "auto",
@@ -221,18 +223,49 @@
       }
     },
     {
-      "tag": "🇫🇷 FR | VMESS | @orange_vpns #1",
+      "tag": "🇬🇧 GB | VMESS | @outlinereleasedkey #1",
       "type": "vmess",
-      "server": "57.131.151.126",
-      "server_port": 4443,
-      "uuid": "34542a7b-a4a1-424b-a201-f1a442ebb903",
+      "server": "82.153.62.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
-      "alter_id": 0
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
-      "tag": "🇺🇸 US | VMESS | @v2ray_free_conf #1",
+      "tag": "🇽🇽 XX | VMESS | @proxy48 #1",
       "type": "vmess",
-      "server": "76.9.109.42",
+      "server": "172.66.213.38",
+      "server_port": 443,
+      "uuid": "dfbbc8de-8a4f-407d-8069-6de38d83c4e1",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "hdfy4c1.iraniancpi.uk",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "WgCmp8p80KDzo64uHE"
+      }
+    },
+    {
+      "tag": "🇷🇸 RS | VMESS | @v2ray_collector #1",
+      "type": "vmess",
+      "server": "87.86.210.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",

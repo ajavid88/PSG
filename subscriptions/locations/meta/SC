@@ -25,6 +25,7 @@ dns:
 proxies: 
   - {"name": "🇸🇨 SC | VLESS | @ai_duet #1", "server": "45.130.125.160", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "406d8436-0eb9-4eb2-84fb-960e076ffba6", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇸🇨 SC | VLESS | @orange_vpns #1", "server": "api.ferrin.uk", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "bc28780a-98a3-409f-9343-70bf2260f31e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇸🇨 SC | VLESS | @NamiraConfigs #1", "server": "196.196.149.4", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "55bd4521-3f45-4749-9855-6f37d0140984", "network": "grpc", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "ec5a2bg.es2.hopnode.icu", "grpc-opts": {"grpc-service-name": "fbff9296e4c2"}, "reality-opts": {"public-key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8", "short-id": "5bdc33e6167b1475"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -40,6 +41,7 @@ proxy-groups:
     proxies: 
       - '🇸🇨 SC | VLESS | @ai_duet #1'
       - '🇸🇨 SC | VLESS | @orange_vpns #1'
+      - '🇸🇨 SC | VLESS | @NamiraConfigs #1'
 
   - name: 🌍 Global Media
     type: select

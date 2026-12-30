@@ -77,8 +77,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇪🇪 EE | VLESS | @outlinereleasedkey #1",
-        "🇪🇪 EE | VLESS | @v2raymelliii #1"
+        "🇯🇵 JP | VLESS | @jiedianf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -86,8 +85,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇪🇪 EE | VLESS | @outlinereleasedkey #1",
-        "🇪🇪 EE | VLESS | @v2raymelliii #1"
+        "🇯🇵 JP | VLESS | @jiedianf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -103,11 +101,11 @@
       "type": "direct"
     },
     {
-      "tag": "🇪🇪 EE | VLESS | @outlinereleasedkey #1",
+      "tag": "🇯🇵 JP | VLESS | @jiedianf #1",
       "type": "vless",
-      "server": "79.182.72.77",
+      "server": "45.76.100.165",
       "server_port": 443,
-      "uuid": "63752397-93b6-4508-960e-d02af372e220",
+      "uuid": "53427844-5ef5-4030-abbf-ec359c61e81d",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -116,28 +114,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇪🇪 EE | VLESS | @v2raymelliii #1",
-      "type": "vless",
-      "server": "ad3b88t.se5.h1clayd.shop",
-      "server_port": 443,
-      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     }

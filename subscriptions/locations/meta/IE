@@ -25,7 +25,6 @@ dns:
 proxies: 
   - {"name": "🇮🇪 IE | VLESS | @v2rayprotocol #1", "server": "apig.arxcloud-host2.ir", "port": 5687, "type": "vless", "skip-cert-verify": true, "uuid": "431d65a7-b9c3-4b5c-930a-bdd706bd9bbf", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇮🇪 IE | VLESS | @vpn_ioss #1", "server": "aws23-5f99.ir-learn.com", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇮🇪 IE | VLESS | @NamiraConfigs #1", "server": "63.33.112.153", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "3ef6bee2-dfba-4f2f-8248-885178ac17e4", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "aws95-03d6.ir-learn.com", "ws-opts": {"path": "", "headers": {"Host": "63.33.112.153"}}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -41,7 +40,6 @@ proxy-groups:
     proxies: 
       - '🇮🇪 IE | VLESS | @v2rayprotocol #1'
       - '🇮🇪 IE | VLESS | @vpn_ioss #1'
-      - '🇮🇪 IE | VLESS | @NamiraConfigs #1'
 
   - name: 🌍 Global Media
     type: select

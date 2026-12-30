@@ -213,8 +213,11 @@
         "🇽🇽 XX | VLESS | @proxy48 #2",
         "🇽🇽 XX | VLESS | @proxy_confiingir #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇽🇽 XX | TROJAN | @prrofile_purple #1",
-        "🇽🇽 XX | TROJAN | @prrofile_purple #2",
+        "🇽🇽 XX | VLESS | @prrofile_purple #1",
+        "🇽🇽 XX | VLESS | @prrofile_purple #2",
+        "🇽🇽 XX | VLESS | @prrofile_purple #3",
+        "🇽🇽 XX | VLESS | @prrofile_purple #4",
+        "🇽🇽 XX | VLESS | @prrofile_purple #5",
         "🇽🇽 XX | VLESS | @selinc #1",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1",
         "🇽🇽 XX | TROJAN | @spikevpn #1",
@@ -243,7 +246,6 @@
         "🇽🇽 XX | VLESS | @v2rayngconfiig #2",
         "🇽🇽 XX | VLESS | @v2rayopen #1",
         "🇽🇽 XX | VLESS | @v2rayprotocol #1",
-        "🇽🇽 XX | VLESS | @v2rayprotocol #2",
         "🇽🇽 XX | VLESS | @v2raytg #1",
         "🇽🇽 XX | VLESS | @v2raytg #2",
         "🇽🇽 XX | VLESS | @v2raytg #3",
@@ -401,8 +403,11 @@
         "🇽🇽 XX | VLESS | @proxy48 #2",
         "🇽🇽 XX | VLESS | @proxy_confiingir #1",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2",
-        "🇽🇽 XX | TROJAN | @prrofile_purple #1",
-        "🇽🇽 XX | TROJAN | @prrofile_purple #2",
+        "🇽🇽 XX | VLESS | @prrofile_purple #1",
+        "🇽🇽 XX | VLESS | @prrofile_purple #2",
+        "🇽🇽 XX | VLESS | @prrofile_purple #3",
+        "🇽🇽 XX | VLESS | @prrofile_purple #4",
+        "🇽🇽 XX | VLESS | @prrofile_purple #5",
         "🇽🇽 XX | VLESS | @selinc #1",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1",
         "🇽🇽 XX | TROJAN | @spikevpn #1",
@@ -431,7 +436,6 @@
         "🇽🇽 XX | VLESS | @v2rayngconfiig #2",
         "🇽🇽 XX | VLESS | @v2rayopen #1",
         "🇽🇽 XX | VLESS | @v2rayprotocol #1",
-        "🇽🇽 XX | VLESS | @v2rayprotocol #2",
         "🇽🇽 XX | VLESS | @v2raytg #1",
         "🇽🇽 XX | VLESS | @v2raytg #2",
         "🇽🇽 XX | VLESS | @v2raytg #3",
@@ -1972,11 +1976,12 @@
       }
     },
     {
-      "tag": "🇽🇽 XX | TROJAN | @prrofile_purple #1",
-      "type": "trojan",
+      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #1",
+      "type": "vless",
       "server": "188.114.97.6",
       "server_port": 443,
-      "password": "humanity",
+      "uuid": "fdc48be3-a615-41ac-8bd1-ed844c931048",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -1988,11 +1993,63 @@
       }
     },
     {
-      "tag": "🇽🇽 XX | TROJAN | @prrofile_purple #2",
-      "type": "trojan",
+      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #2",
+      "type": "vless",
+      "server": "172.67.182.80",
+      "server_port": 443,
+      "uuid": "0050dd81-65fb-439c-abf6-c4c609205c44",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #3",
+      "type": "vless",
+      "server": "104.21.18.141",
+      "server_port": 443,
+      "uuid": "0050dd81-65fb-439c-abf6-c4c609205c44",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #4",
+      "type": "vless",
       "server": "188.114.97.6",
       "server_port": 443,
-      "password": "humanity",
+      "uuid": "97532b08-357e-4140-a6f0-8e07f2ed3327",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #5",
+      "type": "vless",
+      "server": "188.114.97.6",
+      "server_port": 443,
+      "uuid": "fdc48be3-a615-41ac-8bd1-ed844c931048",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -2325,14 +2382,6 @@
     },
     {
       "tag": "🇽🇽 XX | VLESS | @v2rayprotocol #1",
-      "type": "vless",
-      "server": "188.114.99.137",
-      "server_port": 2083,
-      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
-      "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇽🇽 XX | VLESS | @v2rayprotocol #2",
       "type": "vless",
       "server": "188.114.97.6",
       "server_port": 2083,

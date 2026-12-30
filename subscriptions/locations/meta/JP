@@ -23,7 +23,7 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇮🇸 IS | VLESS | @v2ray_free_conf #1", "server": "158.173.199.7", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇯🇵 JP | VLESS | @jiedianf #1", "server": "45.76.100.165", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "53427844-5ef5-4030-abbf-ec359c61e81d", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +37,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇮🇸 IS | VLESS | @v2ray_free_conf #1'
+      - '🇯🇵 JP | VLESS | @jiedianf #1'
 
   - name: 🌍 Global Media
     type: select

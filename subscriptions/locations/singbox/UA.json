@@ -90,6 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇺🇦 UA | VMESS | @v2raych #1",
         "🇺🇦 UA | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
@@ -98,6 +99,7 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇺🇦 UA | VMESS | @v2raych #1",
         "🇺🇦 UA | VLESS | @vmesc #1"
       ],
       "tag": "auto",
@@ -108,6 +110,24 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇺🇦 UA | VMESS | @v2raych #1",
+      "type": "vmess",
+      "server": "188.191.111.58",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "tag": "🇺🇦 UA | VLESS | @vmesc #1",

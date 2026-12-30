@@ -77,7 +77,8 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇮🇹 IT | SS | @outlinereleasedkey #1"
+        "🇮🇹 IT | VLESS | @flyv2ray #1",
+        "🇮🇹 IT | VLESS | @NamiraConfigs #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -85,7 +86,8 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇮🇹 IT | SS | @outlinereleasedkey #1"
+        "🇮🇹 IT | VLESS | @flyv2ray #1",
+        "🇮🇹 IT | VLESS | @NamiraConfigs #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -101,12 +103,49 @@
       "type": "direct"
     },
     {
-      "tag": "🇮🇹 IT | SS | @outlinereleasedkey #1",
-      "type": "shadowsocks",
-      "server": "202.50.253.119",
-      "server_port": 19999,
-      "method": "YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=",
-      "password": null
+      "tag": "🇮🇹 IT | VLESS | @flyv2ray #1",
+      "type": "vless",
+      "server": "bl2-mwscloud.msemse.ru",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇮🇹 IT | VLESS | @NamiraConfigs #1",
+      "type": "vless",
+      "server": "45.137.201.93",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bl3-mwscloud.msemse.ru",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "public_key": "yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM",
+          "short_id": "bf1e9d96359b4450",
+          "enabled": true
+        }
+      }
     }
   ],
   "route": {

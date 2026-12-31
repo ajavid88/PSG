@@ -106,7 +106,6 @@
         "🇩🇪 DE | VLESS | @nepo_v2ray #1",
         "🇩🇪 DE | VLESS | @nofiltering2 #1",
         "🇩🇪 DE | VLESS | @outline_ir #1",
-        "🇩🇪 DE | VLESS | @outlinereleasedkey #1",
         "🇩🇪 DE | VLESS | @proxy48 #1",
         "🇩🇪 DE | VLESS | @red2ray #1",
         "🇩🇪 DE | VLESS | @selinc #1",
@@ -116,10 +115,13 @@
         "🇩🇪 DE | VLESS | @turboo_server #1",
         "🇩🇪 DE | TROJAN | @v2ray_collector #1",
         "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
+        "🇩🇪 DE | SS | @v2raych #1",
         "🇩🇪 DE | VLESS | @v2raych #1",
         "🇩🇪 DE | VLESS | @v2rayngconfiig #1",
         "🇩🇪 DE | VLESS | @v2rayopen #1",
         "🇩🇪 DE | VLESS | @v2rayopen #2",
+        "🇩🇪 DE | SS | @v2rayopen #1",
+        "🇩🇪 DE | VLESS | @v2rayprotocol #1",
         "🇩🇪 DE | VLESS | @v2rayza #1",
         "🇩🇪 DE | SS | @v2rayza #1",
         "🇩🇪 DE | VLESS | @v2rayza #2",
@@ -150,7 +152,6 @@
         "🇩🇪 DE | VLESS | @nepo_v2ray #1",
         "🇩🇪 DE | VLESS | @nofiltering2 #1",
         "🇩🇪 DE | VLESS | @outline_ir #1",
-        "🇩🇪 DE | VLESS | @outlinereleasedkey #1",
         "🇩🇪 DE | VLESS | @proxy48 #1",
         "🇩🇪 DE | VLESS | @red2ray #1",
         "🇩🇪 DE | VLESS | @selinc #1",
@@ -160,10 +161,13 @@
         "🇩🇪 DE | VLESS | @turboo_server #1",
         "🇩🇪 DE | TROJAN | @v2ray_collector #1",
         "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
+        "🇩🇪 DE | SS | @v2raych #1",
         "🇩🇪 DE | VLESS | @v2raych #1",
         "🇩🇪 DE | VLESS | @v2rayngconfiig #1",
         "🇩🇪 DE | VLESS | @v2rayopen #1",
         "🇩🇪 DE | VLESS | @v2rayopen #2",
+        "🇩🇪 DE | SS | @v2rayopen #1",
+        "🇩🇪 DE | VLESS | @v2rayprotocol #1",
         "🇩🇪 DE | VLESS | @v2rayza #1",
         "🇩🇪 DE | SS | @v2rayza #1",
         "🇩🇪 DE | VLESS | @v2rayza #2",
@@ -444,23 +448,6 @@
       }
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @outlinereleasedkey #1",
-      "type": "vless",
-      "server": "91.98.98.152",
-      "server_port": 443,
-      "uuid": "e3861ee2-1512-496c-bd5f-c49ca2608776",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
       "tag": "🇩🇪 DE | VLESS | @proxy48 #1",
       "type": "vless",
       "server": "82.165.77.122",
@@ -567,9 +554,9 @@
     {
       "tag": "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "panel.jorvexo.ir",
-      "server_port": 1152,
-      "uuid": "813ad7fa-3a3b-4c31-ba27-46badc1b8d9a",
+      "server": "109.176.202.7",
+      "server_port": 443,
+      "uuid": "7f116341-0109-4266-875b-828176e74040",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -587,11 +574,19 @@
       }
     },
     {
+      "tag": "🇩🇪 DE | SS | @v2raych #1",
+      "type": "shadowsocks",
+      "server": "fi-hs-006.superfast-vpn.com",
+      "server_port": 35264,
+      "method": "MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0=",
+      "password": null
+    },
+    {
       "tag": "🇩🇪 DE | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "104.224.47.122",
-      "server_port": 443,
-      "uuid": "67289a8d-0af5-40cb-84ba-8574bf65650e",
+      "server": "vh-pan-19.kingmna.com",
+      "server_port": 31019,
+      "uuid": "3c681643-8151-4047-8d81-d99f6396b6d7",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -639,6 +634,36 @@
       "server": "31.56.214.236",
       "server_port": 443,
       "uuid": "0139a115-6885-4a78-85f4-cca41306b416",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 DE | SS | @v2rayopen #1",
+      "type": "shadowsocks",
+      "server": "dc.goharirad.sbs",
+      "server_port": 55315,
+      "method": "YXV0bzo=",
+      "password": null
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @v2rayprotocol #1",
+      "type": "vless",
+      "server": "83.98.128.117",
+      "server_port": 13857,
+      "uuid": "3933b072-1c4d-407d-b52a-f2ab336ff031",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -743,17 +768,23 @@
     {
       "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
       "type": "vless",
-      "server": "91.107.191.188",
-      "server_port": 443,
-      "uuid": "56b7fb67-aae8-435d-9fb1-545dcfb2fb7e",
+      "server": "95.177.109.41",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "kala.bestsellers1.site",
+        "server_name": "cloudflare.com",
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5",
+          "enabled": true
         }
       }
     }

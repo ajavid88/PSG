@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgQUw=
+//profile-title: base64:UFNHIHwgVE0=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://t.me/yebekhe
@@ -90,7 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇦🇱 AL | VLESS | @v2ray_free_conf #1"
+        "🇹🇲 TM | VMESS | @outlinereleasedkey #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -98,7 +98,7 @@
     {
       "interval": "10m",
       "outbounds": [
-        "🇦🇱 AL | VLESS | @v2ray_free_conf #1"
+        "🇹🇲 TM | VMESS | @outlinereleasedkey #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -110,24 +110,20 @@
       "type": "direct"
     },
     {
-      "tag": "🇦🇱 AL | VLESS | @v2ray_free_conf #1",
-      "type": "vless",
-      "server": "144.31.129.48",
-      "server_port": 443,
-      "uuid": "991a2857-4944-42d7-b5da-cd62e102efee",
-      "packet_encoding": "xudp",
+      "tag": "🇹🇲 TM | VMESS | @outlinereleasedkey #1",
+      "type": "vmess",
+      "server": "212.60.154.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "",
+        "server_name": "xmfhlpy.com",
         "insecure": true,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     }

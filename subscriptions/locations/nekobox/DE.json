@@ -99,23 +99,22 @@
         "🇩🇪 DE | VLESS | @tobevasl #1",
         "🇩🇪 DE | VLESS | @tobevasl #2",
         "🇩🇪 DE | VLESS | @tobevasl #3",
-        "🇩🇪 DE | VLESS | @turboo_server #1",
         "🇩🇪 DE | TROJAN | @v2ray_collector #1",
         "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
-        "🇩🇪 DE | SS | @v2raych #1",
         "🇩🇪 DE | VLESS | @v2raych #1",
+        "🇩🇪 DE | VLESS | @v2raych #2",
         "🇩🇪 DE | VLESS | @v2rayngconfiig #1",
         "🇩🇪 DE | VLESS | @v2rayopen #1",
         "🇩🇪 DE | VLESS | @v2rayopen #2",
         "🇩🇪 DE | SS | @v2rayopen #1",
         "🇩🇪 DE | VLESS | @v2rayprotocol #1",
+        "🇩🇪 DE | VLESS | @v2rayprotocol #2",
         "🇩🇪 DE | VLESS | @v2rayza #1",
         "🇩🇪 DE | SS | @v2rayza #1",
         "🇩🇪 DE | VLESS | @v2rayza #2",
         "🇩🇪 DE | VLESS | @vipv2rey #1",
         "🇩🇪 DE | VLESS | @vmesc #1",
-        "🇩🇪 DE | VLESS | @vmesc #2",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1"
+        "🇩🇪 DE | VLESS | @vmesc #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -145,23 +144,22 @@
         "🇩🇪 DE | VLESS | @tobevasl #1",
         "🇩🇪 DE | VLESS | @tobevasl #2",
         "🇩🇪 DE | VLESS | @tobevasl #3",
-        "🇩🇪 DE | VLESS | @turboo_server #1",
         "🇩🇪 DE | TROJAN | @v2ray_collector #1",
         "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
-        "🇩🇪 DE | SS | @v2raych #1",
         "🇩🇪 DE | VLESS | @v2raych #1",
+        "🇩🇪 DE | VLESS | @v2raych #2",
         "🇩🇪 DE | VLESS | @v2rayngconfiig #1",
         "🇩🇪 DE | VLESS | @v2rayopen #1",
         "🇩🇪 DE | VLESS | @v2rayopen #2",
         "🇩🇪 DE | SS | @v2rayopen #1",
         "🇩🇪 DE | VLESS | @v2rayprotocol #1",
+        "🇩🇪 DE | VLESS | @v2rayprotocol #2",
         "🇩🇪 DE | VLESS | @v2rayza #1",
         "🇩🇪 DE | SS | @v2rayza #1",
         "🇩🇪 DE | VLESS | @v2rayza #2",
         "🇩🇪 DE | VLESS | @vipv2rey #1",
         "🇩🇪 DE | VLESS | @vmesc #1",
-        "🇩🇪 DE | VLESS | @vmesc #2",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1"
+        "🇩🇪 DE | VLESS | @vmesc #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -528,14 +526,6 @@
       }
     },
     {
-      "tag": "🇩🇪 DE | VLESS | @turboo_server #1",
-      "type": "vless",
-      "server": "turboo-server.iranserver-local.ir",
-      "server_port": 80,
-      "uuid": "fc9bf9b8-06b5-4244-aea5-75a460ec5066",
-      "packet_encoding": "xudp"
-    },
-    {
       "tag": "🇩🇪 DE | TROJAN | @v2ray_collector #1",
       "type": "trojan",
       "server": "217.217.222.230",
@@ -545,10 +535,19 @@
     {
       "tag": "🇩🇪 DE | VLESS | @v2ray_free_conf #1",
       "type": "vless",
-      "server": "109.176.202.7",
+      "server": "185.178.72.17",
+      "server_port": 20700,
+      "uuid": "0f2c3daf-fc17-490e-a301-84c8301e776d",
+      "packet_encoding": "xudp"
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "www.pexqelo.ir",
       "server_port": 443,
-      "uuid": "7f116341-0109-4266-875b-828176e74040",
+      "uuid": "408a3a7b-4376-4c14-ad56-007cd74e08a3",
       "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "",
@@ -556,28 +555,15 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     },
     {
-      "tag": "🇩🇪 DE | SS | @v2raych #1",
-      "type": "shadowsocks",
-      "server": "fi-hs-006.superfast-vpn.com",
-      "server_port": 35264,
-      "method": "MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0=",
-      "password": null
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @v2raych #1",
+      "tag": "🇩🇪 DE | VLESS | @v2raych #2",
       "type": "vless",
-      "server": "vh-pan-19.kingmna.com",
-      "server_port": 31019,
-      "uuid": "3c681643-8151-4047-8d81-d99f6396b6d7",
+      "server": "pnldir.connectads.ir",
+      "server_port": 2089,
+      "uuid": "37d5517c-c793-4d5b-a0d4-52b7f0fc3d56",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -651,6 +637,23 @@
     },
     {
       "tag": "🇩🇪 DE | VLESS | @v2rayprotocol #1",
+      "type": "vless",
+      "server": "gc.honeycdn.org",
+      "server_port": 443,
+      "uuid": "358e7bc9-9de1-4906-bdab-396c77e32d0a",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 DE | VLESS | @v2rayprotocol #2",
       "type": "vless",
       "server": "83.98.128.117",
       "server_port": 13857,
@@ -755,29 +758,6 @@
       "server_port": 5548,
       "uuid": "73b6b7ac-e4e7-4016-9361-6b0dd108ce1b",
       "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1",
-      "type": "vless",
-      "server": "95.177.109.41",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "packet_encoding": "xudp",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5",
-          "enabled": true
-        }
-      }
     }
   ],
   "route": {

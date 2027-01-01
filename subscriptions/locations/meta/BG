@@ -23,7 +23,8 @@ dns:
     - '+.pool.ntp.org'
 
 proxies: 
-  - {"name": "🇹🇲 TM | VMESS | @outlinereleasedkey #1", "server": "212.60.154.15", "port": 11371, "type": "vmess", "skip-cert-verify": true, "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735", "alterId": 0, "cipher": "auto", "network": "tcp", "tls": true}
+  - {"name": "🇧🇬 BG | VLESS | @prrofile_purple #1", "server": "p1real4.greewebservices.ir", "port": 1260, "type": "vless", "skip-cert-verify": true, "uuid": "56795a1d-0ffd-464f-86fb-c5eddd3ecce0", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "reality-opts": {"public-key": "", "short-id": ""}}
+  - {"name": "🇧🇬 BG | VLESS | @v2ray_free_conf #1", "server": "p1real5.greewebservices.ir", "port": 1270, "type": "vless", "skip-cert-verify": true, "uuid": "44cc6934-2633-43f6-b9e8-7f5fe73b299c", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -37,7 +38,8 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies: 
-      - '🇹🇲 TM | VMESS | @outlinereleasedkey #1'
+      - '🇧🇬 BG | VLESS | @prrofile_purple #1'
+      - '🇧🇬 BG | VLESS | @v2ray_free_conf #1'
 
   - name: 🌍 Global Media
     type: select

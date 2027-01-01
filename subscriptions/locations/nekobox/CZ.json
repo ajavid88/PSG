@@ -78,7 +78,7 @@
         "auto",
         "direct",
         "🇨🇿 CZ | VMESS | @freev2rays #1",
-        "🇨🇿 CZ | VLESS | @v2ray_free_conf #1"
+        "🇨🇿 CZ | VLESS | @jiedianf #1"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -87,7 +87,7 @@
       "interval": "10m",
       "outbounds": [
         "🇨🇿 CZ | VMESS | @freev2rays #1",
-        "🇨🇿 CZ | VLESS | @v2ray_free_conf #1"
+        "🇨🇿 CZ | VLESS | @jiedianf #1"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -128,11 +128,11 @@
       }
     },
     {
-      "tag": "🇨🇿 CZ | VLESS | @v2ray_free_conf #1",
+      "tag": "🇨🇿 CZ | VLESS | @jiedianf #1",
       "type": "vless",
-      "server": "89.203.249.138",
-      "server_port": 28060,
-      "uuid": "cfdece4b-8f92-42ef-a9ff-ccc48dc92125",
+      "server": "46.28.70.173",
+      "server_port": 443,
+      "uuid": "2a32bb23-ba3c-4c61-a6ae-0a13bea2e347",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -141,11 +141,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
         }
       }
     }

@@ -90,8 +90,10 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇮🇷 IR | SS | @ai_duet #1",
         "🇮🇷 IR | VLESS | @bored_vpn #1",
         "🇮🇷 IR | VLESS | @bored_vpn #2",
+        "🇮🇷 IR | VLESS | @bored_vpn #3",
         "🇮🇷 IR | VLESS | @config_proxy #1",
         "🇮🇷 IR | VLESS | @config_proxy #2",
         "🇮🇷 IR | VLESS | @father_vpn #1",
@@ -104,14 +106,12 @@
         "🇮🇷 IR | VLESS | @orange_vpns #1",
         "🇮🇷 IR | VLESS | @prooxyk #1",
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
-        "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
         "🇮🇷 IR | VLESS | @v2raych #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
         "🇮🇷 IR | VLESS | @v2rayprotocol #1",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
-        "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
-        "🇮🇷 IR | VLESS | @vmesskhodam #1"
+        "🇮🇷 IR | VLESS | @v_2rayngvpn #2"
       ],
       "tag": "proxy",
       "type": "selector"
@@ -119,8 +119,10 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇮🇷 IR | SS | @ai_duet #1",
         "🇮🇷 IR | VLESS | @bored_vpn #1",
         "🇮🇷 IR | VLESS | @bored_vpn #2",
+        "🇮🇷 IR | VLESS | @bored_vpn #3",
         "🇮🇷 IR | VLESS | @config_proxy #1",
         "🇮🇷 IR | VLESS | @config_proxy #2",
         "🇮🇷 IR | VLESS | @father_vpn #1",
@@ -133,14 +135,12 @@
         "🇮🇷 IR | VLESS | @orange_vpns #1",
         "🇮🇷 IR | VLESS | @prooxyk #1",
         "🇮🇷 IR | VLESS | @realvpnmaster #1",
-        "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
         "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
         "🇮🇷 IR | VLESS | @v2raych #1",
         "🇮🇷 IR | VLESS | @v2rayngvpn_1 #1",
         "🇮🇷 IR | VLESS | @v2rayprotocol #1",
         "🇮🇷 IR | VLESS | @v_2rayngvpn #1",
-        "🇮🇷 IR | VLESS | @v_2rayngvpn #2",
-        "🇮🇷 IR | VLESS | @vmesskhodam #1"
+        "🇮🇷 IR | VLESS | @v_2rayngvpn #2"
       ],
       "tag": "auto",
       "tolerance": 50,
@@ -150,6 +150,14 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇮🇷 IR | SS | @ai_duet #1",
+      "type": "shadowsocks",
+      "server": "109.122.251.86",
+      "server_port": 20700,
+      "method": "Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwTEdDUG5qMldnenhYMUllZFc4eWQ3dHJ3UmxYcWpMYQ==",
+      "password": null
     },
     {
       "tag": "🇮🇷 IR | VLESS | @bored_vpn #1",
@@ -179,6 +187,28 @@
       "server": "81.12.34.37",
       "server_port": 4064,
       "uuid": "c19792e9-66de-4b5b-90ba-4fc939e70e5d",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
+    },
+    {
+      "tag": "🇮🇷 IR | VLESS | @bored_vpn #3",
+      "type": "vless",
+      "server": "panel.programming-gaming.com",
+      "server_port": 43586,
+      "uuid": "7e3b3023-50f1-41ec-9830-379e19e09ee5",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
@@ -329,15 +359,6 @@
       "packet_encoding": "xudp"
     },
     {
-      "tag": "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
-      "type": "vmess",
-      "server": "tt.soralis.ir",
-      "server_port": 2086,
-      "uuid": "224460e6-936f-4dc8-9a23-cd26bc5de7e2",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
       "tag": "🇮🇷 IR | VLESS | @v2ray_iran88 #1",
       "type": "vless",
       "server": "185.143.233.120",
@@ -348,9 +369,9 @@
     {
       "tag": "🇮🇷 IR | VLESS | @v2raych #1",
       "type": "vless",
-      "server": "81.12.34.37",
-      "server_port": 4064,
-      "uuid": "c19792e9-66de-4b5b-90ba-4fc939e70e5d",
+      "server": "a9.tivzok.ir",
+      "server_port": 2087,
+      "uuid": "5a7dad7c-2b69-4b4e-b438-e86ac6881274",
       "packet_encoding": "xudp"
     },
     {
@@ -398,28 +419,6 @@
       "server_port": 80,
       "uuid": "bfe63cc5-412d-4aa7-b04e-75c9d52b5831",
       "packet_encoding": "xudp"
-    },
-    {
-      "tag": "🇮🇷 IR | VLESS | @vmesskhodam #1",
-      "type": "vless",
-      "server": "ir10.mobileemdad.top",
-      "server_port": 443,
-      "uuid": "f5c167ae-8c6a-440c-85ac-f1d91617f419",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "public_key": "",
-          "short_id": "",
-          "enabled": true
-        }
-      }
     }
   ],
   "route": {

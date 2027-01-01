@@ -106,14 +106,15 @@
         "🇦🇺 AU | VMESS | @serverv2ray00 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
-        "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
+        "🇩🇪 DE | VMESS | @v2ray_free_conf #1",
+        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇩🇪 DE | VMESS | @khoneproxy #3",
         "🇺🇸 US | VMESS | @nofiltering2 #1",
-        "🇦🇪 AE | VMESS | @outlinereleasedkey #1",
+        "🇹🇯 TJ | VMESS | @outlinereleasedkey #1",
         "🇽🇽 XX | VMESS | @proxy48 #1",
         "🇸🇪 SE | VMESS | @v2ray_collector #1"
       ],
@@ -139,14 +140,15 @@
         "🇦🇺 AU | VMESS | @serverv2ray00 #1",
         "🇺🇸 US | VMESS | @v2ray4win #1",
         "🇺🇸 US | VMESS | @v2ray4win #2",
-        "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
+        "🇩🇪 DE | VMESS | @v2ray_free_conf #1",
+        "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
         "🇽🇽 XX | VMESS | @vpn_ioss #1",
         "🇺🇸 US | VMESS | @vpngate_config #1",
         "🇩🇪 DE | VMESS | @khoneproxy #1",
         "🇩🇪 DE | VMESS | @khoneproxy #2",
         "🇩🇪 DE | VMESS | @khoneproxy #3",
         "🇺🇸 US | VMESS | @nofiltering2 #1",
-        "🇦🇪 AE | VMESS | @outlinereleasedkey #1",
+        "🇹🇯 TJ | VMESS | @outlinereleasedkey #1",
         "🇽🇽 XX | VMESS | @proxy48 #1",
         "🇸🇪 SE | VMESS | @v2ray_collector #1"
       ],
@@ -534,13 +536,38 @@
       }
     },
     {
-      "tag": "🇮🇷 IR | VMESS | @v2ray_free_conf #1",
+      "tag": "🇩🇪 DE | VMESS | @v2ray_free_conf #1",
       "type": "vmess",
-      "server": "tt.soralis.ir",
-      "server_port": 2086,
-      "uuid": "224460e6-936f-4dc8-9a23-cd26bc5de7e2",
+      "server": "x4.topspeedarash.com",
+      "server_port": 42188,
+      "uuid": "d0b065da-57d7-4cac-8586-71d6f2378b36",
       "security": "auto",
       "alter_id": 0
+    },
+    {
+      "tag": "🇽🇽 XX | VMESS | @v2ray_free_conf #1",
+      "type": "vmess",
+      "server": "172.67.156.121",
+      "server_port": 443,
+      "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "www.gptcloudai.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/truth",
+        "headers": {
+          "Host": "www.gptcloudai.com"
+        }
+      }
     },
     {
       "tag": "🇽🇽 XX | VMESS | @vpn_ioss #1",
@@ -654,9 +681,9 @@
       "alter_id": 0
     },
     {
-      "tag": "🇦🇪 AE | VMESS | @outlinereleasedkey #1",
+      "tag": "🇹🇯 TJ | VMESS | @outlinereleasedkey #1",
       "type": "vmess",
-      "server": "151.247.88.87",
+      "server": "186.241.190.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",

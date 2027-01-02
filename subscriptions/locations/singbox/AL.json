@@ -90,6 +90,7 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇦🇱 AL | VLESS | @v2raych #1",
         "🇦🇱 AL | VLESS | @vmesc #1"
       ],
       "tag": "proxy",
@@ -98,6 +99,7 @@
     {
       "interval": "10m",
       "outbounds": [
+        "🇦🇱 AL | VLESS | @v2raych #1",
         "🇦🇱 AL | VLESS | @vmesc #1"
       ],
       "tag": "auto",
@@ -108,6 +110,28 @@
     {
       "tag": "direct",
       "type": "direct"
+    },
+    {
+      "tag": "🇦🇱 AL | VLESS | @v2raych #1",
+      "type": "vless",
+      "server": "144.31.129.48",
+      "server_port": 443,
+      "uuid": "991a2857-4944-42d7-b5da-cd62e102efee",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "public_key": "",
+          "short_id": "",
+          "enabled": true
+        }
+      }
     },
     {
       "tag": "🇦🇱 AL | VLESS | @vmesc #1",

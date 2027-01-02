@@ -34,6 +34,7 @@ proxies:
   - {"name": "🇬🇧 GB | VLESS | @v2rayvpnchannel #2", "server": "13.134.135.225", "port": 22223, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇬🇧 GB | VLESS | @vlessconfig #1", "server": "16.60.2.144", "port": 22224, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇬🇧 GB | VLESS | @vlessconfig #2", "server": "13.134.135.225", "port": 22224, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇬🇧 GB | VLESS | @NamiraConfigs #2", "server": "38.114.120.84", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
 
 proxy-groups:
   - name: 🚀 Proxy
@@ -58,6 +59,7 @@ proxy-groups:
       - '🇬🇧 GB | VLESS | @v2rayvpnchannel #2'
       - '🇬🇧 GB | VLESS | @vlessconfig #1'
       - '🇬🇧 GB | VLESS | @vlessconfig #2'
+      - '🇬🇧 GB | VLESS | @NamiraConfigs #2'
 
   - name: 🌍 Global Media
     type: select
